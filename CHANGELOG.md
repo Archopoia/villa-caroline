@@ -62,6 +62,7 @@ Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `
 - Le cliché « ou Sahli » n’est pas la vue 10. C’est une autre ouverture, deux lignes (Rodolphe, homme de lettres ; Marie Rosa), volume et case hors cadre. 4 Q 47, où un nom Sahli se classerait, n’a pas de compte Sahli.
 - Les ouvertures lues sont enregistrées : 4 Q 48 vue 10, 4 Q 153 vue 53, 4 Q 169 vues 100 et 101, et la page entière de la vue 37 Lasserré. Elles sont montrées à côté du passage qui s’en sert.
 - Autour de cette page : 4 Q 48 vues 9 (Salineau) et 11 (Sallard) ; 4 Q 47 vues 172 (Sager) et 175 (Saguin, puis Saigle, pas de Sahli). La récapitulation de 1906 est la vue 24. L’acte de 1951 montre sa page de désignation et la page où l’origine s’arrête. L’acte de 1958 montre la page d’AB 73.
+- Matrices des Ormes : 4 P 2781 vue 12 porte les n° 284-297 de la section A en 1832, dont 289, 293 et 294. Les matrices 4 P 2782-2785 sont en ligne et non lues au nom. AB 86 est dans 1087 W 249-251, pas en ligne. La minute de 1890 est 4 E 46/417, pas la vue 37.
 
 ## Style
 
