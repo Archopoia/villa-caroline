@@ -8,7 +8,7 @@ Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches tex
 - *italique* : ajout manuscrit.
 - Les dates et noms sont recopiés tels qu'écrits, avec leurs incohérences.
 
-Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), pages extraites `1951_p02_designation.jpg` et `1951_p08_origine.jpg`, `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), page extraite `1958_p02_designation.jpg`, `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`, `4Q48_vue9.jpg`, `4Q48_vue10.jpg`, `4Q48_vue11.jpg`, `4Q47_vue172.jpg`, `4Q47_vue175.jpg`, `4Q153_vue53.jpg`, `4Q169_vue100.jpg`, `4Q169_vue101.jpg`, `REC1906_vue24.jpg`.
+Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), pages extraites `1951_p02_designation.jpg` et `1951_p08_origine.jpg`, `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), page extraite `1958_p02_designation.jpg`, `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`, `4Q48_vue9.jpg`, `4Q48_vue10.jpg`, `4Q48_vue11.jpg`, `4Q47_vue172.jpg`, `4Q47_vue175.jpg`, `4Q153_vue53.jpg`, `4Q169_vue100.jpg`, `4Q169_vue101.jpg`, `REC1906_vue24.jpg`, `4P2781_vue12.jpg`.
 
 ---
 
