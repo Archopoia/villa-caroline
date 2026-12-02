@@ -8,7 +8,7 @@ Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches tex
 - *italique* : ajout manuscrit.
 - Les dates et noms sont recopiés tels qu'écrits, avec leurs incohérences.
 
-Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`.
+Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`, `4Q48_vue10.jpg`, `4Q153_vue53.jpg`, `4Q169_vue100.jpg`, `4Q169_vue101.jpg`.
 
 ---
 
