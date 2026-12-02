@@ -1,5 +1,7 @@
-# Villa Caroline — monographie
+# Villa Caroline
 
-Lecture en ligne : page GitHub Pages (`index.html`).
+Dossier pour l’architecte, servi par GitHub Pages (`index.html`).
 
-Source du dossier de recherche : dépôt local Villa-Caroline_Monographie.
+Mise à jour du 2 décembre 2026. Neuf onglets : Accueil, Histoire, Architecture, Foncier, Urbanisme, Risques, Travaux, Archives, À vérifier. La page `recherche.html` garde les contrôles de la monographie.
+
+Les tags sont [F], [S], [H] et [ÀV]. Chaque affirmation porte sa source.
