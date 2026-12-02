@@ -58,6 +58,7 @@ Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `
 - Plan cadastral : Archives d’Argenson, C 55-1 (section A, 1831, mise à jour 1958).
 - « Ou Sahli » est une autre graphie de Salis, pas le nom de Marie Rosa. Elle reste femme Sorgen, née à Boujean / Boujouan / Bonzingen, le même lieu.
 - Les clichés Salis sont la table alphabétique du répertoire, pas les transcriptions. Même bureau que la villa (Châtellerault) : Les Ormes et Naintré. Cases prouvées, parcelles non lues. Achats déjà établis : vigne de 1890 et Tour de 1892. La villa s’arrête à Fauyaume, 29 mars 1903. Les cases 113 (1897-1902) sont l’endroit où chercher une vente des héritiers.
+- La page Salis est 4 Q 48, vue 10. Le volume de Rodolphe est 97, case 148 (4 Q 153) : trois achats en 1890, pas la vigne du 7 novembre ni la Tour. Le 29 juin 1898, vente commune des cases 294, 296, 297 et 298, transcription 1055 n° 15, 38 100 F (4 Q 169). L’immeuble n’est pas nommé. La transcription se lit en salle.
 
 ## Style
 

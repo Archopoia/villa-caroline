@@ -1,6 +1,6 @@
 # Transcriptions des pièces notariales et hypothécaires
 
-Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches texte des PDF sont inutilisables (scans) ; aucune reconnaissance automatique n'a été employée. Les fichiers publiés sont dans `docs/sources/`. La table des volumes et des cases est dans [Actes](../../actes.html#salis-registre). Relecture de l'après-midi : Suzanne est au **volume 128** (la première copie de cette transcription écrivait 138 à tort) et « divorcée de Clerte Albert ». Le notaire de 1883 est **Mahoudeau**, pas Maboudeau. Le volume de Rodolphe se lit 92 ou 97 [ÀV].
+Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches texte des PDF sont inutilisables (scans) ; aucune reconnaissance automatique n'a été employée. Les fichiers publiés sont dans `docs/sources/`. La table des volumes et des cases est dans [Actes](../../actes.html#salis-registre). Relecture de l'après-midi : Suzanne est au **volume 128** (la première copie de cette transcription écrivait 138 à tort) et « divorcée de Clerte Albert ». Le notaire de 1883 est **Mahoudeau**, pas Maboudeau. Le volume de Rodolphe est 97, case 148 (4 Q 153) : trois acquisitions en 1890. Le 29 juin 1898, transcription 1055 n° 15, 38 100 F, sur les cases 294, 296, 297 et 298 (4 Q 169).
 - Lecture certaine : texte normal.
 - `[?]` : lecture douteuse.
 - `[illisible]` : non lu.
@@ -48,7 +48,7 @@ Notes :
 - Les deux premières lignes sont barrées. Le renvoi a été reporté ailleurs ou le compte soldé [S].
 - « (périgord) », placé en marge de Louis Philippe Gabriel, est le **nom de son épouse**, Périgord. Ce n'est pas une région (recoupement Geneanet, voir proprietaires.md) [S].
 - « ép. Caussin » en marge de Louis est le nom de l'épouse de Louis Salis, Joséphine Jeanne Caussin [S].
-- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** L'imprimé est la table alphabétique (« TABLE du Répertoire ») : volume et case renvoient au répertoire des formalités. C'est la case du répertoire qui indique le volume et le numéro de la transcription, et c'est la transcription qui nomme la commune et les parcelles [F]. Le bureau des transcriptions de la villa, nommé par l'acte de 1951, est celui de Châtellerault. Les Ormes et Naintré en dépendent. Les achats déjà prouvés de Rodolphe dans cet arrondissement sont la vigne de Naintré (7 novembre 1890) et la Tour (17 août 1892), pas les parcelles de la Grande Rue. L'acte de 1951 s'arrête à Fauyaume, 29 mars 1903, et dit que l'origine n'est pas établie plus longuement.
+- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** La page est 4 Q 48, vue 10, folio de droite. Le volume de Rodolphe est 97, pas 92 : 4 Q 153, case 148, trois acquisitions (21 avril 1890, vol. 895 n° 44, 20 600 F ; 6 juillet 1890, vol. 903 n° 40, 19 007 F ; 14 septembre 1890, vol. 906 n° 52, 3 300 F). La vigne du 7 novembre 1890 et la Tour du 17 août 1892 n'y sont pas. Le 29 juin 1898, les cases 294, 296, 297 et 298 (4 Q 169) portent la même vente, transcription vol. 1055 n° 15, 38 100 F. La commune est dans cette transcription, non numérisée.
 
 ## 3. Fiches d'immeuble / fiches personnelles (ANF_2025_04756194.pdf, 3 p.)
 
