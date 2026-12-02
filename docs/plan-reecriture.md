@@ -26,7 +26,7 @@ La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronolog
 3. `salis.html` — la légende, les pièces, le plausible, le réfuté, les demandes.
 4. `proprietaires.html` — l’arbre, puis une fiche par personne.
 5. `pieces.html` — comment lire un registre, puis chaque pièce avec son extrait.
-6. `parcelles.html` — de la section A de 1831 à AB, et l’erreur AB 143 dite une fois.
+6. `parcelles.html` — de la section A de 1831 à AB. AB 143 est la parcelle du voisin.
 7. `architecture.html` — ce que l’on voit, la description de 1951, les attributions.
 8. `urbanisme.html`, 9. `risques.html`, 10. `travaux.html` — chacun ouvert par ce que l’histoire change pour le projet.
 9. `archives.html` — les démarches, le glossaire, les pistes écartées.

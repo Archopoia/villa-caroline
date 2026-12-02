@@ -1,6 +1,6 @@
 # Transcriptions des pièces notariales et hypothécaires
 
-Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches texte des PDF sont inutilisables (scans) ; aucune reconnaissance automatique n'a été employée. Les fichiers publiés sont dans `docs/sources/`. La table des volumes et des cases est dans [Actes](../../actes.html#salis-registre). Relecture de l'après-midi : Suzanne est au **volume 128** (la première copie de cette transcription écrivait 138 à tort) et « divorcée de Clerte Albert ». Le notaire de 1883 est **Mahoudeau**, pas Maboudeau. Le volume de Rodolphe est 97, case 148 (4 Q 153) : trois acquisitions en 1890. Le 29 juin 1898, transcription 1055 n° 15, 38 100 F, sur les cases 294, 296, 297 et 298 (4 Q 169).
+Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches texte des PDF sont inutilisables (scans) ; aucune reconnaissance automatique n'a été employée. Les fichiers publiés sont dans `docs/sources/`. La table des volumes et des cases est dans [Actes](../../actes.html#salis-registre). Suzanne est au **volume 128**, « divorcée de Clerte Albert ». Le notaire de 1883 est **Mahoudeau**. Le volume de Rodolphe est 97, case 148 (4 Q 153) : trois acquisitions en 1890. Le 29 juin 1898, transcription 1055 n° 15, 38 100 F, sur les cases 294, 296, 297 et 298 (4 Q 169).
 - Lecture certaine : texte normal.
 - `[?]` : lecture douteuse.
 - `[illisible]` : non lu.
@@ -18,8 +18,8 @@ Imprimé « Table du Répertoire ». Les colonnes sont : Noms, Prénoms, Profess
 
 | Colonne | Ligne 1 | Ligne 2 |
 |---|---|---|
-| Noms | « **Salis** », avec au-dessus, d'une autre main : « *ou Sahli* ». Sahli est une autre graphie de Salis, pas le nom de Marie Rosa | dans la colonne des noms, souligné au crayon bleu : « *Née à Boujouan (Suisse) le 17 9bre 1879* ». Boujean, Boujouan et Bonzingen sont le même lieu |
-| Prénoms | « Rodolphe, ép[oux] Thiennet[?] ». Le nom de l'épouse est petit et serré ; la lecture « Theimer » est écartée par recoupement (voir proprietaires.md) [?] | « **Marie Rosa** » |
+| Noms | « **Salis** », avec au-dessus, d'une autre main : « *ou Sahli* ». Sahli est une autre graphie de Salis, pas le nom de Marie Rosa | dans la colonne des noms, souligné au crayon bleu : « *Née à Boujouan (Suisse) le 17 9bre 1879* ». « Boujouan » : Boujean, graphie française de Bözingen |
+| Prénoms | « Rodolphe, ép[oux] Thiennet[?] ». Le nom de l'épouse est petit et serré [?] | « **Marie Rosa** » |
 | Professions | « **homme de lettres** » | « *f[emm]e Sorgen* », souligné |
 | Domicile | « Paris » | « **Niort** » |
 
@@ -42,7 +42,7 @@ En-tête de nom : « **Salis.** ». Les renvois sont donnés en volume / case.
 | « *née à Paris le 27 Octobre 1881* » | **Françoise Geneviève Sara**, avec au-dessus « *ou sa succession* » | « *mineure* », puis « *Ép[ou]se Ranche[r?]* » | Paris, Nantes, St-Germain-en-Laye | 113 / 125 | 297 / 25 |
 | « *ép[ou]x Milsant[?]* » ; « *né le 24 août[?] 1903[?]/188?* » (chiffres surchargés) | **Jacques Louis Jean Rodolphe** |  | Paris, St-Germain-en-Laye | 113 | 298 |
 |  | **Sara (ou Françoise Geneviève Sara)**, ligne suivante « *ou Germaine Sara[?]* » | « *f[emm]e Ranche* » | St-Germain-en-Laye ; « *ou Lezay[?]-le-Château[?]* » ; Nantes ; Paris ; **Marigny-Brizay** | 125 / 113 | 4 / 297 |
-|  | **Suzanne Antoinette Joséphine** | « *divorcée de Clerte Albert* » [F] (relecture). La première copie lisait « Clerté[?]-Albert[?] » | Châtellerault, Paris | **128** (et non 138) | 543 |
+|  | **Suzanne Antoinette Joséphine** | « *divorcée de Clerte Albert* » [F] | Châtellerault, Paris | **128** | 543 |
 
 Notes :
 - Les deux premières lignes sont barrées. Le renvoi a été reporté ailleurs ou le compte soldé [S].
@@ -93,7 +93,7 @@ Service de la publicité foncière, commune des Ormes (86).
   - Extrait de la vente par M. et Mme GOURON à M. CRON, Me PERCEVAULT, notaire aux Ormes-sur-Vienne, 12 juin 1939.
   - Transcrite à Châtellerault le 22 juin 1939, vol. 1963 n° 20.
   - Texte : « **Puits commun avec Doury.** »
-- « Extraits de l'acte de vente du 29.07.1951 (acquisition par M. RAYMOND AUDY) ». **C'est une erreur de la note** : l'acquéreur de 1951 est **Armand** Audy, avec son épouse. Raymond avait alors 19 ans [F] (acte de 1951).
+- « Extraits de l'acte de vente du 29.07.1951 (acquisition par M. RAYMOND AUDY) ». La note nomme Raymond. L'acquéreur de 1951 est **Armand** Audy, avec son épouse. Raymond avait alors 19 ans [F] (acte de 1951).
 - Elle reproduit ensuite l'extrait des « trois puits communs » et des confronts (voir § 5).
 
 ## 5. Vente LENIAUD → AUDY, 29 juillet 1951 (15 p.)
@@ -177,7 +177,7 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
   - Mme Adrienne Constance **RIMODEAU[?]**, épouse de M. Adrien Élie **CHAMPION**, cultivateur à Luchés[?] ;
   - M. Pierre **RIMODEAU[?]**, cultivateur, et Mme Julienne **MOREAU[?]**, à Vaigné[?].
 - Le bien appartenait en propre à Mme Marie Rose **CARRY[?]**, épouse **Naturel**, décédée aux Ormes le 11 mars 1917.
-  - Donation entre époux : Me **Mahoudeau** (Marie-Pierre-Henri, Les Ormes, minutes 1879-1884), 22 mai 1883. La graphie « Maboudeau » est réfutée [F] (Cercle généalogique poitevin).
+  - Donation entre époux : Me **Mahoudeau** (Marie-Pierre-Henri, Les Ormes, minutes 1879-1884), 22 mai 1883 [F] (Cercle généalogique poitevin).
   - Héritiers : Pierre Rimodeau et Mme Champion, cousins germains.
   - Inventaire : Me Couty, 6 septembre 1917.
 - Elle l'avait recueilli de sa mère, Mme Anne **RIMODEAU**, veuve de Jules **CARRY**.
