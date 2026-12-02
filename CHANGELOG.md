@@ -57,6 +57,7 @@ Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `
 - Les registres 4 Q de Châtellerault n’ont pas été ouverts en ligne (portail anti-robots) : tag [ÀV], liste dans `actes.html#hypotheques`.
 - Plan cadastral : Archives d’Argenson, C 55-1 (section A, 1831, mise à jour 1958).
 - « Ou Sahli » est une autre graphie de Salis, pas le nom de Marie Rosa. Elle reste femme Sorgen, née à Boujean / Boujouan / Bonzingen, le même lieu.
+- Les clichés Salis sont la table alphabétique du répertoire, pas les transcriptions. Même bureau que la villa (Châtellerault) : Les Ormes et Naintré. Cases prouvées, parcelles non lues. Achats déjà établis : vigne de 1890 et Tour de 1892. La villa s’arrête à Fauyaume, 29 mars 1903. Les cases 113 (1897-1902) sont l’endroit où chercher une vente des héritiers.
 
 ## Style
 
