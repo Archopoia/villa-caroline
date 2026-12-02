@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Villa Caroline — dossier pour l’architecte</title>
-<meta name="description" content="Villa Caroline, 13 rue Pierre-d’Argenson aux Ormes. Synthèse pour l’architecte : histoire, foncier, PLU, risques, travaux.">
+<meta name="description" content="Villa Caroline, 13 rue Pierre-d’Argenson aux Ormes. La maison est sur AB 237, avec ses jardins. Dossier pour l’architecte.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,15 +15,17 @@
 <header class="site-nav" role="navigation" aria-label="Sections du site">
   <div class="site-nav-inner">
     <a class="site-brand" href="index.html">Villa Caroline</a>
-    <nav class="site-tabs" aria-label="Catégories">
+        <nav class="site-tabs" aria-label="Catégories">
       <a href="index.html" class="is-active">Accueil</a>
       <a href="histoire.html">Histoire</a>
+      <a href="proprietaires.html">Propriétaires &amp; généalogie</a>
+      <a href="actes.html">Actes &amp; hypothèques</a>
+      <a href="foncier.html">Parcelles</a>
       <a href="architecture.html">Architecture</a>
-      <a href="foncier.html">Foncier</a>
       <a href="urbanisme.html">Urbanisme</a>
       <a href="risques.html">Risques</a>
       <a href="travaux.html">Travaux</a>
-      <a href="archives.html">Archives</a>
+      <a href="archives.html">Archives &amp; recherche</a>
       <a href="a-verifier.html">À vérifier</a>
     </nav>
   </div>
@@ -33,7 +35,7 @@
   <div class="hero-inner">
     <h1>Villa Caroline</h1>
     <p class="subtitle">13 rue Pierre-d’Argenson, 86220 Les Ormes<br>Dossier pour l’architecte, mis à jour le 2 décembre 2026</p>
-    <a class="hero-cta" href="#alerte-numero-13">Les points qui commandent le projet</a>
+    <a class="hero-cta" href="#faits">Les points qui commandent le projet</a>
   </div>
 </header>
 <div class="layout">
@@ -42,8 +44,9 @@
       <summary>Sommaire</summary>
       <span class="rail-label">Sommaire</span>
       <div class="toc-links">
-        <a href="#alerte-numero-13">Le n° 13</a>
+        <a href="#vente">La vente de 2026</a>
         <a href="#faits">Faits utiles</a>
+        <a href="#chaine">Chaîne</a>
         <a href="#attention">Points d’attention</a>
         <a href="#desaccords">Lectures qui divergent</a>
         <a href="#onglets">Les onglets</a>
@@ -63,82 +66,88 @@
     </table>
     <p>Les surfaces et distances marquées « calcul » sont des ordres de grandeur tirés des géométries publiques, pas un relevé de géomètre.</p></div>
 
-    <h2 id="alerte-numero-13">Deux biens, un même numéro</h2>
-    <div class="alert">
-      <p><strong>AB 143 n’est pas dans la vente du 17 mars 2026.</strong> DVF enregistre ce jour-là une mutation au « 13 rue Pierre-d’Argenson », pour 345&nbsp;000&nbsp;€. Les parcelles vendues sont AB&nbsp;73, 87, 88, 89, 90, 236 et 237, soit environ 2&nbsp;885&nbsp;m². Les locaux sont une maison de 182&nbsp;m² (6 pièces), une maison de 28&nbsp;m² et une dépendance, rattachés à AB&nbsp;236. <strong>AB&nbsp;143 ne figure pas dans cette mutation</strong> <span class="tag tag-f">[F]</span>.</p>
-      <p>Deux propriétés partagent donc, au moins dans les actes, le n°&nbsp;13 : celle d’AB&nbsp;143 (la parcelle à la piscine, 366&nbsp;m²) et l’ensemble AB&nbsp;236-237 avec ses jardins. Avant tout plan, il faut le titre, la fiche d’immeuble ou le relevé de propriété. C’est l’unité foncière, les parcelles d’un même propriétaire, qui sert de terrain d’assiette au PLU <span class="tag tag-av">[ÀV]</span>.</p>
-      <p>Hypothèse, non tranchée : le n°&nbsp;13 couvre deux biens distincts, ou bien la villa fait partie de l’ensemble vendu en 2026 <span class="tag tag-h">[H]</span>. Seul le titre le dit.</p>
-      <p class="source-line">→ <a href="https://app.dvf.etalab.gouv.fr/">DVF Etalab</a> · API <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">section AB</a> · détail dans <a href="foncier.html#vente-2026">Foncier</a></p>
+    <h2 id="vente">La vente de 2026 est celle de la villa</h2>
+    <div class="callout">
+      <p>La vente du 17 mars 2026 (AB&nbsp;73, 87, 88, 89, 90, 236, 237 ; 345&nbsp;000&nbsp;€) est celle de la villa et de ses jardins <span class="tag tag-f">[F]</span>. AB&nbsp;143 est une parcelle voisine, étrangère à la propriété <span class="tag tag-f">[F]</span> (ANF, actes de 1951 et de 1958). Les acquéreurs ne sont pas nommés ici : identité non publiée. L’acte de vente n’a pas été lu <span class="tag tag-av">[ÀV]</span>.</p>
+      <p class="source-line">→ <a href="foncier.html#vente-2026">Parcelles</a> · <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">DVF, section AB</a></p>
     </div>
 
     <h2 id="faits">Ce qui est déjà solide</h2>
     <div class="fact-grid">
       <div class="fact"><b>Adresse</b><span>13 rue Pierre-d’Argenson, Les Ormes (86183)</span></div>
-      <div class="fact"><b>Parcelle</b><span>AB 143 · 86183000AB0143 · 366 m², non arpentée</span></div>
-      <div class="fact"><b>Document</b><span>PLU communal, approuvé le 10 septembre 2018, zone UA</span></div>
-      <div class="fact"><b>Protection</b><span>Pas monument historique. Trois périmètres d’abords de 500 m</span></div>
-      <div class="fact"><b>Volume</b><span>Déjà là en 1950-1965. Piscine au plus tard en 2000-2005</span></div>
-      <div class="fact"><b>Attribution</b><span>AGORHA : « une villa aux Ormes en 1890 ». Pas le n° 13</span></div>
+      <div class="fact"><b>Maison</b><span>AB 237 · 86183000AB0237 · ≈ 160 m², entièrement bâtie</span></div>
+      <div class="fact"><b>Jardins</b><span>AB 87, 88, 89, 90 · dépendances AB 236 · jardin AB 73</span></div>
+      <div class="fact"><b>Document</b><span>PLU communal, 10 septembre 2018, zone UA sur toute l’unité</span></div>
+      <div class="fact"><b>Protection</b><span>Pas de monument historique sur la villa. Abords de 500 m. Parc classé à ≈ 11,5 m</span></div>
+      <div class="fact"><b>Audy</b><span>Achat du 29 juillet 1951. La vente de 2026 clôt cette période</span></div>
     </div>
-    <p>La maison que l’on appelle Villa Caroline correspond, dans la monographie, à la parcelle AB&nbsp;143 <span class="tag tag-f">[F]</span>. Ce lien d’usage n’est pas un titre. La carte postale « Villa Marie-Louise », vers 1903, prouve le nom sur cette rue, pas que le bâtiment photographié soit exactement le n°&nbsp;13 <span class="tag tag-f">[F]</span> pour le nom, <span class="tag tag-h">[H]</span> pour l’identification. Le récit Deglane / Salis / Marie-Louise / Audy est une tradition locale, un seul courant repris par l’office de tourisme, la presse et un blog <span class="tag tag-s">[S]</span>.</p>
-    <p class="source-line">→ <a href="https://cadastre.data.gouv.fr/map?style=ortho&amp;parcelleId=86183000AB0143">Cadastre, AB 143</a><br>
-    → <a href="histoire.html#en-quelques-mots">Histoire, le résumé de la monographie</a></p>
+    <p>La monographie plaçait la maison sur AB&nbsp;143 : c’était une erreur. Les titres la placent sur AB&nbsp;86, aujourd’hui AB&nbsp;237 <span class="tag tag-f">[F]</span>. La carte postale « Villa Marie-Louise », vers 1903, prouve le nom sur cette rue, pas que le bâtiment photographié soit exactement le n°&nbsp;13 <span class="tag tag-f">[F]</span> pour le nom, <span class="tag tag-h">[H]</span> pour l’identification. Les actes prouvent Audy depuis le 29 juillet 1951 <span class="tag tag-f">[F]</span>. Ils ne nomment ni Salis ni Marie-Louise, et remontent à 1903 (maison) et 1875 (surplus) <span class="tag tag-f">[F]</span>.</p>
+    <p class="source-line">→ <a href="https://cadastre.data.gouv.fr/map?style=ortho&amp;parcelleId=86183000AB0237">Cadastre, AB 237</a><br>
+    → <a href="proprietaires.html">Propriétaires, la chaîne</a></p>
+
+    <h2 id="chaine">La chaîne, en cinq lignes</h2>
+    <ol>
+      <li><strong>2026.</strong> Vente DVF des sept parcelles, 345&nbsp;000&nbsp;€. Acquéreurs non publiés <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span>.</li>
+      <li><strong>1951-2026, famille Audy.</strong> Armand Audy et Yvette Lepage achètent le 29 juillet 1951 (1&nbsp;000&nbsp;000&nbsp;F). Ils ajoutent AB&nbsp;73 en 1958. Leur fils Raymond (1932-1996), époux de Caroline Walde, ajoute AB&nbsp;88, 89 et 90 en 1988. Héritiers de 1996 à 2026 <span class="tag tag-av">[ÀV]</span>.</li>
+      <li><strong>1924-1951.</strong> Huault, médecin, réunit la maison et le surplus. Puis Cherigny[?], puis Leniaud, professeur <span class="tag tag-f">[F]</span>.</li>
+      <li><strong>La maison, jusqu’en 1903.</strong> Schwab, veuve Baillet, Lagrange et Milord, Louis Fauyaume[?], comptable. Avant lui, le titre s’arrête <span class="tag tag-av">[ÀV]</span>.</li>
+      <li><strong>Le surplus, jusqu’en 1875.</strong> Bertin, Naturel et Rimodeau, Marie Rose Carry, Anne Rimodeau veuve Carry, Pierre Blot et Caroline Mauny <span class="tag tag-f">[F]</span>.</li>
+    </ol>
 
     <h2 id="attention">Points d’attention pour l’architecte</h2>
     <ol>
-      <li><strong>L’unité foncière d’abord.</strong> AB&nbsp;143 (366&nbsp;m², piscine visible sur l’orthophoto) n’est pas dans la vente du 17 mars 2026. AB&nbsp;144, contiguë au sud, porte un bâti cadastral d’environ 102&nbsp;m² : ce n’est pas un simple jardin <span class="tag tag-f">[F]</span> pour le bâti, calcul pour la surface. La monographie disait qu’elle « prolonge le jardin » <span class="tag tag-f">[F]</span> pour la contenance de 144&nbsp;m². Les deux phrases restent. Il faut relire <span class="tag tag-av">[ÀV]</span>. Voir <a href="foncier.html">Foncier</a>.</li>
-      <li><strong>Zone UA du PLU de 2018.</strong> Emprise au sol non réglementée, destinations larges (un gîte ou des chambres d’hôtes ne sont pas dans les interdits lus). Une extension sans nouveau logement n’impose pas de stationnement. En face : alignement sur rue, au moins une limite séparative, 9&nbsp;m à l’égout et 12&nbsp;m au faîtage (ou la hauteur existante), toiture de 22° à 50° en ardoise ou tuile brun-rouge, enduit couleur de pierre, clôture de 2&nbsp;m, murs anciens en pierre à préserver <span class="tag tag-f">[F]</span>. Voir <a href="urbanisme.html">Urbanisme</a>.</li>
-      <li><strong>Stationnement.</strong> Tout nouveau logement exige 2 places hors voirie. Sur 366&nbsp;m² déjà très bâtis, avec une piscine, c’est quasi irréalisable <span class="tag tag-h">[H]</span>. Diviser la maison, ou la faire passer à l’hôtellerie, pose d’abord cette question. L’article 7 laisse aussi une appréciation : le stationnement « correspond à la destination » <span class="tag tag-f">[F]</span>.</li>
-      <li><strong>ABF.</strong> La parcelle classée la plus proche (AB&nbsp;172, domaine du château) est à environ 7&nbsp;m <span class="tag tag-s">[S]</span> (calcul ; un autre calcul donne environ 6,5&nbsp;m). Trois tampons de 500&nbsp;m, pas de périmètre délimité des abords. La covisibilité est très probable <span class="tag tag-h">[H]</span>. C’est l’ABF qui en juge. Compter sur son accord : déclaration préalable en 2 mois, permis en 3 ou 4 mois <span class="tag tag-f">[F]</span>. Un rendez-vous préalable à l’UDAP 86 est la bonne première démarche.</li>
-      <li><strong>Le PLUi arrive.</strong> Le PLU communal s’applique jusqu’au PLUi du Grand Châtellerault, dont l’approbation est annoncée pour 2029 <span class="tag tag-s">[S]</span> pour le calendrier annoncé, <span class="tag tag-f">[F]</span> pour la procédure au GPU. Après le débat du PADD, un sursis à statuer est possible (art. L153-11). La date de ce débat n’est pas connue <span class="tag tag-av">[ÀV]</span>.</li>
-      <li><strong>Argiles.</strong> Le PLU de 2018 dit un aléa retrait-gonflement « faible » en zone UA <span class="tag tag-f">[F]</span>. Géorisques, au point, dit une exposition « moyenne » <span class="tag tag-f">[F]</span>. Étude de sol pour toute fondation nouvelle. Sismicité de zone 3, radon de catégorie 1. La parcelle est hors de l’emprise PM1 lue au GPU (l’assiette la plus proche est à environ 136&nbsp;m) <span class="tag tag-f">[F]</span> et calcul. Le PPRI est en révision : le zonage futur reste à lire <span class="tag tag-av">[ÀV]</span>. Voir <a href="risques.html">Risques</a>.</li>
-      <li><strong>Bruit.</strong> AB&nbsp;143 est dans un secteur affecté par le bruit d’une voie classée (le PLU cite la RD910 et la voie ferrée) <span class="tag tag-f">[F]</span>. Isolation acoustique minimale pour une construction neuve d’habitation ou d’hébergement <span class="tag tag-s">[S]</span>. La catégorie de la voie n’a pas été lue <span class="tag tag-av">[ÀV]</span>.</li>
-      <li><strong>Jardins voisins protégés.</strong> Les « espaces jardinés » L151-19, élément n°&nbsp;28, ne couvrent pas AB&nbsp;143 (0&nbsp;%). AB&nbsp;89 et AB&nbsp;90 y sont à 100&nbsp;%, AB&nbsp;87 à environ 46&nbsp;% <span class="tag tag-f">[F]</span> et calcul. Seules les annexes liées à l’habitation y sont admises. Toute recomposition foncière avec ces terrains garde cette contrainte.</li>
-      <li><strong>Histoire foncière, pour l’argumentaire.</strong> Matrices napoléoniennes et fichiers DFI : voir si AB&nbsp;143 a été détachée du domaine. C’est une hypothèse <span class="tag tag-h">[H]</span>, utile auprès de l’ABF si les pièces la confirment. Pistes dans <a href="archives.html#pistes-2026">Archives</a>.</li>
+      <li><strong>L’unité foncière.</strong> AB&nbsp;236 + 237 + 87 + 88 + 89 + 90 forment un seul tenant d’environ 1&nbsp;905&nbsp;m² (calcul), plus AB&nbsp;73, environ 7&nbsp;a 60 (acte) <span class="tag tag-f">[F]</span>. C’est le terrain d’assiette. Voir <a href="foncier.html">Parcelles</a>.</li>
+      <li><strong>Zone UA du PLU de 2018.</strong> AB&nbsp;237 et toute l’unité sont en UA <span class="tag tag-f">[F]</span>. Emprise au sol non réglementée, destinations larges. En face : alignement sur rue, au moins une limite séparative, 9&nbsp;m à l’égout et 12&nbsp;m au faîtage (ou la hauteur existante), toiture de 22° à 50° en ardoise ou tuile brun-rouge, enduit couleur de pierre, clôture de 2&nbsp;m, murs anciens en pierre à préserver <span class="tag tag-f">[F]</span>. Voir <a href="urbanisme.html">Urbanisme</a>.</li>
+      <li><strong>Stationnement.</strong> Tout nouveau logement exige 2 places hors voirie <span class="tag tag-f">[F]</span>. AB&nbsp;237 est bâtie en totalité. Créer ces places sur la seule parcelle de la maison est très contraint <span class="tag tag-h">[H]</span>. La piscine visible sur l’orthophoto est sur AB&nbsp;143, qui n’est pas dans l’unité <span class="tag tag-f">[F]</span>.</li>
+      <li><strong>ABF.</strong> Le parc classé (AB&nbsp;172) est à environ 11,5&nbsp;m d’AB&nbsp;237 (calcul ; environ 18&nbsp;m depuis AB&nbsp;87, environ 43&nbsp;m depuis AB&nbsp;236). Trois tampons de 500&nbsp;m, pas de périmètre délimité des abords. La covisibilité est très probable <span class="tag tag-h">[H]</span>. C’est l’ABF qui en juge. Compter sur son accord <span class="tag tag-f">[F]</span>.</li>
+      <li><strong>Les jardins protégés sont ceux de la villa.</strong> L’élément L151-19 n°&nbsp;28 couvre AB&nbsp;88, 89, 90 et 73 à 100&nbsp;%, AB&nbsp;87 à environ 46&nbsp;%, AB&nbsp;236 et 237 à 0&nbsp;% <span class="tag tag-f">[F]</span> et calcul. Environ 49&nbsp;% de l’unité contiguë. Seules les annexes liées à l’habitation y sont admises. Les constructions nouvelles se concentrent sur AB&nbsp;236, 237 et la partie libre d’AB&nbsp;87.</li>
+      <li><strong>Le PLUi arrive.</strong> Le PLU communal s’applique jusqu’au PLUi du Grand Châtellerault, dont l’approbation est annoncée pour 2029 <span class="tag tag-s">[S]</span> pour le calendrier, <span class="tag tag-f">[F]</span> pour la procédure. Après le débat du PADD, un sursis à statuer est possible. La date de ce débat n’est pas connue <span class="tag tag-av">[ÀV]</span>.</li>
+      <li><strong>Argiles, radon, séisme, inondation.</strong> Zone de sismicité 3 et radon de catégorie 1 valent pour toute la commune <span class="tag tag-f">[F]</span>. Le PLU de 2018 dit un aléa argile « faible » en UA ; Géorisques, au point, dit « moyenne » <span class="tag tag-f">[F]</span>. La distance d’environ 136&nbsp;m à l’enveloppe PM1 a été mesurée depuis AB&nbsp;143. Elle est à refaire pour AB&nbsp;237 et pour AB&nbsp;73, plus au sud <span class="tag tag-av">[ÀV]</span>. Voir <a href="risques.html">Risques</a>.</li>
+      <li><strong>Bruit.</strong> AB&nbsp;237 et toute l’unité, ainsi qu’AB&nbsp;73, sont dans le secteur affecté par le bruit (100&nbsp;%) <span class="tag tag-f">[F]</span>. Isolation acoustique minimale pour une construction neuve d’habitation ou d’hébergement <span class="tag tag-s">[S]</span>. La catégorie de la voie n’a pas été lue <span class="tag tag-av">[ÀV]</span>.</li>
     </ol>
 
     <h2 id="desaccords">Là où les sources ne disent pas la même chose</h2>
-    <p>On ne choisit pas. Le détail est dans l’onglet indiqué.</p>
     <ul>
-      <li><strong>« Art déco ».</strong> La monographie lit cette mention dans le PLU <span class="tag tag-f">[F]</span>. Le règlement écrit et le rapport de présentation, relus le 2 décembre 2026, ne contiennent pas la chaîne <span class="tag tag-f">[F]</span> pour cette absence. Légende ou plan graphique <span class="tag tag-av">[ÀV]</span>. <a href="urbanisme.html#art-deco">Urbanisme</a>.</li>
-      <li><strong>AB 144.</strong> « Prolonge le jardin » dans la monographie. Le cadastre y montre un bâtiment dur d’environ 102&nbsp;m². <a href="foncier.html#ab-144">Foncier</a>.</li>
-      <li><strong>Argiles.</strong> « Faible » dans le rapport de PLU de 2018, « moyenne » sur Géorisques. <a href="risques.html#argiles">Risques</a>.</li>
-      <li><strong>Dates du château.</strong> Démolition du corps central en 1821, 1822 ou 1823 selon la source. Reconstruction en 1904-1908 (Mérimée), 1903-1908 (Cachau, site), ou « fin du XIX<sup>e</sup> et tout début du XX<sup>e</sup> » (Inventaire). <a href="histoire.html#dates-chateau">Histoire</a>.</li>
-      <li><strong>PPRI.</strong> Hors de l’enveloppe PM1 lue au GPU, à environ 136&nbsp;m. Le plan est en révision, et une autre note de la même journée laissait le zonage de la parcelle à confirmer sur la pièce de la DDT. <a href="risques.html#ppri">Risques</a>.</li>
-      <li><strong>Carte postale.</strong> Le premier plan ne montre pas, à l’œil, la façade éclectique actuelle <span class="tag tag-h">[H]</span>. <a href="histoire.html#carte-postale-vigilance">Histoire</a>.</li>
-      <li><strong>Pierre de Fontaine, bow-window de fer.</strong> Aucune source poitevine pour la première. Aucune pièce pour le second. <a href="architecture.html#corrections">Architecture</a>.</li>
+      <li><strong>AB 143.</strong> La monographie y plaçait la maison. Les titres la placent sur AB&nbsp;237. On ne garde pas les deux lectures. <a href="foncier.html#ab-143">Parcelles</a>.</li>
+      <li><strong>Salis.</strong> La tradition en fait le commanditaire. Les tables hypothécaires contiennent bien la famille, sans parcelle. Les actes de la villa ne la nomment pas. <a href="proprietaires.html#salis">Propriétaires</a>.</li>
+      <li><strong>La piscine.</strong> On l’attribuait aux Audy. Elle est sur AB&nbsp;143, qui n’était pas à eux d’après l’ANF. Tradition douteuse <span class="tag tag-s">[S]</span>, ou bassin sur 87, 89 ou 90 <span class="tag tag-av">[ÀV]</span>. <a href="architecture.html#transformations">Architecture</a>.</li>
+      <li><strong>« Art déco ».</strong> La monographie lit cette mention dans le PLU <span class="tag tag-f">[F]</span>. Le règlement écrit et le rapport de présentation, relus le 2 décembre 2026, ne contiennent pas la chaîne <span class="tag tag-f">[F]</span>. <a href="urbanisme.html#art-deco">Urbanisme</a>.</li>
+      <li><strong>Argiles.</strong> « Faible » dans le rapport de 2018, « moyenne » sur Géorisques. <a href="risques.html#argiles">Risques</a>.</li>
+      <li><strong>Dates du château.</strong> Démolition du corps central en 1821, 1822 ou 1823. Reconstruction en 1904-1908, 1903-1908, ou plus largement « fin du XIX<sup>e</sup> ». <a href="histoire.html#dates-chateau">Histoire</a>.</li>
+      <li><strong>Jour de l’acte Aubron.</strong> 13 ou 18 décembre 1958 <span class="tag tag-av">[ÀV]</span>. <a href="actes.html#acte-1958">Actes</a>.</li>
     </ul>
 
     <h2 id="onglets">Où lire la suite</h2>
     <div class="tab-jump">
       <a href="histoire.html">Histoire</a>
+      <a href="proprietaires.html">Propriétaires &amp; généalogie</a>
+      <a href="actes.html">Actes &amp; hypothèques</a>
+      <a href="foncier.html">Parcelles</a>
       <a href="architecture.html">Architecture</a>
-      <a href="foncier.html">Foncier</a>
       <a href="urbanisme.html">Urbanisme</a>
       <a href="risques.html">Risques</a>
       <a href="travaux.html">Travaux</a>
-      <a href="archives.html">Archives</a>
+      <a href="archives.html">Archives &amp; recherche</a>
       <a href="a-verifier.html">À vérifier</a>
-      <a href="recherche.html">Contrôles déjà faits</a>
     </div>
-    <p>La monographie de novembre 2026, relue le 2 décembre, est entière : l’histoire reste dans <a href="histoire.html">Histoire</a>, la description de la maison dans <a href="architecture.html">Architecture</a>, la parcelle dans <a href="foncier.html">Foncier</a>, le zonage dans <a href="urbanisme.html">Urbanisme</a>, la liste ouverte dans <a href="a-verifier.html">À vérifier</a>. Les dépouillements (tables, recensements, actes) restent dans <a href="recherche.html">Recherche</a>. Les pièces numérisées restent dans <a href="archives.html">Archives</a>.</p>
+    <p>L’histoire du bourg et la tradition Deglane / Salis restent dans <a href="histoire.html">Histoire</a>. La chaîne et l’arbre sont dans <a href="proprietaires.html">Propriétaires</a>. Les pièces et le répertoire hypothécaire sont dans <a href="actes.html">Actes</a>. Les contrôles déjà faits sont dans <a href="recherche.html">Recherche</a>, rattaché à l’onglet Archives.</p>
   </main>
   <aside class="explore" aria-label="Accès">
     <div class="explore-block">
       <span class="rail-label">Accès rapides</span>
       <div class="quick-links">
-        <a href="#alerte-numero-13">Le n° 13</a>
-        <a href="#attention">Points d’attention</a>
-        <a href="foncier.html#vente-2026">Vente du 17 mars 2026</a>
+        <a href="#vente">Vente de 2026</a>
+        <a href="#chaine">Chaîne</a>
+        <a href="foncier.html#la-parcelle">AB 237</a>
         <a href="urbanisme.html#regles-ua">Règles de la zone UA</a>
         <a href="travaux.html#checklist">Checklist avant travaux</a>
-        <a href="recherche.html">Contrôles (Recherche)</a>
+        <a href="actes.html#pieces">Les pièces</a>
       </div>
     </div>
   </aside>
 </div>
 <footer class="site-foot">
-  <p>Mis à jour le 2 décembre 2026. Aucun service n’a été contacté pour les volets foncier, architecture et travaux de cette date. Les tags et les liens sont ceux des pièces lues.</p>
+  <p>Mis à jour le 2 décembre 2026. Aucun tiers n’a été contacté pour cette mise à jour. Les acquéreurs de mars 2026 ne sont pas nommés. Les tags et les liens sont ceux des pièces lues.</p>
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <script>

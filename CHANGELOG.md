@@ -1,0 +1,62 @@
+# Conventions du dossier
+
+Mise à jour du 2 décembre 2026. La maison est **AB 237** (ex-AB 86). AB 143 est la parcelle voisine. On ne la cite que pour expliquer l’erreur ancienne ou pour décrire le voisin (piscine, 366 m²).
+
+## Onglets
+
+L’ordre est fixe. Le libellé visible et le fichier :
+
+1. Accueil — `index.html`
+2. Histoire — `histoire.html`
+3. Propriétaires & généalogie — `proprietaires.html`
+4. Actes & hypothèques — `actes.html`
+5. Parcelles — `foncier.html` (le nom de fichier ne change pas : les ancres anciennes pointent dessus)
+6. Architecture — `architecture.html`
+7. Urbanisme — `urbanisme.html`
+8. Risques — `risques.html`
+9. Travaux — `travaux.html`
+10. Archives & recherche — `archives.html`
+11. À vérifier — `a-verifier.html`
+
+`recherche.html` reste une page réelle. Son menu marque « Archives & recherche ». On n’en fait pas un douzième onglet.
+
+Le menu est le bloc `<nav class="site-tabs">` de chaque page. Une page nouvelle reprend ce bloc, avec `is-active` sur son onglet.
+
+## Tags
+
+Chaque affirmation porte un tag et une source.
+
+- **[F]** fait lu sur une pièce, une archive ou une donnée ouverte, avec lien.
+- **[S]** source secondaire, tradition rapportée, ou calcul sur une donnée ouverte.
+- **[H]** hypothèse. On ne la présente pas comme un fait.
+- **[ÀV]** lecture incertaine, ou pièce encore à ouvrir.
+
+Une graphie douteuse garde son `[?]`. On n’invente pas un volume, une case, une distance ou un nom qui n’est pas sur la pièce. Les acquéreurs de mars 2026 restent « identité non publiée ». On ne publie pas de coordonnées privées.
+
+## Sources
+
+Les pièces lues sont dans `docs/sources/` :
+
+- `1951-07-29_Vente_LENIAUD_a_AUDY.pdf`
+- `Vente_CTS_AUBRON_a_AUDY.pdf`
+- `ANF_2025_04756194.pdf`
+- `Note_servitudes_titres_anterieurs.pdf`
+- `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`
+- `transcriptions.md` — lecture suivie
+- `thumbs/` — vignettes des PDF, pour les cartes d’`actes.html`
+
+Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `actes.html#pieces`. L’arbre des propriétaires, `proprietaires.html#arbre`, lie chaque maillon à la pièce qui le nomme. La branche Salis est séparée de la chaîne de la villa : le répertoire cite des personnes, pas des parcelles.
+
+## Compléments du 2 décembre 2026, après-midi
+
+- Suzanne Salis : vol. 128 case 543, « divorcée de Clerte Albert ». Le 138 de la première transcription est une erreur de lecture.
+- Notaire : Mahoudeau, pas Maboudeau. Me Daniel Couty (1884-1923) n’est pas l’architecte Alexandre Couty.
+- Architecte : Fernand Milord, pas Ferdinand. Garderie des Ormes (Archives d’Argenson, C 55-3). Pas d’attribution de la villa.
+- Les bornes de dates des volumes 113, 125 et 128 sont déduites de l’état civil : tag [S].
+- Julie Contreau et le notaire Joseph-Hilaire Contreau : parenté [H] seulement.
+- Les registres 4 Q de Châtellerault n’ont pas été ouverts en ligne (portail anti-robots) : tag [ÀV], liste dans `actes.html#hypotheques`.
+- Plan cadastral : Archives d’Argenson, C 55-1 (section A, 1831, mise à jour 1958).
+
+## Style
+
+Français, sobre. Les styles communs sont dans `assets/site.css` (`.tag-f`, `.tag-s`, `.tag-h`, `.tag-av`, `.src-card`, `.own`). Le script commun est `assets/site.js`.
