@@ -57,10 +57,10 @@
 
   /* Tag tips */
   const TIPS = {
-    f: "Fait établi - document, archive ou photo contrôlée",
-    s: "Source secondaire - tradition, presse, blog, OT",
-    h: "Hypothèse plausible - pas encore prouvée",
-    av: "À vérifier - cité ailleurs, pas contrôlé sur pièce",
+    f: "Fait lu sur une pièce, une archive ou une donnée publique",
+    s: "Source secondaire, tradition rapportée, ou calcul",
+    h: "Hypothèse : raisonnable, pas encore prouvée",
+    av: "Lecture incertaine, ou pièce encore à ouvrir",
   };
   $$(".tag").forEach((el) => {
     const cls = [...el.classList].find((c) => c.startsWith("tag-") && c !== "tag");
@@ -283,13 +283,17 @@
   /* Lightbox — delegated so restored article HTML still works */
   const articleRoot = $(".article");
   articleRoot?.addEventListener("click", (e) => {
-    const img = e.target.closest(".figure-wrap img, .article > p > img");
+    const img = e.target.closest("figure.preuve img, .figure-wrap img, .article > p > img");
     if (!img || img.closest(".compare")) return;
+    const link = img.closest("a");
+    if (link && link.getAttribute("href")) e.preventDefault();
+    const src = (link && link.getAttribute("href")) || img.currentSrc || img.src;
     const cap =
+      img.closest("figure")?.querySelector("figcaption")?.innerText?.trim() ||
       img.closest(".figure-wrap")?.nextElementSibling?.textContent?.trim() ||
       img.alt ||
       "";
-    openLb(img.src, cap);
+    openLb(src, cap);
   });
   lb?.addEventListener("click", (e) => {
     if (e.target === lb || e.target.classList.contains("lightbox-close")) closeLb();

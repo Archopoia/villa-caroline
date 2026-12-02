@@ -984,3 +984,88 @@ body.is-editing .article {
 .src-card p { margin: 0 0 .45rem; }
 .src-card .links { display: flex; flex-wrap: wrap; gap: .35rem .6rem; }
 .src-card .links a { font-weight: 600; }
+
+/* Extrait montré à côté de la phrase qu'il prouve */
+figure.preuve {
+  margin: 1.15rem 0 1.45rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  text-align: left;
+}
+figure.preuve a { display: block; line-height: 0; }
+figure.preuve img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 28rem;
+  object-fit: contain;
+  object-position: left top;
+  background: #eceae4;
+  cursor: zoom-in;
+}
+figure.preuve figcaption {
+  padding: .75rem .95rem .9rem;
+  font-size: .92rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+figure.preuve figcaption q {
+  quotes: "« " " »";
+}
+.histoire-box {
+  background: #f7f3ea;
+  border-left: 4px solid var(--accent);
+  padding: .95rem 1.1rem .2rem;
+  margin: 0 0 1.35rem;
+}
+.fiche {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 0 .15rem;
+  scroll-margin-top: 4.2rem;
+}
+.fiche h3 { margin-top: 0; }
+abbr.gl, a.gl {
+  text-decoration: underline dotted;
+  text-underline-offset: .18em;
+  cursor: help;
+}
+.tag-legend {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .95rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .85rem 1rem .15rem;
+  margin: 1rem 0 1.35rem;
+  text-align: left;
+}
+.questions { display: grid; gap: .7rem; margin: 1rem 0 1.4rem; }
+.questions a.q {
+  display: block;
+  text-decoration: none;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .9rem 1rem;
+  color: var(--ink);
+}
+.questions a.q:hover { border-color: var(--accent); }
+.questions a.q strong { display: block; color: var(--accent); margin-bottom: .25rem; font-family: "Source Serif 4", Georgia, serif; font-size: 1.05rem; }
+details.annexe {
+  margin: 1rem 0 1.3rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: .35rem 1rem .15rem;
+  text-align: left;
+}
+details.annexe summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+  padding: .45rem 0;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.person-links {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .82rem;
+  color: var(--muted);
+  margin: -.2rem 0 1rem;
+}
