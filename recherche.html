@@ -792,6 +792,9 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
   a { color: inherit; text-decoration: none; }
   .compare { break-inside: avoid; }
 }
+.site-nav-inner { flex-wrap: wrap; }
+.site-tabs { flex: 1 1 16rem; min-width: 0; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+.site-tabs a { white-space: nowrap; font-size: .78rem; padding: .4rem .5rem; }
 </style>
 </head>
 <body class="mono-page">
@@ -799,10 +802,16 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
 <header class="site-nav" role="navigation" aria-label="Sections du site">
   <div class="site-nav-inner">
     <a class="site-brand" href="index.html">Villa Caroline</a>
-    <nav class="site-tabs">
-      <a href="index.html">Monographie</a>
+    <nav class="site-tabs" aria-label="Catégories">
+      <a href="index.html">Accueil</a>
+      <a href="histoire.html">Histoire</a>
+      <a href="architecture.html">Architecture</a>
+      <a href="foncier.html">Foncier</a>
+      <a href="urbanisme.html">Urbanisme</a>
+      <a href="risques.html">Risques</a>
+      <a href="travaux.html">Travaux</a>
       <a href="archives.html">Archives</a>
-      <a href="recherche.html" class="is-active">Recherche</a>
+      <a href="a-verifier.html">À vérifier</a>
     </nav>
   </div>
 </header>
@@ -812,7 +821,7 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
   <div class="hero-inner">
     <h1>Recherche</h1>
     <p class="subtitle">Contrôles, pistes écartées, pièces encore à ouvrir<br>
-    Complément de la <a href="index.html" style="color:inherit;text-decoration:underline">monographie</a></p>
+    Complément de l’<a href="histoire.html" style="color:inherit;text-decoration:underline">histoire</a>, mis à jour le 2 décembre 2026</p>
   </div>
 </header>
 <div class="layout">
@@ -835,7 +844,7 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
   </nav>
   <main class="article" id="contenu">
 <h1>Recherche : contrôles et pistes écartées</h1>
-<p><em>Complément à la <a href="index.html">monographie</a>. On y trouve ce qui a été lu, ce qui a été écarté et ce qui reste à ouvrir en salle. Les tags sont les mêmes : <strong><span class="tag tag-f">[F]</span> / <span class="tag tag-s">[S]</span> / <span class="tag tag-h">[H]</span> / <span class="tag tag-av">[ÀV]</span></strong>.</em></p>
+<p><em>Complément à l’<a href="histoire.html">histoire</a>. On y trouve ce qui a été lu, ce qui a été écarté et ce qui reste à ouvrir en salle. Cette page n’est pas un onglet : elle garde les contrôles de la monographie, à la même adresse. Les tags sont les mêmes : <strong><span class="tag tag-f">[F]</span> / <span class="tag tag-s">[S]</span> / <span class="tag tag-h">[H]</span> / <span class="tag tag-av">[ÀV]</span></strong>. La liste consolidée est dans <a href="a-verifier.html">À vérifier</a>.</em></p>
 <hr />
 <h2 id="salis-aux-ormes">Salis aux Ormes</h2>
 <h3 id="tables-décennales">Tables décennales</h3>
@@ -855,7 +864,7 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
 <p>La <strong>notice</strong> de l’inventaire après décès ne mentionne pas la commune des Ormes <span class="tag tag-f">[F]</span>. C’est le silence d’une <em>notice</em>, pas une conclusion sur le contenu des feuillets. Le dossier complet n’a pas été lu, et la présence éventuelle de la villa reste <span class="tag tag-h">[H]/[ÀV]</span>.</p>
 <p class="source-line">→ <a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">FranceArchives</a></p>
 <p>Des publications sur <button type="button" class="xref" data-xref="salis">Salis</button> et <button type="button" class="xref" data-xref="naintre">Naintré</button> (Oberthür, latourdenaintre.fr, bilan Gallica local) ne parlent pas de la villa des Ormes <span class="tag tag-f">[F]</span>. Cette absence vaut pour <em>ces</em> textes seulement, elle ne prouve pas que la villa n’existait pas.</p>
-<p>Dans le texte d’Oberthür (Académie de Touraine, tome 22, 2009, pages 243 à 275), on ne trouve ni Les Ormes, ni une maîtresse <span class="tag tag-f">[F]</span>. L’absence vaut pour ce texte seulement. Le mariage du 27 septembre 1881, la survie de Gabrielle Thiennet et la fille signalée par l’arbre collaboratif sont traités dans la <a href="index.html#rodolphe-salis">monographie</a>. Ils restent à contrôler sur l’acte <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span>.</p>
+<p>Dans le texte d’Oberthür (Académie de Touraine, tome 22, 2009, pages 243 à 275), on ne trouve ni Les Ormes, ni une maîtresse <span class="tag tag-f">[F]</span>. L’absence vaut pour ce texte seulement. Le mariage du 27 septembre 1881, la survie de Gabrielle Thiennet et la fille signalée par l’arbre collaboratif sont traités dans <a href="histoire.html#rodolphe-salis">Histoire</a>. Ils restent à contrôler sur l’acte <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span>.</p>
 <p class="source-line">→ <a href="http://academie-de-touraine.com/Tome_22_files/138_243-275.pdf">Académie de Touraine, Oberthür (PDF)</a><br />
 → <a href="https://latourdenaintre.fr/le-chateau/rodolphe-salis/">latourdenaintre.fr, Salis</a></p>
 <hr />
