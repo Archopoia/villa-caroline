@@ -60,6 +60,7 @@ Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `
 - Les clichés Salis sont la table alphabétique du répertoire, pas les transcriptions. Même bureau que la villa (Châtellerault) : Les Ormes et Naintré. Cases prouvées, parcelles non lues. Achats déjà établis : vigne de 1890 et Tour de 1892. La villa s’arrête à Fauyaume, 29 mars 1903. Les cases 113 (1897-1902) sont l’endroit où chercher une vente des héritiers.
 - La page Salis est 4 Q 48, vue 10. Le volume de Rodolphe est 97, case 148 (4 Q 153) : trois achats en 1890, pas la vigne du 7 novembre ni la Tour. Le 29 juin 1898, vente commune des cases 294, 296, 297 et 298, transcription 1055 n° 15, 38 100 F (4 Q 169). L’immeuble n’est pas nommé. La transcription se lit en salle.
 - Le cliché « ou Sahli » n’est pas la vue 10. C’est une autre ouverture, deux lignes (Rodolphe, homme de lettres ; Marie Rosa), volume et case hors cadre. 4 Q 47, où un nom Sahli se classerait, n’a pas de compte Sahli.
+- Les ouvertures lues sont enregistrées : 4 Q 48 vue 10, 4 Q 153 vue 53, 4 Q 169 vues 100 et 101, et la page entière de la vue 37 Lasserré. Elles sont montrées à côté du passage qui s’en sert.
 
 ## Style
 
