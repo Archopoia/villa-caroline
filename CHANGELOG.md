@@ -56,6 +56,7 @@ Une page qui cite une pièce la lie, avec sa date et sa nature. La galerie est `
 - Julie Contreau et le notaire Joseph-Hilaire Contreau : parenté [H] seulement.
 - Les registres 4 Q de Châtellerault n’ont pas été ouverts en ligne (portail anti-robots) : tag [ÀV], liste dans `actes.html#hypotheques`.
 - Plan cadastral : Archives d’Argenson, C 55-1 (section A, 1831, mise à jour 1958).
+- « Ou Sahli » est une autre graphie de Salis, pas le nom de Marie Rosa. Elle reste femme Sorgen, née à Boujean / Boujouan / Bonzingen, le même lieu.
 
 ## Style
 

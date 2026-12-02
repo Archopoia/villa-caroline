@@ -18,7 +18,7 @@ Imprimé « Table du Répertoire ». Les colonnes sont : Noms, Prénoms, Profess
 
 | Colonne | Ligne 1 | Ligne 2 |
 |---|---|---|
-| Noms | « **Salis** », avec au-dessus, d'une autre main : « *ou Sahli* » | dans la colonne des noms, souligné au crayon bleu : « *Née à Boujean[?] (Suisse) le 17 9bre 1879* ». La graphie se lit « Boujouan » ou « Bonjouan », « Boujean » est la lecture la plus probable [?] |
+| Noms | « **Salis** », avec au-dessus, d'une autre main : « *ou Sahli* ». Sahli est une autre graphie de Salis, pas le nom de Marie Rosa | dans la colonne des noms, souligné au crayon bleu : « *Née à Boujouan (Suisse) le 17 9bre 1879* ». Boujean, Boujouan et Bonzingen sont le même lieu |
 | Prénoms | « Rodolphe, ép[oux] Thiennet[?] ». Le nom de l'épouse est petit et serré ; la lecture « Theimer » est écartée par recoupement (voir proprietaires.md) [?] | « **Marie Rosa** » |
 | Professions | « **homme de lettres** » | « *f[emm]e Sorgen* », souligné |
 | Domicile | « Paris » | « **Niort** » |
