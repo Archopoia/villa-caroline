@@ -48,7 +48,7 @@ Notes :
 - Les deux premières lignes sont barrées. Le renvoi a été reporté ailleurs ou le compte soldé [S].
 - « (périgord) », placé en marge de Louis Philippe Gabriel, est le **nom de son épouse**, Périgord. Ce n'est pas une région (recoupement Geneanet, voir proprietaires.md) [S].
 - « ép. Caussin » en marge de Louis est le nom de l'épouse de Louis Salis, Joséphine Jeanne Caussin [S].
-- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** Elles ne donnent que les personnes et les renvois au répertoire (volume / case). Les biens se lisent seulement dans le répertoire et les registres de transcription correspondants [F].
+- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** L'imprimé est la table alphabétique (« TABLE du Répertoire ») : volume et case renvoient au répertoire des formalités. C'est la case du répertoire qui indique le volume et le numéro de la transcription, et c'est la transcription qui nomme la commune et les parcelles [F]. Le bureau des transcriptions de la villa, nommé par l'acte de 1951, est celui de Châtellerault. Les Ormes et Naintré en dépendent. Les achats déjà prouvés de Rodolphe dans cet arrondissement sont la vigne de Naintré (7 novembre 1890) et la Tour (17 août 1892), pas les parcelles de la Grande Rue. L'acte de 1951 s'arrête à Fauyaume, 29 mars 1903, et dit que l'origine n'est pas établie plus longuement.
 
 ## 3. Fiches d'immeuble / fiches personnelles (ANF_2025_04756194.pdf, 3 p.)
 
