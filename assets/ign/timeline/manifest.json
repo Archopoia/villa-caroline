@@ -11,21 +11,6 @@
   ],
   "frames": [
     {
-      "id": "cassini",
-      "title": "Cassini (XVIIIe)",
-      "year": 1780,
-      "kind": "map",
-      "note": "Avant le cadastre napoléonien. Cadre élargi (couche peu précise).",
-      "layer": "BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI",
-      "style": "normal",
-      "fmt": "image/png",
-      "z": 14,
-      "maxNativeZoom": 14,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=14&layer1=2&layer2=19&mode=single",
-      "file": "assets/ign/timeline/cassini.jpg",
-      "extent_m": 7823
-    },
-    {
       "id": "etat-major",
       "title": "État-major (1820–1866)",
       "year": 1840,
@@ -36,7 +21,8 @@
       "fmt": "image/jpeg",
       "z": 15,
       "maxNativeZoom": 15,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=15&layer1=1&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=15&l=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir la carte d’état-major",
       "file": "assets/ign/timeline/etat-major.jpg",
       "extent_m": 3912
     },
@@ -51,7 +37,8 @@
       "fmt": "image/jpeg",
       "z": 15,
       "maxNativeZoom": 15,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=15&layer1=0&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=15&l=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir le SCAN 50 de 1950",
       "file": "assets/ign/timeline/scan50-1950.jpg",
       "extent_m": 3912
     },
@@ -66,7 +53,8 @@
       "fmt": "image/png",
       "z": 18,
       "maxNativeZoom": 18,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=18&layer1=10&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=18&l=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir l’ortho 1950–1965",
       "file": "assets/ign/timeline/ortho-1950-1965.jpg",
       "extent_m": 489
     },
@@ -81,7 +69,8 @@
       "fmt": "image/png",
       "z": 16,
       "maxNativeZoom": 18,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=16&layer1=9&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=16&l=ORTHOIMAGERY.ORTHOPHOTOS.1965-1980$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir l’ortho 1965–1980",
       "file": "assets/ign/timeline/ortho-1965-1980.jpg",
       "extent_m": 1956
     },
@@ -96,7 +85,8 @@
       "fmt": "image/jpeg",
       "z": 18,
       "maxNativeZoom": 18,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=18&layer1=8&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=18&l=ORTHOIMAGERY.ORTHOPHOTOS2000-2005$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir l’ortho 2000–2005",
       "file": "assets/ign/timeline/ortho-2000-2005.jpg",
       "extent_m": 489
     },
@@ -112,6 +102,7 @@
       "z": 18,
       "maxNativeZoom": 19,
       "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=18&l=CADASTRALPARCELS.HISTO.2008-2013.PARCELS$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir le cadastre 2008–2013",
       "file": "assets/ign/timeline/cadastre-histo.jpg",
       "extent_m": 489
     },
@@ -127,6 +118,7 @@
       "z": 18,
       "maxNativeZoom": 18,
       "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=18&l=ORTHOIMAGERY.ORTHOPHOTOS2018$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir l’ortho 2018",
       "file": "assets/ign/timeline/ortho-2018.jpg",
       "extent_m": 489
     },
@@ -141,7 +133,8 @@
       "fmt": "image/jpeg",
       "z": 19,
       "maxNativeZoom": 19,
-      "link": "https://remonterletemps.ign.fr/comparer/?lon=0.6036084&lat=46.97484825&z=19&layer1=19&layer2=19&mode=single",
+      "link": "https://cartes.gouv.fr/explorer-les-cartes?c=0.6036084,46.97484825&z=19&l=ORTHOIMAGERY.ORTHOPHOTOS$GEOPORTAIL:OGC:WMTS(1;1;1;0)&permalink=yes",
+      "link_label": "Voir l’ortho actuelle",
       "file": "assets/ign/timeline/ortho-actuelle.jpg",
       "extent_m": 244
     },
@@ -157,6 +150,7 @@
       "z": 19,
       "maxNativeZoom": 19,
       "link": "https://cadastre.data.gouv.fr/map?style=ortho&parcelleId=86183000AB0237",
+      "link_label": "Voir la parcelle AB 237",
       "file": "assets/ign/timeline/cadastre-actuel.jpg",
       "extent_m": 244
     }

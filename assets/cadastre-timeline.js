@@ -74,8 +74,9 @@
       fig.className = "cadastre-frame";
       fig.id = `frame-${frame.id}`;
       const extent = frame.extent_m ? ` · ~${frame.extent_m} m de large` : "";
+      const linkLabel = frame.link_label || "Voir la couche";
       const link = frame.link
-        ? `<a class="cadastre-source" href="${escapeAttr(frame.link)}" target="_blank" rel="noopener">Voir la source IGN</a>`
+        ? `<a class="cadastre-source" href="${escapeAttr(frame.link)}" target="_blank" rel="noopener">${escapeHtml(linkLabel)}</a>`
         : "";
       fig.innerHTML = `
         <a href="${frame.file}" data-lightbox>
