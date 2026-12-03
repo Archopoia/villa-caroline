@@ -1218,3 +1218,14 @@ details.annexe summary {
   border-radius: 0;
 }
 .leaflet-tooltip.cadastre-label::before { display: none; }
+.cadastre-frame figcaption .cadastre-source {
+  display: inline-block;
+  margin-left: .35rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.cadastre-frame figcaption .cadastre-source::before {
+  content: "· ";
+  color: var(--muted);
+  font-weight: 600;
+}

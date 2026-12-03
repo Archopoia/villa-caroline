@@ -42,3 +42,5 @@ Le glossaire unique est `archives.html#glossaire`. Un nom de personne mène à s
 ## Style
 
 Français, en phrases et en paragraphes. On dit pourquoi le fait compte et à quoi il se rattache. Les sigles sont expliqués à la première occurrence et dans le glossaire. Les styles communs sont dans `assets/site.css`. Le script commun est `assets/site.js`.
+
+Le trou d’avant 1903 reste ouvert tant que la transcription 1154 n° 61 et les deux acquisitions muettes de 1890 (895 n° 44, 903 n° 49) n’ont pas été lues. On n’invente pas un maillon. On ne ferme pas non plus ce qui n’est pas lu.

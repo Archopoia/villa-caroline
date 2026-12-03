@@ -165,7 +165,7 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
   - Acte : Me **Couty**, notaire aux Ormes, 17 juin 1920, prix 35 000 F.
   - Transcription : 10 juillet 1920, vol. 1468 n° 66 ; inscription d'office vol. 787 n° 287.
   - « Monsieur BAILLET s'est libéré depuis de son prix d'acquisition. »
-- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **FAUYAUME[?]**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ».
+- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **[nom dactylographié illisible / mal frappé]**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». La matrice bâtie des Ormes (4 P 2785, case 383) écrit **Pouyaume Louis** : c’est le nom retenu sur le site. L’ancienne lecture « Fauyaume » est écartée.
   - Acte : Me Couty, « le vingt neuf mars mil neuf cent trois ». Prix payé comptant.
   - « Une expédition… a été transcrite… le deux mars[?] mil neuf cent trois, volume 1154 n° 61 ». **La transcription est datée avant l'acte : incohérence de l'acte ou de la lecture** (probablement « deux mai ») [?].
   - M. Lagrange, « arbitre expert », Paris, rue Thérèse 9, est **décédé aux Ormes le 10 septembre 1919**. Acte de notoriété : Me Couty, 24 septembre 1919.
