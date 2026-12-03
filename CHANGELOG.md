@@ -37,6 +37,8 @@ La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières
 
 Les pièces lues sont dans `docs/sources/`. Les extraits montrés à côté des phrases sont dans `docs/sources/extraits/`. Une affirmation qui repose sur une pièce montre l’extrait, la phrase recopiée et la page. On clique l’image pour l’agrandir. Une affirmation qui repose sur une page du web donne l’adresse précise et la phrase citée.
 
+L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes pour en obtenir d’autres : `archives.html#methodes`.
+
 Le glossaire unique est `archives.html#glossaire`. Un nom de personne mène à sa fiche dans `proprietaires.html`. La fiche mène au passage du récit et à la pièce.
 
 ## Style
