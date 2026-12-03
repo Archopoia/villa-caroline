@@ -198,12 +198,12 @@
 
   /* Cross-references */
   const XREF_TARGETS = {
-    deglane: "#henri-deglane",
+    deglane: "#attributions",
     salis: "#rodolphe-salis",
-    "marie-louise": "#marie-louise",
-    audy: "#la-famille-audy",
-    naintre: "#achat-vigne-naintre",
-    parcelle: "#la-parcelle",
+    "marie-louise": "#la-maison",
+    audy: "#audy",
+    naintre: "#vigne",
+    parcelle: "#ou",
   };
 
   const flash = (el) => {
@@ -214,12 +214,12 @@
   };
 
   const XREF_PAGES = {
-    deglane: "histoire.html",
-    salis: "histoire.html",
+    deglane: "architecture.html",
+    salis: "proprietaires.html",
     "marie-louise": "histoire.html",
     audy: "histoire.html",
-    naintre: "histoire.html",
-    parcelle: "foncier.html",
+    naintre: "salis.html",
+    parcelle: "parcelles.html",
   };
 
   const goXref = (key) => {
