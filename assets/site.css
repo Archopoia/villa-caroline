@@ -1069,3 +1069,153 @@ details.annexe summary {
   color: var(--muted);
   margin: -.2rem 0 1rem;
 }
+
+/* Cadastre timeline stack */
+.cadastre-stack {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: .85rem;
+  margin: 1.2rem 0 1.6rem;
+  align-items: start;
+}
+.cadastre-rail {
+  position: sticky;
+  top: 4.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.cadastre-rail button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  text-align: left;
+  padding: .4rem .5rem;
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.25;
+}
+.cadastre-rail button.is-active {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.cadastre-frames {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+.cadastre-frame {
+  scroll-margin-top: 4.2rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.cadastre-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #1c2420;
+  cursor: zoom-in;
+}
+.cadastre-frame figcaption {
+  padding: .7rem .9rem .85rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .88rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.cadastre-frame .year {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--accent);
+  margin-right: .45rem;
+}
+.cadastre-live {
+  margin: 0 0 1.8rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: .75rem .75rem 1rem;
+}
+.cadastre-live-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  margin-bottom: .65rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .84rem;
+}
+.cadastre-live-toolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.cadastre-live-toolbar select,
+.cadastre-live-toolbar input[type="range"] {
+  min-width: 12rem;
+}
+.cadastre-map {
+  height: min(70vh, 34rem);
+  width: 100%;
+  background: #1c2420;
+  border: 1px solid var(--line);
+}
+.cadastre-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem .85rem;
+  margin: .7rem 0 .35rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .8rem;
+  color: var(--muted);
+  align-items: center;
+}
+.cadastre-legend .swatch {
+  display: inline-block;
+  width: .75rem;
+  height: .75rem;
+  margin-right: .25rem;
+  vertical-align: -0.05rem;
+  border: 1px solid rgba(0,0,0,.25);
+}
+.swatch.ab237 { background: #dc3c28; }
+.swatch.ab236 { background: #dc7828; }
+.swatch.ab87 { background: #288c50; }
+.swatch.ab88 { background: #2878a0; }
+.swatch.ab73 { background: #b48c28; }
+.swatch.ab143 { background: #787878; }
+.muted-note {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .78rem;
+  color: var(--muted);
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .cadastre-stack { grid-template-columns: 1fr; }
+  .cadastre-rail {
+    position: static;
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: .2rem;
+  }
+  .cadastre-rail button { white-space: nowrap; }
+}
+.leaflet-tooltip.cadastre-label {
+  background: rgba(28, 36, 32, 0.82);
+  border: none;
+  color: #fff;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .72rem;
+  font-weight: 700;
+  padding: .12rem .35rem;
+  box-shadow: none;
+  border-radius: 0;
+}
+.leaflet-tooltip.cadastre-label::before { display: none; }
