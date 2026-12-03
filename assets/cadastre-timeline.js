@@ -17,7 +17,6 @@
     "0089": "#5050b4",
     "0090": "#643ca0",
     "0073": "#b48c28",
-    "0143": "#787878",
   };
 
   const wmts = (layer, style, format, maxNativeZoom = 19) =>
@@ -149,13 +148,12 @@
       },
       onEachFeature: (feat, layer) => {
         const n = parseInt(feat.properties.numero, 10);
-        const role = feat.properties.role === "voisin" ? "voisin" : "propriété";
         layer.bindTooltip(`AB ${n}`, {
           permanent: true,
           direction: "center",
           className: "cadastre-label",
         });
-        layer.bindPopup(`AB ${n} · ${feat.properties.contenance} m² · ${role}`);
+        layer.bindPopup(`AB ${n} · ${feat.properties.contenance} m²`);
       },
     }).addTo(map);
 

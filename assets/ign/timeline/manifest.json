@@ -132,7 +132,7 @@
       "title": "Cadastre actuel (PCI)",
       "year": 2025,
       "kind": "cadastre",
-      "note": "Parcellaire Express. Sept parcelles de la vente 2026 + voisin AB 143.",
+      "note": "Parcellaire Express. Les sept parcelles de la vente 2026.",
       "layer": "CADASTRALPARCELS.PARCELLAIRE_EXPRESS",
       "style": "normal",
       "fmt": "image/png",
