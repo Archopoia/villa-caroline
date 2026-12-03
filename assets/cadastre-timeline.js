@@ -73,11 +73,20 @@
       const fig = document.createElement("figure");
       fig.className = "cadastre-frame";
       fig.id = `frame-${frame.id}`;
+      const extent = frame.extent_m ? ` · ~${frame.extent_m} m de large` : "";
+      const link = frame.link
+        ? `<a class="cadastre-source" href="${escapeAttr(frame.link)}" target="_blank" rel="noopener">Voir la source IGN</a>`
+        : "";
       fig.innerHTML = `
         <a href="${frame.file}" data-lightbox>
-          <img src="${frame.file}" alt="${escapeAttr(frame.title)}, contours AB actuels" loading="${i < 2 ? "eager" : "lazy"}" width="900" height="900">
+          <img src="${frame.file}" alt="${escapeAttr(frame.title)}, contours AB actuels" loading="${i < 2 ? "eager" : "lazy"}" width="1200" height="1200">
         </a>
-        <figcaption><span class="year">${frame.year}</span><strong>${escapeHtml(frame.title)}</strong> — ${escapeHtml(frame.note)} <span class="tag tag-f">[F]</span></figcaption>
+        <figcaption>
+          <span class="year">${frame.year}</span><strong>${escapeHtml(frame.title)}</strong>${escapeHtml(extent)}
+          — ${escapeHtml(frame.note)}
+          ${link}
+          <span class="tag tag-f">[F]</span>
+        </figcaption>
       `;
       frames.appendChild(fig);
     });
@@ -101,17 +110,20 @@
 
   function buildMap(manifest, parcels) {
     const center = manifest.center;
-    const bbox = manifest.bbox; // west,south,east,north
+    const bbox = manifest.bbox_parcels || manifest.bbox; // west,south,east,north
     const map = L.map(mapEl, {
       center,
       zoom: 18,
       maxZoom: 19,
       scrollWheelZoom: false,
     });
-    map.fitBounds([
-      [bbox[1], bbox[0]],
-      [bbox[3], bbox[2]],
-    ], { padding: [12, 12] });
+    map.fitBounds(
+      [
+        [bbox[1], bbox[0]],
+        [bbox[3], bbox[2]],
+      ],
+      { padding: [16, 16] }
+    );
 
     const layerDefs = manifest.frames.map((f) => ({
       id: f.id,
@@ -120,7 +132,25 @@
       style: f.style,
       fmt: f.fmt,
       maxNativeZoom: f.maxNativeZoom || 19,
+      link: f.link || "",
     }));
+
+    let liveLink = document.getElementById("cadastre-live-link");
+    if (!liveLink) {
+      liveLink = document.createElement("p");
+      liveLink.className = "muted-note";
+      liveLink.id = "cadastre-live-link-wrap";
+      liveLink.innerHTML =
+        'Source du fond : <a id="cadastre-live-link" href="#" target="_blank" rel="noopener">ouvrir</a>';
+      mapEl.insertAdjacentElement("afterend", liveLink);
+      liveLink = document.getElementById("cadastre-live-link");
+    }
+    const syncLiveLink = (id) => {
+      const d = byId?.[id] || layerDefs.find((x) => x.id === id);
+      if (!liveLink || !d?.link) return;
+      liveLink.href = d.link;
+      liveLink.textContent = `ouvrir ${d.title}`;
+    };
 
     selA.innerHTML = "";
     selB.innerHTML = '<option value="">— aucun —</option>';
@@ -134,6 +164,7 @@
     let tileA = null;
     let tileB = null;
     const byId = Object.fromEntries(layerDefs.map((d) => [d.id, d]));
+    syncLiveLink(selA.value || layerDefs[layerDefs.length - 2]?.id);
 
     const parcelsLayer = L.geoJSON(parcels, {
       style: (feat) => {
@@ -141,9 +172,9 @@
         const isOwn = feat.properties.role === "propriete";
         return {
           color: COLORS[num] || "#fff",
-          weight: isOwn ? 2.5 : 1.5,
+          weight: isOwn ? 2.4 : 1.4,
           fillColor: COLORS[num] || "#fff",
-          fillOpacity: isOwn ? 0.28 : 0.12,
+          fillOpacity: isOwn ? 0.08 : 0.03,
         };
       },
       onEachFeature: (feat, layer) => {
@@ -165,6 +196,10 @@
       tileA.bringToBack();
       parcelsLayer.bringToFront();
       if (tileB) tileB.setOpacity(Number(opacity.value) / 100);
+      // Early maps max out at z14–15: drop the view so tiles stay sharp
+      if (d.maxNativeZoom && map.getZoom() > d.maxNativeZoom) {
+        map.setZoom(d.maxNativeZoom);
+      }
     };
     const setB = (id) => {
       if (tileB) {
@@ -182,8 +217,12 @@
     };
 
     setA(selA.value);
+    syncLiveLink(selA.value);
 
-    selA.addEventListener("change", () => setA(selA.value));
+    selA.addEventListener("change", () => {
+      setA(selA.value);
+      syncLiveLink(selA.value);
+    });
     selB.addEventListener("change", () => {
       if (selB.value && opacity.value === "0") opacity.value = "55";
       setB(selB.value);
