@@ -48,7 +48,7 @@ Notes :
 - Les deux premières lignes sont barrées. Le renvoi a été reporté ailleurs ou le compte soldé [S].
 - « (périgord) », placé en marge de Louis Philippe Gabriel, est le **nom de son épouse**, Périgord. Ce n'est pas une région (recoupement Geneanet, voir proprietaires.md) [S].
 - « ép. Caussin » en marge de Louis est le nom de l'épouse de Louis Salis, Joséphine Jeanne Caussin [S].
-- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** La table de toute la famille est 4 Q 48, vue 10, folio de droite. Le cliché « ou Sahli » est une autre ouverture du même imprimé : Rodolphe, homme de lettres, et Marie Rosa seulement. Volume et case hors cadre. 4 Q 47 (où Sahli se classerait) n'a pas de compte à ce nom. Le volume de Rodolphe sur la vue 10 est 97, pas 92 : 4 Q 153, case 148, trois acquisitions (21 avril 1890, vol. 895 n° 44, 20 600 F ; 6 juillet 1890, vol. 903 n° 49, 19 007 F ; 14 septembre 1890, vol. 906 n° 52, 3 300 F). Les dates ici sont celles de la case ; les jours exacts restent serrés sur l’image (voir pieces.html#case-148). La vigne du 7 novembre 1890 et la Tour du 17 août 1892 n'y sont pas. Le 29 juin 1898, les cases 294, 296, 297 et 298 (4 Q 169) portent la même vente, transcription vol. 1055 n° 15, 38 100 F. La commune est dans cette transcription, non numérisée.
+- **Aucune parcelle, aucune commune de situation des biens ne figure sur ces tables.** La table de toute la famille est 4 Q 48, vue 10, folio de droite. Le cliché « ou Sahli » est une autre ouverture du même imprimé : Rodolphe, homme de lettres, et Marie Rosa seulement. Volume et case hors cadre. 4 Q 47 (où Sahli se classerait) n'a pas de compte à ce nom. Le volume de Rodolphe sur la vue 10 est 97, pas 92 : 4 Q 153, case 148, **trois Acq. seulement** (pas de Vente de Rodolphe) : ~25 avril 1890, vol. 895 n° 44, 20 600 F ; 6 7bre 1890, vol. 903 n° 49, 19 007 F ; 14 9bre 1890, vol. 906, 3 300 F. Identifiées par l’inventaire MC/RS//1248 comme Tour de Naintré + terres + vigne (pas Les Ormes). Page droite : inscriptions 20 600 et 19 007 radiées. Provenance des clichés : dossier ARCAS villa (« à voir »), 2 déc. 2026. Le 29 juin 1898, les cases 294, 296, 297 et 298 (4 Q 169) portent la même vente, transcription vol. 1055 n° 15, 38 100 F — **sans** la veuve Thiennet. La commune est dans cette transcription, non numérisée.
 
 ## 3. Fiches d'immeuble / fiches personnelles (ANF_2025_04756194.pdf, 3 p.)
 
@@ -262,3 +262,27 @@ Me René **PERCEVAULT**. Timbres « HN 22078 » et « CM 86430 ».
 - « cent mille francs », payé comptant hors la vue du notaire.
 - Mme Baron est tutrice de sa fille mineure Jeannine **BARON**, née aux Ormes le 2 juin 1936.
 - p. 7 : « Il ne sera remis aucun ancien titre de propriété aux acquéreurs… Domicile est élu aux Ormes, en l'étude de Me Percevault ».
+
+---
+
+## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248) — lu 3 décembre 2026
+
+Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives ; 13 images numérisées lues. Complément d'intitulé 27 septembre 1897.
+
+**Qualités.** Marie Gabrielle Thiennet, veuve Pixi puis Salis, communauté légale, 7 rue Germain-Pilon. Tutrice de :
+- Françoise Geneviève Sara Salis, mineure, née Paris 18e 27 octobre 1881 ;
+- Jacques Louis Jean Rodolphe Salis, mineur, né Paris 9e 24 août 1886 (ou 1887).
+
+**Immeubles.**
+1. Château de la Tour de Naintré — adjudication Me Lasserré 17 avril 1890, **20 600 F** (maison de maître, dépendances, parc ~11 ha).
+2. Jardins / terres attenantes (Fontauville etc.) — acte Me Lasserré 7 août 1890, **19 007 F**.
+3. Vigne, commune de Naintré, 1 ha 48 a 4 c — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F** (toponyme du lieu-dit : Vesmes / Viornes / Vormes / « Ormes » au répertoire — [ÀV]).
+4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
+
+**Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
+
+**Testament** 17 juillet 1895 : Gabrielle légataire universelle ; « mes deux enfants Jean et Sara » ; à défaut Léon Delarue ; Gabriel (Âne rouge) exclu de la tutelle.
+
+Recoupement hypothèques case 148 : 895/44 = 20 600 F ; 903/49 = 19 007 F ; 906 = 3 300 F.
+
+Extraits publiés : `docs/sources/extraits/salis/1897_inventaire_*.jpg`.
