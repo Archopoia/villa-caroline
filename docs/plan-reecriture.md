@@ -4,7 +4,7 @@ La maison se raconte une seule fois, dans l’ordre du temps. Les autres onglets
 
 ## Ce qui commande le texte
 
-La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré. La seule fenêtre encore ouverte est une vente des héritiers à Fauyaume entre 1897 et 1903. La pièce qui la fermerait est la transcription 4 Q, volume 1154, numéro 61.
+La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré. La seule fenêtre encore ouverte est le vendeur de Pouyaume, comptable, qui revend la maison le 29 mars 1903. La pièce qui la fermerait est la transcription 4 Q, volume 1154, numéro 61.
 
 ## Corrections tenues partout
 
