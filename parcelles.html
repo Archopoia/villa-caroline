@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Villa Caroline — les parcelles</title>
-<meta name="description" content="De la section A de 1831 aux parcelles AB d’aujourd’hui. AB 143 est la parcelle du voisin.">
+<meta name="description" content="De la section A de 1831 aux parcelles AB d’aujourd’hui, avec les fonds IGN empilés sur le même cadre. AB 143 est la parcelle du voisin.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
 <header class="site-nav" role="navigation" aria-label="Sections du site">
@@ -40,6 +41,7 @@
         <a href="#ou">Où est la maison</a>
         <a href="#ab143">Le voisin, AB 143</a>
         <a href="#concordance">De 1831 à aujourd'hui</a>
+        <a href="#timeline">Cadastres empilés</a>
         <a href="#surfaces">Les sept parcelles</a>
         <a href="#voisins">Les voisins et les puits</a>
       </div>
@@ -70,12 +72,42 @@
 
     <h2 id="concordance">De la section A de 1831 à la section AB</h2>
     <p>En 1951, le notaire désigne « section A, n°s 285, 286, 287, 288, 290, 291, 292 et 295 », environ quinze ares. Les n° 289, 293 et 294 manquent. Le tableau indicatif de 1832, aux archives, cote 4 P 2781, vue 12, leur donne pourtant une ligne : le trou est dans l’acte, pas dans le cadastre. Les noms de cette page n’ont pas été transcrits. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">4 P 2781, vue 12</a>. Ce sont peut-être des parcelles de voisins — un puits, une cour, Rocher, Ras, Doury — restées hors de la vente. <span class="tag tag-h">[H]</span></p>
-    <p>Le plan qui porte ces numéros est la feuille unique de la section A, dressée en 1831 et mise à jour pour 1958, cote C 55-1 des Archives d’Argenson, à la bibliothèque universitaire de Poitiers. <span class="tag tag-f">[F]</span> <a href="https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/05/InventaireAA2026_v5.pdf">Inventaire, p. 342-343</a>. Il n’a pas été ouvert. <span class="tag tag-av">[ÀV]</span></p>
+    <p>Le plan qui porte ces numéros est la feuille unique de la section A, dressée en 1831 et mise à jour pour 1958, cote C 55-1 des Archives d’Argenson, à la bibliothèque universitaire de Poitiers. <span class="tag tag-f">[F]</span> <a href="https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/05/InventaireAA2026_v5.pdf">Inventaire, p. 342-343</a>. Il n’a pas été ouvert. <span class="tag tag-av">[ÀV]</span> En attendant, les fonds IGN du même endroit sont empilés plus bas, <a href="#timeline">Cadastres empilés</a>.</p>
     <p>Entre l’acte de 1951, qui dit « section A », et l’acte du 13 décembre 1958, qui dit « section AB, n° 73 », le cadastre a été rénové. La date exacte est dans le procès-verbal de rénovation, pas dans les actes. <span class="tag tag-s">[S]</span> pour la fourchette, <span class="tag tag-av">[ÀV]</span> pour le procès-verbal. L’acte de 1951 ne dit pas lequel des anciens numéros portait la maison, ni quelle partie venait de Fauyaume et quelle partie venait de Blot. <span class="tag tag-av">[ÀV]</span></p>
     <figure class="preuve">
       <a href="docs/sources/extraits/1951-vente-leniaud-audy_p2_cadastre-section-A-confronts.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p2_cadastre-section-A-confronts.png" alt="Numéros de la section A dans l’acte de 1951"></a>
       <figcaption>Les huit numéros de 1951, et les confronts : au nord la grande rue, au midi la ruelle et Doury. <span class="tag tag-f">[F]</span></figcaption>
     </figure>
+
+    <h2 id="timeline">Cadastres empilés, même cadre</h2>
+    <p>Les sept parcelles d’aujourd’hui — AB&nbsp;73, 87, 88, 89, 90, 236 et 237 — plus le voisin AB&nbsp;143, sont redessinées sur chaque fond, toujours dans le même rectangle géographique. On lit du plus ancien au plus récent, de haut en bas. Les contours viennent du Parcellaire Express actuel ; ce sont des calques de lecture, pas des traits du fond. <span class="tag tag-f">[F]</span> pour les géométries et les couches IGN, <span class="tag tag-s">[S]</span> pour la lecture d’ensemble.</p>
+    <p>Le plan napoléonien de 1831 (section&nbsp;A, feuille unique, cote C&nbsp;55-1 aux Archives d’Argenson) n’est pas en ligne, ni géoréférencé. On le remplace ici par ce qui l’encadre dans le temps : Cassini, l’état-major, le SCAN&nbsp;50 de 1950, puis les orthophotos et les parcellaires numériques. <span class="tag tag-f">[F]</span> pour l’existence du plan et l’absence en ligne, <span class="tag tag-av">[ÀV]</span> tant qu’il n’est pas ouvert.</p>
+
+    <div class="cadastre-stack" id="cadastre-stack" aria-label="Empilement des fonds cadastraux et cartographiques">
+      <div class="cadastre-rail" role="tablist" aria-label="Époques">
+        <!-- filled by script -->
+      </div>
+      <div class="cadastre-frames">
+        <!-- filled by script -->
+      </div>
+    </div>
+
+    <div class="cadastre-live">
+      <div class="cadastre-live-toolbar">
+        <label>Fond
+          <select id="cadastre-layer-a"></select>
+        </label>
+        <label>Comparer
+          <select id="cadastre-layer-b"></select>
+        </label>
+        <label class="cadastre-opacity">Opacité B
+          <input id="cadastre-opacity" type="range" min="0" max="100" value="0">
+        </label>
+      </div>
+      <div id="cadastre-map" class="cadastre-map" role="region" aria-label="Carte interactive centrée sur les parcelles"></div>
+      <p class="cadastre-legend"><span class="swatch ab237"></span>AB 237 <span class="swatch ab236"></span>AB 236 <span class="swatch ab87"></span>AB 87 <span class="swatch ab88"></span>88–90 <span class="swatch ab73"></span>AB 73 <span class="swatch ab143"></span>voisin 143</p>
+      <p class="muted-note">Sources tuiles : IGN / Géoplateforme (<code>data.geopf.fr</code>). Contours : API Carto cadastre, IDU <code>86183000AB…</code>. <span class="tag tag-f">[F]</span></p>
+    </div>
 
     <h2 id="surfaces">Les sept parcelles de la vente de 2026</h2>
     <p>Les contenances ci-dessous sont celles publiées par les demandes de valeurs foncières pour la mutation du 17 mars 2026. Leur somme est 2 685 m². Le bloc d’un seul tenant, sans le jardin détaché AB 73, fait 1 915 m². <span class="tag tag-f">[F]</span> pour chaque contenance, <span class="tag tag-s">[S]</span> pour l’addition.</p>
@@ -102,6 +134,7 @@
     <div class="explore-block">
       <span class="rail-label">Depuis le sol</span>
       <div class="quick-links">
+        <a href="#timeline">Cadastres empilés</a>
         <a href="histoire.html#deux-lots">Les deux lots</a>
         <a href="urbanisme.html">Ce que le plan protège</a>
         <a href="pieces.html#anf">Les fiches</a>
@@ -114,6 +147,8 @@
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="assets/site.js"></script>
+<script src="assets/cadastre-timeline.js"></script>
 </body>
 </html>

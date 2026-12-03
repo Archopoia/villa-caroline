@@ -1,0 +1,144 @@
+{
+  "center": [
+    46.97484825,
+    0.6036084
+  ],
+  "bbox": [
+    0.60279464,
+    46.974147390000006,
+    0.6044221599999999,
+    46.975549109999996
+  ],
+  "frames": [
+    {
+      "id": "cassini",
+      "title": "Cassini (XVIIIe)",
+      "year": 1780,
+      "kind": "map",
+      "note": "Avant le cadastre napoléonien. Trop grossier pour lire une parcelle.",
+      "layer": "AN-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 14,
+      "maxNativeZoom": 14,
+      "file": "assets/ign/timeline/cassini.jpg"
+    },
+    {
+      "id": "etat-major",
+      "title": "État-major (1820–1866)",
+      "year": 1840,
+      "kind": "map",
+      "note": "Contemporain du cadastre de 1831 (section A). Le plan A lui-même n’est pas géoréférencé en ligne.",
+      "layer": "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 15,
+      "maxNativeZoom": 15,
+      "file": "assets/ign/timeline/etat-major.jpg"
+    },
+    {
+      "id": "scan50-1950",
+      "title": "SCAN 50 · 1950",
+      "year": 1950,
+      "kind": "map",
+      "note": "Juste avant / autour de la rénovation cadastrale section A → AB.",
+      "layer": "GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 15,
+      "maxNativeZoom": 15,
+      "file": "assets/ign/timeline/scan50-1950.jpg"
+    },
+    {
+      "id": "ortho-1950-1965",
+      "title": "Ortho 1950–1965",
+      "year": 1958,
+      "kind": "ortho",
+      "note": "La villa est déjà là. Les numéros AB apparaissent dans l’acte de 1958.",
+      "layer": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+      "style": "normal",
+      "fmt": "image/png",
+      "z": 17,
+      "maxNativeZoom": 18,
+      "file": "assets/ign/timeline/ortho-1950-1965.jpg"
+    },
+    {
+      "id": "ortho-1965-1980",
+      "title": "Ortho 1965–1980",
+      "year": 1972,
+      "kind": "ortho",
+      "note": "Après rénovation AB ; avant les achats Cron/Garcia (1988).",
+      "layer": "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+      "style": "BDORTHOHISTORIQUE",
+      "fmt": "image/png",
+      "z": 16,
+      "maxNativeZoom": 18,
+      "file": "assets/ign/timeline/ortho-1965-1980.jpg"
+    },
+    {
+      "id": "ortho-2000-2005",
+      "title": "Ortho 2000–2005",
+      "year": 2003,
+      "kind": "ortho",
+      "note": "Après l’arrondissement des jardins AB 88–90.",
+      "layer": "ORTHOIMAGERY.ORTHOPHOTOS2000-2005",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 17,
+      "maxNativeZoom": 18,
+      "file": "assets/ign/timeline/ortho-2000-2005.jpg"
+    },
+    {
+      "id": "cadastre-histo",
+      "title": "Cadastre 2008–2013",
+      "year": 2010,
+      "kind": "cadastre",
+      "note": "BD Parcellaire historique. Les contours d’aujourd’hui sont superposés.",
+      "layer": "CADASTRALPARCELS.HISTO.2008-2013.PARCELS",
+      "style": "bdparcellaire",
+      "fmt": "image/png",
+      "z": 17,
+      "maxNativeZoom": 19,
+      "file": "assets/ign/timeline/cadastre-histo.jpg"
+    },
+    {
+      "id": "ortho-2018",
+      "title": "Ortho 2018",
+      "year": 2018,
+      "kind": "ortho",
+      "note": "État proche du PLU communal (2018).",
+      "layer": "ORTHOIMAGERY.ORTHOPHOTOS2018",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 18,
+      "maxNativeZoom": 19,
+      "file": "assets/ign/timeline/ortho-2018.jpg"
+    },
+    {
+      "id": "ortho-actuelle",
+      "title": "Ortho actuelle",
+      "year": 2024,
+      "kind": "ortho",
+      "note": "AB 236 + AB 237 = ancienne AB 86. AB 73 reste détaché au sud.",
+      "layer": "ORTHOIMAGERY.ORTHOPHOTOS",
+      "style": "normal",
+      "fmt": "image/jpeg",
+      "z": 19,
+      "maxNativeZoom": 19,
+      "file": "assets/ign/timeline/ortho-actuelle.jpg"
+    },
+    {
+      "id": "cadastre-actuel",
+      "title": "Cadastre actuel (PCI)",
+      "year": 2025,
+      "kind": "cadastre",
+      "note": "Parcellaire Express. Sept parcelles de la vente 2026 + voisin AB 143.",
+      "layer": "CADASTRALPARCELS.PARCELLAIRE_EXPRESS",
+      "style": "normal",
+      "fmt": "image/png",
+      "z": 18,
+      "maxNativeZoom": 19,
+      "file": "assets/ign/timeline/cadastre-actuel.jpg"
+    }
+  ]
+}
