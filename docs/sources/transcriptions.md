@@ -262,3 +262,27 @@ Me René **PERCEVAULT**. Timbres « HN 22078 » et « CM 86430 ».
 - « cent mille francs », payé comptant hors la vue du notaire.
 - Mme Baron est tutrice de sa fille mineure Jeannine **BARON**, née aux Ormes le 2 juin 1936.
 - p. 7 : « Il ne sera remis aucun ancien titre de propriété aux acquéreurs… Domicile est élu aux Ormes, en l'étude de Me Percevault ».
+
+---
+
+## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248) — lu 3 décembre 2026
+
+Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives ; 13 images numérisées lues. Complément d'intitulé 27 septembre 1897.
+
+**Qualités.** Marie Gabrielle Thiennet, veuve Pixi puis Salis, communauté légale, 7 rue Germain-Pilon. Tutrice de :
+- Françoise Geneviève Sara Salis, mineure, née Paris 18e 27 octobre 1881 ;
+- Jacques Louis Jean Rodolphe Salis, mineur, né Paris 9e 24 août 1886 (ou 1887).
+
+**Immeubles.**
+1. Château de la Tour de Naintré — adjudication Me Lasserré 17 avril 1890, **20 600 F** (maison de maître, dépendances, parc ~11 ha).
+2. Jardins / terres attenantes (Fontauville etc.) — acte Me Lasserré 7 août 1890, **19 007 F**.
+3. Vigne, commune de Naintré, 1 ha 48 a 4 c — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F** (toponyme du lieu-dit : Vesmes / Viornes / Vormes / « Ormes » au répertoire — [ÀV]).
+4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
+
+**Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
+
+**Testament** 17 juillet 1895 : Gabrielle légataire universelle ; « mes deux enfants Jean et Sara » ; à défaut Léon Delarue ; Gabriel (Âne rouge) exclu de la tutelle.
+
+Recoupement hypothèques case 148 : 895/44 = 20 600 F ; 903/49 = 19 007 F ; 906 = 3 300 F.
+
+Extraits publiés : `docs/sources/extraits/salis/1897_inventaire_*.jpg`.
