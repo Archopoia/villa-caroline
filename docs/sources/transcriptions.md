@@ -167,7 +167,7 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
   - Acte : Me **Couty**, notaire aux Ormes, 17 juin 1920, prix 35 000 F.
   - Transcription : 10 juillet 1920, vol. 1468 n° 66 ; inscription d'office vol. 787 n° 287.
   - « Monsieur BAILLET s'est libéré depuis de son prix d'acquisition. »
-- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **[nom dactylographié illisible / mal frappé]**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». La matrice bâtie des Ormes (4 P 2785, case 383) écrit **Pouyaume Louis** : c’est le nom retenu sur le site. L’ancienne lecture « Fauyaume » est écartée.
+- « En la personne des époux LAGRANGE » : « … de Monsieur Louis **Fauyaume** [dactylo 1951], comptable, célibataire majeur, … boulevard Bonne-Nouvelle n° 10 ». Matrice (4 P 2785, case 383 + table vue 17) : **Pouyanne Louis** — retenu. Écarté : Fauyaume (1951), Pouyaume (première lecture du site). 4 Q 44 vue 54 : Pouyanne Louis, étudiant, Paris → vol. 115 case **226** (candidat pour le même homme).
   - Acte : Me Couty, « le vingt neuf mars mil neuf cent trois ». Prix payé comptant.
   - « Une expédition… a été transcrite… le deux mars[?] mil neuf cent trois, volume 1154 n° 61 ». **La transcription est datée avant l'acte : incohérence de l'acte ou de la lecture** (probablement « deux mai ») [?].
   - M. Lagrange, « arbitre expert », Paris, rue Thérèse 9, est **décédé aux Ormes le 10 septembre 1919**. Acte de notoriété : Me Couty, 24 septembre 1919.
@@ -279,7 +279,7 @@ Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice Fra
 3. Vigne, commune de Naintré — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F**. Minute **4 E 46/417** + répertoire n° 676 (voir § 8) : lieu-dit **les Viornes**, 1 ha 48 a **34** c (minute en toutes lettres).
 4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
 
-**Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
+**Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyanne, villa.
 
 **Testament** 17 juillet 1895 : Gabrielle légataire universelle ; « mes deux enfants Jean et Sara » ; à défaut Léon Delarue ; Gabriel (Âne rouge) exclu de la tutelle.
 

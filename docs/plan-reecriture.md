@@ -4,7 +4,7 @@ La maison se raconte une seule fois, dans l’ordre du temps. Les autres onglets
 
 ## Ce qui commande le texte
 
-La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré. La chaîne du n° 285, lue aux matrices, va de la veuve Bodin (1832) à Pouyaume (1900) sans Salis. La transcription 4 Q 1657, volume 1154, numéro 61, reste utile pour l’acte de 1900 et une éventuelle construction.
+La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré. La chaîne du n° 285, lue aux matrices, va de la veuve Bodin (1832) à Pouyanne (1900) sans Salis. La transcription 4 Q 1657, volume 1154, numéro 61, reste utile pour l’acte de 1900 et une éventuelle construction.
 
 ## Corrections tenues partout
 
