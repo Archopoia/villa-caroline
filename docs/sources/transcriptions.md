@@ -276,7 +276,7 @@ Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice Fra
 **Immeubles.**
 1. Château de la Tour de Naintré — adjudication Me Lasserré 17 avril 1890, **20 600 F** (maison de maître, dépendances, parc ~11 ha).
 2. Jardins / terres attenantes (Fontauville etc.) — acte Me Lasserré 7 août 1890, **19 007 F**.
-3. Vigne, commune de Naintré — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F**. Minute **4 E 46/417** lue (voir § 8) : lieu-dit **les Viornes**, 1 ha 48 a **34** c (répertoire / inventaire écrivent encore « 4 c » et « les Ormes »).
+3. Vigne, commune de Naintré — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F**. Minute **4 E 46/417** + répertoire n° 676 (voir § 8) : lieu-dit **les Viornes**, 1 ha 48 a **34** c (minute en toutes lettres).
 4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
 
 **Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
@@ -319,7 +319,8 @@ Archives de la Vienne, étude Lasserré (Châtellerault). Demande Ligeo **6681**
 - Clos : « Fait et passé à Châtellerault » ; signatures (Salis, Beaupoil / mandataire, notaires).
 
 **Ce que cela change.**
-- Ferme la confusion répertoire « les Ormes » → le lieu-dit est **les Viornes** à Naintré (quartier encore porté sous ce nom, ex. Meilleurs Agents, déc. 2026), pas la commune des Ormes.
+- Toponyme **les Viornes** déjà dans le répertoire n° 676 et dans la minute ; une première lecture « les Ormes » était une **mauvaise lecture** de notre part. Quartier encore porté sous ce nom (Meilleurs Agents, déc. 2026). Pas la commune des Ormes.
+- Preuves publiées : zoom répertoire, zoom minute, panneau comparatif `1890-11-07_comparaison_repertoire_vs_minute_Viornes.jpg`.
 - Contenance minute **34 c**, pas « 4 c » du répertoire / inventaire.
 - Solde à terme de 1 500 F : l’inventaire 1897 (« payés comptant ») abrège ou constate un règlement ultérieur.
 - Ne touche toujours pas la villa de la Grande Rue.
