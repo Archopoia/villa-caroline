@@ -41,7 +41,7 @@ Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne
 
 Minute Lasserré **4 E 46/417** (vente Beaupoil → Salis, 7 nov. 1890) reçue le 4 décembre 2026 via Ligeo 6681. Fichiers : `docs/sources/4E46_417_1890-11-07_vente_Beaupoil_Salis_p{1,2,3}.jpg`. Transcription : `docs/sources/transcriptions.md` § 8. Ne touche pas la villa.
 
-Le vendeur de 1903 : la matrice écrit **Pouyanne** Louis (pas Pouyaume / Fauyaume). Table 4 Q 44 : Pouyanne Louis, étudiant, Paris → vol. 115 case 226 — à ouvrir.
+Le vendeur de 1903 : la matrice écrit **Pouyanne** Louis (pas Pouyaume / Fauyaume). Table 4 Q 44 : Pouyanne Louis, étudiant, Paris → vol. 115 case 226 — à ouvrir. Recherches multi-graphies (Pouyanne / Pouyaume / Fauyaume / Fouyaume / Fauyanne / Fouyanne) du 4 décembre 2026 : seules les pièces Pouyanne tiennent ; candidat [H] = teinturier Louis Pouyanne né 1876 (mariage Cuverville, décès 1953 Clichy) — profession et adresses encore ouvertes.
 
 L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes, lettres types et tableau des volumes : `archives.html#methodes`. La minute Percevault de 1951 est communicable depuis le 29 juillet 2026.
 
