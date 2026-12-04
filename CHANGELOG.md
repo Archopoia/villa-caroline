@@ -37,6 +37,8 @@ La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières
 
 Les pièces lues sont dans `docs/sources/`. Les extraits montrés à côté des phrases sont dans `docs/sources/extraits/`. Une affirmation qui repose sur une pièce montre l’extrait, la phrase recopiée et la page. On clique l’image pour l’agrandir. Une affirmation qui repose sur une page du web donne l’adresse précise et la phrase citée.
 
+Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne*, ISBN 2-84234-128-7, tome I, p. 276-283, notice « Villa Caroline » p. 282. Inventaire publié, donc [S], sauf citation d’une pièce — il n’y en a pas. Extraits : `docs/sources/extraits/flohic-2002_*`. Le « Rodolphe Bachelier, négociant à Paris » de la notice n’est pas Bachelier Benjamin Robin.
+
 L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes, lettres types et tableau des volumes : `archives.html#methodes`. La minute Percevault de 1951 est communicable depuis le 29 juillet 2026.
 
 Mode d’emploi pour ouvrir les transcriptions 895/44, 903/49, 1055/15, 1154/61 et les matrices A 287–295 : `archives.html#ouvrir`. Cases (hypothèques ou matrice) ≠ parcelles cadastrales : `archives.html#pas-de-cadastre-cases`. Carte humanisée des liens (ventes, cases, parcelles, propriétaires — prouvé / ouvert / non lié) : `archives.html#liens`.
