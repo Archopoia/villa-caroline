@@ -340,8 +340,8 @@
   {
     "id": "A-028",
     "cat": "notarial",
-    "title": "Vente 7 nov. 1890 - vigne Naintré",
-    "legend": "Répertoire Lasserré : Salis achète une vigne « les Ormes », commune de Naintré - pas la villa.",
+    "title": "Vente 7 nov. 1890 - vigne Naintré (répertoire)",
+    "legend": "Répertoire Lasserré n° 676 : vigne aux Viornes, Naintré (une lecture « les Ormes » était fautive) - pas la villa.",
     "date": "1890",
     "tag": "F",
     "source": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37",
@@ -674,5 +674,44 @@
     "file": "archives/86183_rapport_20180910_904ec36e.pdf",
     "ext": "pdf",
     "download": "archives/86183_rapport_20180910_904ec36e.pdf"
+  },
+  {
+    "id": "A-055",
+    "cat": "notarial",
+    "title": "Minute 4 E 46/417 p.1 — vente Beaupoil → Salis",
+    "legend": "7 nov. 1890 : Lasserré, Varoux mandataire, Fernand Beaupoil & Pingault → Rodolphe Salis (Chat Noir). Désignation : vigne aux Viornes, Naintré, 1 ha 48 a 34 c.",
+    "date": "1890",
+    "tag": "F",
+    "source": "Archives de la Vienne, 4 E 46/417 (Ligeo 6681)",
+    "source_label": "AD86 minute Lasserré",
+    "file": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p1_170acc56.jpg",
+    "ext": "jpg",
+    "download": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p1_170acc56.jpg"
+  },
+  {
+    "id": "A-056",
+    "cat": "notarial",
+    "title": "Minute 4 E 46/417 p.2 — origine Fief Lorgeau",
+    "legend": "Origine : Fief Lorgeau/Largeau (Naintré), Laglaine → Beaupoil 1861, partage 1878 à Fernand.",
+    "date": "1890",
+    "tag": "F",
+    "source": "Archives de la Vienne, 4 E 46/417 (Ligeo 6681)",
+    "source_label": "AD86 minute Lasserré",
+    "file": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p2_f0ca0d18.jpg",
+    "ext": "jpg",
+    "download": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p2_f0ca0d18.jpg"
+  },
+  {
+    "id": "A-057",
+    "cat": "notarial",
+    "title": "Minute 4 E 46/417 p.3 — prix 3 300 F",
+    "legend": "Prix 3 300 F dont 1 500 F à cinq ans, 5 %. Enregistrement 12 nov. 1890.",
+    "date": "1890",
+    "tag": "F",
+    "source": "Archives de la Vienne, 4 E 46/417 (Ligeo 6681)",
+    "source_label": "AD86 minute Lasserré",
+    "file": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p3_19fb4b4d.jpg",
+    "ext": "jpg",
+    "download": "archives/4E46_417_1890-11-07_vente_Beaupoil_Salis_p3_19fb4b4d.jpg"
   }
 ]
