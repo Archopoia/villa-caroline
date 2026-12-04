@@ -31,13 +31,15 @@ Urbanisme, Risques et Travaux s’ouvrent par un encadré « ce que l’histoire
 
 Une graphie douteuse reste douteuse. On n’invente pas un volume, une case, une distance, une URL ou une citation. Les acquéreurs de mars 2026 restent non nommés. On ne publie pas de coordonnées privées. On ne contacte personne.
 
-La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré. « Art déco » ne vient pas du plan local d’urbanisme.
+La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré (minute 4 E 46/417 : lieu-dit « les Viormes », 1 ha 48 a 34 c — le répertoire écrivait « les Ormes » / « 4 c »). « Art déco » ne vient pas du plan local d’urbanisme.
 
 ## Sources
 
 Les pièces lues sont dans `docs/sources/`. Les extraits montrés à côté des phrases sont dans `docs/sources/extraits/`. Une affirmation qui repose sur une pièce montre l’extrait, la phrase recopiée et la page. On clique l’image pour l’agrandir. Une affirmation qui repose sur une page du web donne l’adresse précise et la phrase citée.
 
 Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne*, ISBN 2-84234-128-7, tome I, p. 276-283, notice « Villa Caroline » p. 282. Inventaire publié, donc [S], sauf citation d’une pièce — il n’y en a pas. Extraits : `docs/sources/extraits/flohic-2002_*`. Le « Rodolphe Bachelier, négociant à Paris » de la notice n’est pas Bachelier Benjamin Robin.
+
+Minute Lasserré **4 E 46/417** (vente Beaupoil → Salis, 7 nov. 1890) reçue le 4 décembre 2026 via Ligeo 6681. Fichiers : `docs/sources/4E46_417_1890-11-07_vente_Beaupoil_Salis_p{1,2,3}.jpg`. Transcription : `docs/sources/transcriptions.md` § 8. Ne touche pas la villa.
 
 L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes, lettres types et tableau des volumes : `archives.html#methodes`. La minute Percevault de 1951 est communicable depuis le 29 juillet 2026.
 
