@@ -276,7 +276,7 @@ Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice Fra
 **Immeubles.**
 1. Château de la Tour de Naintré — adjudication Me Lasserré 17 avril 1890, **20 600 F** (maison de maître, dépendances, parc ~11 ha).
 2. Jardins / terres attenantes (Fontauville etc.) — acte Me Lasserré 7 août 1890, **19 007 F**.
-3. Vigne, commune de Naintré — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F**. Minute **4 E 46/417** lue (voir § 8) : lieu-dit **les Viormes**, 1 ha 48 a **34** c (répertoire / inventaire écrivent encore « 4 c » et « les Ormes »).
+3. Vigne, commune de Naintré — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F**. Minute **4 E 46/417** lue (voir § 8) : lieu-dit **les Viornes**, 1 ha 48 a **34** c (répertoire / inventaire écrivent encore « 4 c » et « les Ormes »).
 4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
 
 **Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
@@ -300,7 +300,7 @@ Archives de la Vienne, étude Lasserré (Châtellerault). Demande Ligeo **6681**
 - Acquéreur : Rodolphe-Maximin-Constant Salis, « directeur du Chat Noir », Paris, **12 rue Victor-Massé**, présent et acceptant.
 
 **Désignation.**
-- « Une pièce de terre en vigne sise au lieu dit **les Viormes**, commune de **Naintré** ».
+- « Une pièce de terre en vigne sise au lieu dit **les Viornes**, commune de **Naintré** ».
 - Contenance : **1 hectare 48 ares 34 centiares** (garantie d’un arpentage récent). Marge : « + 20 perches » [?].
 - Confronts : midi Dufault et Madᵉ veuve Beaufils ; couchant Sallé-Dufault, Joseph Picard et Sallé-Congourdeau ; nord Dubreuil, Madᵉ veuve Rabreau et autres ; levant Rimbert.
 - Suite : subrogation de Salis dans des droits de passage (pied, bestiaux, charrettes) liés à un morceau de terre labourable (~91 a 42 c) — lecture de la jonction encore à peaufiner [ÀV].
@@ -319,7 +319,7 @@ Archives de la Vienne, étude Lasserré (Châtellerault). Demande Ligeo **6681**
 - Clos : « Fait et passé à Châtellerault » ; signatures (Salis, Beaupoil / mandataire, notaires).
 
 **Ce que cela change.**
-- Ferme la confusion répertoire « les Ormes » → le lieu-dit est **Viormes** (formes proches Viornes / Vormes / Vesmes dans l’inventaire) **à Naintré**, pas la commune des Ormes.
+- Ferme la confusion répertoire « les Ormes » → le lieu-dit est **les Viornes** à Naintré (quartier encore porté sous ce nom, ex. Meilleurs Agents, déc. 2026), pas la commune des Ormes.
 - Contenance minute **34 c**, pas « 4 c » du répertoire / inventaire.
 - Solde à terme de 1 500 F : l’inventaire 1897 (« payés comptant ») abrège ou constate un règlement ultérieur.
 - Ne touche toujours pas la villa de la Grande Rue.

@@ -31,7 +31,7 @@ Urbanisme, Risques et Travaux s’ouvrent par un encadré « ce que l’histoire
 
 Une graphie douteuse reste douteuse. On n’invente pas un volume, une case, une distance, une URL ou une citation. Les acquéreurs de mars 2026 restent non nommés. On ne publie pas de coordonnées privées. On ne contacte personne.
 
-La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré (minute 4 E 46/417 : lieu-dit « les Viormes », 1 ha 48 a 34 c — le répertoire écrivait « les Ormes » / « 4 c »). « Art déco » ne vient pas du plan local d’urbanisme.
+La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré (minute 4 E 46/417 : lieu-dit « les Viornes », 1 ha 48 a 34 c — le répertoire écrivait « les Ormes » / « 4 c »). « Art déco » ne vient pas du plan local d’urbanisme.
 
 ## Sources
 
