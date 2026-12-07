@@ -265,23 +265,15 @@ Me René **PERCEVAULT**. Timbres « HN 22078 » et « CM 86430 ».
 
 ---
 
-## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248) — lu 3 décembre 2026
+## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248) — relu sur les clichés le 7 décembre 2026
 
-Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives ; 13 images numérisées lues. Complément d'intitulé 27 septembre 1897.
+Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives : 12 feuillets. On n'a pas la copie continue.
 
-**Qualités.** Marie Gabrielle Thiennet, veuve Pixi puis Salis, communauté légale, 7 rue Germain-Pilon. Tutrice de :
-- Françoise Geneviève Sara Salis, mineure, née Paris 18e 27 octobre 1881 ;
-- Jacques Louis Jean Rodolphe Salis, mineur, né Paris 9e 24 août 1886 (ou 1887).
+**Clichés sauvés.** Ouverture (23 avril 1897, rue Germain-Pilon n° 7). Cote 17 : pièce 1, adjudication de la Tour, 17 avril 1890, 20 600 F, numéros cadastraux de Naintré ; pièce 2, vente du 7 août 1890, Fontauville et dépendances, 19 007 F ; pièce 9, vigne Beaupoil, 7 novembre 1890, 1 ha 48 a 4 ca, 3 300 F, lieu-dit lu « les Viornes » [ÀV], répertoire « les Ormes », commune de Naintré. **Pièces 3 à 8 de la cote 17 : absentes.** Testament, cote 18, jusqu'à « mépriser absolument » : Gabrielle légataire universelle, « Jean et Sara Salis », Gabriel exclu de la tutelle. Léon Delarue et le 48 rue des Martyrs ne sont pas sur ce cliché [ÀV]. Cote 20 : mariage sans contrat, aucun immeuble au jour de l'union, succession Lancerault. Maison à Saint-Maixent revendue le 8 juin 1884, 12 000 F. Cote 21 : appartement loué, 7 rue Germain-Pilon, 500 F plus 800 F d'accessoires ; la ligne de la boutique est coupée.
 
-**Immeubles.**
-1. Château de la Tour de Naintré — adjudication Me Lasserré 17 avril 1890, **20 600 F** (maison de maître, dépendances, parc ~11 ha).
-2. Jardins / terres attenantes (Fontauville etc.) — acte Me Lasserré 7 août 1890, **19 007 F**.
-3. Vigne, commune de Naintré, 1 ha 48 a 4 c — vente Beaupoil → Salis, Me Lasserré 7 novembre 1890, **3 300 F** (toponyme du lieu-dit : Vesmes / Viornes / Vormes / « Ormes » au répertoire — [ÀV]).
-4. Maison Saint-Maixent (Deux-Sèvres), succession Lancerault 1884 — **déjà revendue** 12 000 F le 8 juin 1884.
+**Absents des pages reproduites.** Commune des Ormes, Grande Rue, Marie-Louise, Pouyaume, villa. Ce n'est pas une preuve sur les pièces 3 à 8.
 
-**Absents.** Les Ormes, Grande Rue, Marie-Louise, Pouyaume, villa.
-
-**Testament** 17 juillet 1895 : Gabrielle légataire universelle ; « mes deux enfants Jean et Sara » ; à défaut Léon Delarue ; Gabriel (Âne rouge) exclu de la tutelle.
+**Enfants.** Le testament nomme Jean et Sara. Les dates (Sara, 27 octobre 1881, Paris 18e ; Jacques, 24 août 1886 ou 1887, Paris 9e) sont celles de la table des hypothèques, pas de la page d'ouverture, qui coupe avant les prénoms.
 
 Recoupement hypothèques case 148 : 895/44 = 20 600 F ; 903/49 = 19 007 F ; 906 = 3 300 F.
 
