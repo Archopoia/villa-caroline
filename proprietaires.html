@@ -56,7 +56,7 @@
     </header>
 
     <h2 id="arbre">Arbre du bien — forks, réunion, scission</h2>
-    <p>Haut = ancien. Losanges = <strong>réunion</strong> / <strong>scission</strong>. Flèches latérales = jardins greffés. Pointillés = trou. Molette = zoom · glisser = déplacer · clic court = fiche.</p>
+    <p>Haut = ancien. Losanges = <strong>réunion</strong> / <strong>scission</strong>. Flèches latérales = jardins greffés. Pointillés = trou. Survol = liens croisés · molette = zoom · glisser = déplacer · clic court = détail.</p>
     <ul class="tree-legend" aria-label="Légende de l’arbre">
       <li><span class="leg leg-lot">Personne / lot</span></li>
       <li><span class="leg leg-case">Case matrice</span></li>
@@ -73,7 +73,7 @@
         <button type="button" class="tree-btn" data-tree-zoom="reset">Recadrer</button>
         <span class="tree-hint">Molette · glisser</span>
       </div>
-      <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant.">
+      <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant, survol pour les renvois.">
         <div class="mermaid-wrap">
 <pre class="mermaid">
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Source Sans 3, Segoe UI, sans-serif","fontSize":"16px","lineColor":"#5a6560","primaryTextColor":"#1c2420"}}}%%
@@ -159,19 +159,44 @@ flowchart TB
   click Lag "#frederic-lagrange"
   click Schwab "#charles-schwab"
   click Blot "#pierre-blot"
+  click Carry "#anne-rimodeau"
   click Bertin "#raymond-bertin"
+  click QLot "#raymond-bertin"
+  click Merge "histoire.html#reunion"
   click Huault "#paul-huault"
   click Cher "#octave-cherigny"
   click Len "#louis-leniaud"
   click Audy "#armand-audy"
+  click Reno "parcelles.html#concordance"
+  click AB86 "parcelles.html#surfaces"
+  click AB87 "parcelles.html#surfaces"
+  click Scis "parcelles.html#surfaces"
+  click AB236 "parcelles.html#surfaces"
+  click AB237 "parcelles.html#surfaces"
   click Aubron "#aubron"
+  click AB73 "parcelles.html#surfaces"
   click Garcia "#garcia"
+  click AB8990 "parcelles.html#surfaces"
   click Cron "#cron"
+  click AB88 "parcelles.html#surfaces"
   click V2026 "#acquereurs-2026"
   click Herit "#fabrice-audy"
-  click Salis "#rodolphe-salis"
+  click Salis "salis.html#ailleurs"
 </pre>
         </div>
+        <aside class="tree-xref" id="arbre-xref" hidden aria-live="polite">
+          <p class="tree-xref-kicker">Renvois</p>
+          <p class="tree-xref-title"></p>
+          <p class="tree-xref-blurb"></p>
+          <div class="tree-xref-rel" hidden>
+            <span class="tree-xref-label">Dans l’arbre</span>
+            <div class="tree-xref-chips"></div>
+          </div>
+          <div class="tree-xref-links" hidden>
+            <span class="tree-xref-label">Sur le site</span>
+            <div class="tree-xref-list"></div>
+          </div>
+        </aside>
       </div>
     </div>
     <p class="tree-note">Hors graphe : cases hypothèques Salis ≠ polygones · <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a> · voisin AB 143 · <a href="parcelles.html">Parcelles</a> · <a href="salis.html">question Salis</a>.</p>
@@ -872,6 +897,469 @@ flowchart TB
 
   window.addEventListener("resize", () => {
     fit();
+  });
+
+  /* --- Hover cross-references --- */
+  const NODE = {
+    Bodin: {
+      title: "Veuve Bodin · 1832",
+      blurb: "Maison + cour A 285. Racine de la branche « lot maison ».",
+      related: ["BodinJ", "Bach", "Schwab", "Merge"],
+      links: [
+        { href: "#bodin-louis-veuve", label: "Fiche" },
+        { href: "histoire.html#la-maison", label: "Récit — lot maison" },
+        { href: "parcelles.html#concordance", label: "A → AB" }
+      ]
+    },
+    BodinJ: {
+      title: "Bodin Joseph · 1838–1869",
+      blurb: "A 285, 286, 288. Transmet à Bachelier (matrice).",
+      related: ["Bodin", "Bach", "Pouv"],
+      links: [
+        { href: "#bodin-joseph", label: "Fiche" },
+        { href: "histoire.html#la-maison", label: "Récit" },
+        { href: "archives.html#matrice-2785", label: "Matrice 4 P 2785" }
+      ]
+    },
+    Bach: {
+      title: "Bachelier · case 21 / A 285",
+      blurb: "Serrurier aux Ormes — pas le Rodolphe de Flohic. Case ≠ parcelle.",
+      related: ["BodinJ", "Pouv", "Salis"],
+      links: [
+        { href: "#bachelier-benjamin-robin", label: "Fiche" },
+        { href: "salis.html#bachelier-registres", label: "Pourquoi ≠ Salis" },
+        { href: "archives.html#bachellier-352", label: "Case 352" },
+        { href: "archives.html#pas-de-cadastre-cases", label: "Cases ≠ cadastre" }
+      ]
+    },
+    Pouv: {
+      title: "Pouyaume · case 383 · 1900–1903",
+      blurb: "Achète A 285 ; fenêtre ouverte sur la transcription 1903.",
+      related: ["Bach", "Lag", "Schwab"],
+      links: [
+        { href: "#louis-pouyaume", label: "Fiche" },
+        { href: "histoire.html#la-maison", label: "Récit" },
+        { href: "salis.html#fenetre", label: "Fenêtre Salis / Pouyaume" },
+        { href: "archives.html#demande-1903", label: "Demande 4 Q 1657" }
+      ]
+    },
+    Lag: {
+      title: "Lagrange → Baillet → veuve Baillet",
+      blurb: "Chaîne parisienne du lot maison avant Schwab.",
+      related: ["Pouv", "Schwab", "Merge"],
+      links: [
+        { href: "#frederic-lagrange", label: "Lagrange" },
+        { href: "#baillet", label: "Baillet" },
+        { href: "#veuve-baillet", label: "Veuve Baillet" },
+        { href: "histoire.html#la-maison", label: "Récit" },
+        { href: "pieces.html#acte-1951", label: "Acte 1951" }
+      ]
+    },
+    Schwab: {
+      title: "Schwab · 1923 · lot maison",
+      blurb: "40 000 F aux Huault en 1924 — une des deux branches de la réunion.",
+      related: ["Lag", "Merge", "Bertin", "Huault"],
+      links: [
+        { href: "#charles-schwab", label: "Fiche" },
+        { href: "histoire.html#reunion", label: "Réunion 1924" },
+        { href: "histoire.html#la-maison", label: "Branche maison" }
+      ]
+    },
+    Blot: {
+      title: "Blot et Mauny · 1875",
+      blurb: "Origine nommée du lot surplus ; l’acte s’arrête là.",
+      related: ["Carry", "Bertin", "Merge"],
+      links: [
+        { href: "#pierre-blot", label: "Fiche Blot" },
+        { href: "#caroline-mauny", label: "Caroline Mauny" },
+        { href: "histoire.html#surplus", label: "Récit — surplus" },
+        { href: "pieces.html#acte-1951", label: "Page d’origine" }
+      ]
+    },
+    Carry: {
+      title: "Carry → Marie Rose → Naturel / Rimodeau",
+      blurb: "Transmission du surplus jusqu’à Bertin.",
+      related: ["Blot", "Bertin", "QLot"],
+      links: [
+        { href: "#anne-rimodeau", label: "Veuve Carry" },
+        { href: "#marie-rose-carry", label: "Marie Rose" },
+        { href: "#emile-naturel", label: "Naturel" },
+        { href: "histoire.html#surplus", label: "Récit — surplus" }
+      ]
+    },
+    Bertin: {
+      title: "Bertin · 1922 · lot surplus",
+      blurb: "5 000 F aux Huault. L’acte ne dit pas clairement quel polygone = villa.",
+      related: ["Carry", "Merge", "Schwab", "QLot"],
+      links: [
+        { href: "#raymond-bertin", label: "Fiche" },
+        { href: "histoire.html#surplus", label: "Récit — surplus" },
+        { href: "histoire.html#reunion", label: "Réunion 1924" }
+      ]
+    },
+    QLot: {
+      title: "Quel lot = villa ? · ÀV",
+      blurb: "Trou : surplus et maison se rejoignent en 1924 ; le sol antérieur reste à caler.",
+      related: ["Bertin", "Schwab", "Merge", "AB236", "AB237"],
+      links: [
+        { href: "#raymond-bertin", label: "Fiche Bertin" },
+        { href: "histoire.html#deux-lots", label: "Deux lots" },
+        { href: "parcelles.html#arbre-lots", label: "Lots → parcelles" },
+        { href: "a-verifier.html", label: "À vérifier" }
+      ]
+    },
+    Merge: {
+      title: "Réunion · 10–11 mars 1924",
+      blurb: "Huault achète les deux lots (Schwab 40 000 F + Bertin 5 000 F).",
+      related: ["Schwab", "Bertin", "Huault", "Audy"],
+      links: [
+        { href: "#paul-huault", label: "Fiche Huault" },
+        { href: "histoire.html#reunion", label: "Récit 1924" },
+        { href: "pieces.html#acte-1951", label: "Page des deux prix" },
+        { href: "histoire.html#deux-lots", label: "Les deux lots" }
+      ]
+    },
+    Huault: {
+      title: "Huault et Verdier",
+      blurb: "Réunissent (1924), revendent (1928).",
+      related: ["Merge", "Cher", "Schwab", "Bertin"],
+      links: [
+        { href: "#paul-huault", label: "Fiche" },
+        { href: "#marie-verdier", label: "Marie Verdier" },
+        { href: "histoire.html#reunion", label: "Récit" }
+      ]
+    },
+    Cher: {
+      title: "Cherigny / Boucq · 1928",
+      blurb: "Après Huault, avant Leniaud.",
+      related: ["Huault", "Len"],
+      links: [
+        { href: "#octave-cherigny", label: "Cherigny" },
+        { href: "#dalila-boucq", label: "Boucq" },
+        { href: "histoire.html#reunion", label: "Récit" }
+      ]
+    },
+    Len: {
+      title: "Leniaud et Sarrazin · 1941",
+      blurb: "Vendent aux Audy en 1951 (acte lu).",
+      related: ["Cher", "Audy", "Aubron"],
+      links: [
+        { href: "#louis-leniaud", label: "Fiche" },
+        { href: "#jeanne-sarrazin", label: "Jeanne Sarrazin" },
+        { href: "histoire.html#audy", label: "Récit 1951" },
+        { href: "pieces.html#acte-1951", label: "Acte 1951" }
+      ]
+    },
+    Audy: {
+      title: "Armand Audy et Yvette · 1951",
+      blurb: "≈ 15 ares A 285–295. Puis greffes de jardins 1958 / 1988.",
+      related: ["Len", "Reno", "Aubron", "Garcia", "Cron", "Herit"],
+      links: [
+        { href: "#armand-audy", label: "Armand" },
+        { href: "#yvette-lepage", label: "Yvette" },
+        { href: "histoire.html#audy", label: "Récit" },
+        { href: "pieces.html#acte-1951", label: "Acte 1951" },
+        { href: "pieces.html#acte-1958", label: "Acte 1958" }
+      ]
+    },
+    Reno: {
+      title: "Rénovation cadastrale A → AB",
+      blurb: "Même sol, nouveaux numéros. AB 86 et AB 87 issus de l’ensemble Audy.",
+      related: ["Audy", "AB86", "AB87", "Scis"],
+      links: [
+        { href: "parcelles.html#concordance", label: "Concordance A → AB" },
+        { href: "parcelles.html#arbre-lots", label: "Lots → parcelles" },
+        { href: "parcelles.html#timeline", label: "Cadastres empilés" }
+      ]
+    },
+    AB86: {
+      title: "AB 86",
+      blurb: "Scindée ensuite en AB 236 et AB 237 (date ÀV).",
+      related: ["Reno", "Scis", "AB236", "AB237", "AB87"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces 2026" },
+        { href: "parcelles.html#concordance", label: "Concordance" },
+        { href: "#acquereurs-2026", label: "Vente 2026" }
+      ]
+    },
+    AB87: {
+      title: "AB 87 · 1 095 m²",
+      blurb: "Grande parcelle issue de la rénovation ; dans la vente 2026.",
+      related: ["Reno", "AB86", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "histoire.html#vente-2026", label: "Récit 2026" }
+      ]
+    },
+    Scis: {
+      title: "Scission AB 86",
+      blurb: "Fork du sol maison/locaux. Date de division encore ÀV.",
+      related: ["AB86", "AB236", "AB237", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "AB 236 / 237" },
+        { href: "parcelles.html#arbre-lots", label: "Glossaire lots" },
+        { href: "a-verifier.html", label: "À vérifier" }
+      ]
+    },
+    AB236: {
+      title: "AB 236 · 216 m²",
+      blurb: "Locaux lus en DVF [F]. Issue de AB 86.",
+      related: ["Scis", "AB237", "AB86", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB", label: "DVF AB" },
+        { href: "#acquereurs-2026", label: "Acquéreurs 2026" }
+      ]
+    },
+    AB237: {
+      title: "AB 237 · 162 m²",
+      blurb: "Maison ? [S]. Pendant de AB 236 après scission.",
+      related: ["Scis", "AB236", "AB86", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "architecture.html", label: "Architecture" },
+        { href: "#acquereurs-2026", label: "Acquéreurs 2026" }
+      ]
+    },
+    Aubron: {
+      title: "Aubron · greffe 1958",
+      blurb: "Jardin AB 73 vendu aux Audy (acte lu).",
+      related: ["Audy", "AB73", "V2026"],
+      links: [
+        { href: "#aubron", label: "Fiche" },
+        { href: "histoire.html#audy", label: "Récit" },
+        { href: "pieces.html#acte-1958", label: "Acte 1958" }
+      ]
+    },
+    AB73: {
+      title: "AB 73 · 770 m²",
+      blurb: "Jardin Aubron → Audy 1958 ; dans la vente 2026.",
+      related: ["Aubron", "V2026", "Audy"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "pieces.html#acte-1958", label: "Acte 1958" },
+        { href: "#aubron", label: "Fiche Aubron" }
+      ]
+    },
+    Garcia: {
+      title: "Garcia · greffe 1988",
+      blurb: "AB 89 + 90 vers Raymond Audy.",
+      related: ["AB8990", "Cron", "Audy", "Herit"],
+      links: [
+        { href: "#garcia", label: "Fiche" },
+        { href: "pieces.html#anf", label: "Fiches ANF" },
+        { href: "#raymond-audy", label: "Raymond Audy" }
+      ]
+    },
+    AB8990: {
+      title: "AB 89 + 90",
+      blurb: "Jardins Garcia 1988 ; dans le bouquet 2026.",
+      related: ["Garcia", "AB88", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "#garcia", label: "Fiche Garcia" }
+      ]
+    },
+    Cron: {
+      title: "Cron · greffe 1988",
+      blurb: "AB 88 ; note des servitudes.",
+      related: ["AB88", "Garcia", "Audy"],
+      links: [
+        { href: "#cron", label: "Fiche" },
+        { href: "pieces.html#note", label: "Note des servitudes" }
+      ]
+    },
+    AB88: {
+      title: "AB 88",
+      blurb: "Jardin Cron 1988 ; vente 2026.",
+      related: ["Cron", "AB8990", "V2026"],
+      links: [
+        { href: "parcelles.html#surfaces", label: "Surfaces" },
+        { href: "#cron", label: "Fiche Cron" }
+      ]
+    },
+    V2026: {
+      title: "Vente 17 mars 2026",
+      blurb: "Sept parcelles, 2 685 m². Noms non publiés (DVF).",
+      related: ["AB236", "AB237", "AB87", "AB73", "AB8990", "AB88", "Herit"],
+      links: [
+        { href: "#acquereurs-2026", label: "Fiche" },
+        { href: "histoire.html#vente-2026", label: "Récit" },
+        { href: "parcelles.html#surfaces", label: "Contenances" }
+      ]
+    },
+    Herit: {
+      title: "Héritiers Audy · 1996–2026",
+      blurb: "Après Raymond : trou de publicité foncière jusqu’à la vente.",
+      related: ["Audy", "V2026", "AB87"],
+      links: [
+        { href: "#fabrice-audy", label: "Fiche" },
+        { href: "#raymond-audy", label: "Raymond" },
+        { href: "histoire.html#caroline", label: "Nom Villa Caroline" },
+        { href: "pieces.html#anf", label: "Fiches ANF" }
+      ]
+    },
+    Salis: {
+      title: "Salis · Naintré — hors villa",
+      blurb: "Vigne + Tour prouvées ailleurs. Pas dans la chaîne de titre des Ormes.",
+      related: ["Bach", "Pouv"],
+      links: [
+        { href: "salis.html#ailleurs", label: "Ce que Salis possédait" },
+        { href: "salis.html#reponse", label: "Réponse courte" },
+        { href: "#rodolphe-salis", label: "Fiche Rodolphe" },
+        { href: "histoire.html#salis-en-marge", label: "En marge du récit" },
+        { href: "archives.html#liens-salis", label: "Fil hypothèques" }
+      ]
+    }
+  };
+
+  const xref = document.getElementById("arbre-xref");
+  const xrefTitle = xref.querySelector(".tree-xref-title");
+  const xrefBlurb = xref.querySelector(".tree-xref-blurb");
+  const xrefRel = xref.querySelector(".tree-xref-rel");
+  const xrefChips = xref.querySelector(".tree-xref-chips");
+  const xrefLinks = xref.querySelector(".tree-xref-links");
+  const xrefList = xref.querySelector(".tree-xref-list");
+
+  const nodeEls = [...svg.querySelectorAll("g.node")];
+  const edgeEls = [...svg.querySelectorAll("g.edgePath, g.edgePaths > g")];
+  const nodeByKey = new Map();
+
+  function keyFromNode(el) {
+    const id = el.id || "";
+    const m = id.match(/^flowchart-(.+)-(\d+)$/);
+    if (m && NODE[m[1]]) return m[1];
+    // fallback: class list sometimes includes the id
+    for (const c of el.classList) {
+      if (NODE[c]) return c;
+    }
+    return null;
+  }
+
+  nodeEls.forEach((el) => {
+    const key = keyFromNode(el);
+    if (!key) return;
+    nodeByKey.set(key, el);
+    el.classList.add("tree-node");
+    el.dataset.treeKey = key;
+    el.style.cursor = "pointer";
+  });
+
+  function endsFromEdge(el) {
+    const id = el.id || "";
+    // L_From_To_0  or  flowchart-L_From_To_0
+    const m = id.match(/L_(.+)_(\d+)$/);
+    if (!m) return null;
+    const body = m[1];
+    // Prefer longest known node name as "from"
+    const keys = Object.keys(NODE).sort((a, b) => b.length - a.length);
+    for (const a of keys) {
+      if (!body.startsWith(a + "_")) continue;
+      const rest = body.slice(a.length + 1);
+      if (NODE[rest]) return [a, rest];
+      for (const b of keys) {
+        if (rest === b) return [a, b];
+      }
+    }
+    return null;
+  }
+
+  const edgePairs = edgeEls.map((el) => ({ el, ends: endsFromEdge(el) }));
+
+  let hideTimer = 0;
+  let activeKey = null;
+
+  function clearXref() {
+    activeKey = null;
+    stage.classList.remove("is-xrefing");
+    nodeEls.forEach((n) => n.classList.remove("is-xref-hot", "is-xref-dim"));
+    edgePairs.forEach(({ el }) => el.classList.remove("is-xref-hot", "is-xref-dim"));
+    xref.hidden = true;
+  }
+
+  function showXref(key) {
+    const meta = NODE[key];
+    if (!meta) return;
+    activeKey = key;
+    const hot = new Set([key, ...(meta.related || [])]);
+
+    stage.classList.add("is-xrefing");
+    nodeByKey.forEach((el, k) => {
+      el.classList.toggle("is-xref-hot", hot.has(k));
+      el.classList.toggle("is-xref-dim", !hot.has(k));
+    });
+    edgePairs.forEach(({ el, ends }) => {
+      const on = !!(
+        ends &&
+        ((hot.has(ends[0]) && hot.has(ends[1])) ||
+          ends[0] === key ||
+          ends[1] === key)
+      );
+      el.classList.toggle("is-xref-hot", on);
+      el.classList.toggle("is-xref-dim", !on);
+    });
+
+    xrefTitle.textContent = meta.title;
+    xrefBlurb.textContent = meta.blurb;
+
+    xrefChips.replaceChildren();
+    const rels = (meta.related || []).filter((k) => NODE[k]);
+    xrefRel.hidden = rels.length === 0;
+    rels.forEach((k) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "tree-xref-chip";
+      b.textContent = NODE[k].title.split("·")[0].trim();
+      b.title = NODE[k].title;
+      b.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        showXref(k);
+      });
+      xrefChips.appendChild(b);
+    });
+
+    xrefList.replaceChildren();
+    const links = meta.links || [];
+    xrefLinks.hidden = links.length === 0;
+    links.forEach((L) => {
+      const a = document.createElement("a");
+      a.href = L.href;
+      a.textContent = L.label;
+      if (/^https?:/i.test(L.href)) {
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      }
+      xrefList.appendChild(a);
+    });
+
+    xref.hidden = false;
+  }
+
+  function scheduleHide() {
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => {
+      if (!xref.matches(":hover")) clearXref();
+    }, 220);
+  }
+
+  nodeByKey.forEach((el, key) => {
+    el.addEventListener("pointerenter", () => {
+      if (dragging || moved) return;
+      clearTimeout(hideTimer);
+      showXref(key);
+    });
+    el.addEventListener("pointerleave", scheduleHide);
+    el.addEventListener("focusin", () => showXref(key));
+  });
+
+  xref.addEventListener("pointerenter", () => clearTimeout(hideTimer));
+  xref.addEventListener("pointerleave", scheduleHide);
+  xref.addEventListener("pointerdown", (e) => e.stopPropagation());
+  xref.addEventListener("wheel", (e) => e.stopPropagation(), { passive: true });
+
+  stage.addEventListener("pointermove", () => {
+    if (dragging && moved && activeKey) clearXref();
   });
 </script>
 </body>
