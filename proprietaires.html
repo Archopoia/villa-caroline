@@ -1000,6 +1000,38 @@ flowchart RL
       ["Herit", "V2026", { dashed: true }]
     ];
 
+    function nodeSize(g) {
+      try {
+        const bb = g.getBBox();
+        return { w: bb.width || 120, h: bb.height || 60 };
+      } catch (_) {
+        return { w: 120, h: 60 };
+      }
+    }
+
+    // Attach to box edges (not centers) so same-column links stay visible.
+    function route(pa, sa, pb, sb) {
+      const dx = pb.x - pa.x;
+      const dy = pb.y - pa.y;
+      if (Math.abs(dx) < 40) {
+        const y1 = pa.y + (dy < 0 ? -sa.h / 2 : sa.h / 2);
+        const y2 = pb.y + (dy < 0 ? sb.h / 2 : -sb.h / 2);
+        return {
+          d: `M${pa.x},${y1} L${pb.x},${y2}`,
+          mx: pa.x,
+          my: (y1 + y2) / 2
+        };
+      }
+      const x1 = pa.x + (dx < 0 ? -sa.w / 2 : sa.w / 2);
+      const x2 = pb.x + (dx < 0 ? sb.w / 2 : -sb.w / 2);
+      const mx = (x1 + x2) / 2;
+      return {
+        d: `M${x1},${pa.y} C${mx},${pa.y} ${mx},${pb.y} ${x2},${pb.y}`,
+        mx,
+        my: (pa.y + pb.y) / 2
+      };
+    }
+
     if (!edgeRoot) return;
     EDGES.forEach(([a, b, opt]) => {
       const ga = byId[a];
@@ -1007,12 +1039,9 @@ flowchart RL
       if (!ga || !gb) return;
       const pa = nodeCenter(ga);
       const pb = nodeCenter(gb);
+      const routed = route(pa, nodeSize(ga), pb, nodeSize(gb));
       const path = document.createElementNS(SVG_NS, "path");
-      const mx = (pa.x + pb.x) / 2;
-      path.setAttribute(
-        "d",
-        `M${pa.x},${pa.y} C${mx},${pa.y} ${mx},${pb.y} ${pb.x},${pb.y}`
-      );
+      path.setAttribute("d", routed.d);
       path.setAttribute("class", "path");
       path.setAttribute("fill", "none");
       path.setAttribute("stroke", "#5a6560");
@@ -1025,7 +1054,7 @@ flowchart RL
         g.setAttribute("class", "edgeLabel");
         g.setAttribute(
           "transform",
-          `translate(${(pa.x + pb.x) / 2}, ${(pa.y + pb.y) / 2 - 8})`
+          `translate(${routed.mx}, ${routed.my - 8})`
         );
         const t = document.createElementNS(SVG_NS, "text");
         t.setAttribute("text-anchor", "middle");
