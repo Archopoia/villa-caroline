@@ -781,44 +781,74 @@ flowchart TB
   const svg = stage.querySelector("svg");
   if (!wrap || !svg) throw new Error("mermaid svg missing");
 
-  svg.style.maxWidth = "none";
+  // Fill the stage; pan/zoom via viewBox (keeps text sharp, hit-targets correct).
+  const bb = svg.getBBox();
+  const base = {
+    x: bb.x - 12,
+    y: bb.y - 12,
+    w: Math.max(bb.width + 24, 100),
+    h: Math.max(bb.height + 24, 100)
+  };
+  let vx = base.x;
+  let vy = base.y;
+  let vw = base.w;
+  let vh = base.h;
+
+  svg.removeAttribute("width");
   svg.removeAttribute("height");
+  svg.setAttribute("width", "100%");
+  svg.setAttribute("height", "100%");
+  svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
   svg.setAttribute("role", "img");
+  svg.style.maxWidth = "none";
+  svg.style.width = "100%";
+  svg.style.height = "100%";
+  svg.style.display = "block";
 
-  let scale = 1;
-  let tx = 0;
-  let ty = 0;
-  const minZ = 0.45;
-  const maxZ = 3.2;
+  wrap.style.transform = "none";
+  wrap.style.width = "100%";
+  wrap.style.height = "100%";
+  wrap.style.display = "block";
 
-  function apply() {
-    wrap.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
-  }
-
-  function zoomAt(factor, cx, cy) {
-    const next = Math.min(maxZ, Math.max(minZ, scale * factor));
-    const k = next / scale;
-    tx = cx - (cx - tx) * k;
-    ty = cy - (cy - ty) * k;
-    scale = next;
-    apply();
+  function applyView() {
+    svg.setAttribute("viewBox", `${vx} ${vy} ${vw} ${vh}`);
   }
 
   function fit() {
-    const vb = svg.viewBox && svg.viewBox.baseVal;
-    const gw = vb && vb.width ? vb.width : svg.getBBox().width;
-    const gh = vb && vb.height ? vb.height : svg.getBBox().height;
-    const pad = 24;
-    const sw = Math.max(120, stage.clientWidth - pad * 2);
-    const sh = Math.max(120, stage.clientHeight - pad * 2);
-    scale = Math.min(sw / gw, sh / gh, 1.15);
-    scale = Math.max(minZ, Math.min(maxZ, scale));
-    tx = (stage.clientWidth - gw * scale) / 2;
-    ty = Math.max(12, (stage.clientHeight - gh * scale) / 2);
-    apply();
+    const sw = Math.max(120, stage.clientWidth);
+    const sh = Math.max(120, stage.clientHeight);
+    const pad = 0.06;
+    const stageR = sw / sh;
+    const graphR = base.w / base.h;
+    if (stageR > graphR) {
+      vh = base.h * (1 + pad * 2);
+      vw = vh * stageR;
+      vx = base.x + base.w / 2 - vw / 2;
+      vy = base.y - base.h * pad;
+    } else {
+      vw = base.w * (1 + pad * 2);
+      vh = vw / stageR;
+      vx = base.x - base.w * pad;
+      vy = base.y + base.h / 2 - vh / 2;
+    }
+    applyView();
   }
 
-  wrap.style.transformOrigin = "0 0";
+  function zoomAt(factor, cx, cy) {
+    // factor > 1 = zoom in
+    const minW = base.w * 0.12;
+    const maxW = base.w * 2.4;
+    const nextW = Math.min(maxW, Math.max(minW, vw / factor));
+    const nextH = nextW * (stage.clientHeight / Math.max(1, stage.clientWidth));
+    const px = vx + (cx / Math.max(1, stage.clientWidth)) * vw;
+    const py = vy + (cy / Math.max(1, stage.clientHeight)) * vh;
+    vx = px - (cx / Math.max(1, stage.clientWidth)) * nextW;
+    vy = py - (cy / Math.max(1, stage.clientHeight)) * nextH;
+    vw = nextW;
+    vh = nextH;
+    applyView();
+  }
+
   fit();
 
   stage.addEventListener(
@@ -826,54 +856,64 @@ flowchart TB
     (e) => {
       e.preventDefault();
       const r = stage.getBoundingClientRect();
-      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
-      zoomAt(factor, e.clientX - r.left, e.clientY - r.top);
+      zoomAt(e.deltaY < 0 ? 1.14 : 1 / 1.14, e.clientX - r.left, e.clientY - r.top);
     },
     { passive: false }
   );
 
   let dragging = false;
   let moved = false;
+  let capturing = false;
   let sx = 0;
   let sy = 0;
-  let ox = 0;
-  let oy = 0;
+  let ovx = 0;
+  let ovy = 0;
 
   stage.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
+    if (e.target.closest(".tree-xref, .tree-btn, a")) return;
     dragging = true;
     moved = false;
+    capturing = false;
     sx = e.clientX;
     sy = e.clientY;
-    ox = tx;
-    oy = ty;
-    stage.setPointerCapture(e.pointerId);
-    stage.classList.add("is-dragging");
+    ovx = vx;
+    ovy = vy;
   });
 
   stage.addEventListener("pointermove", (e) => {
     if (!dragging) return;
     const dx = e.clientX - sx;
     const dy = e.clientY - sy;
-    if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
-    tx = ox + dx;
-    ty = oy + dy;
-    apply();
+    if (!moved && Math.abs(dx) + Math.abs(dy) > 5) {
+      moved = true;
+      capturing = true;
+      stage.setPointerCapture(e.pointerId);
+      stage.classList.add("is-dragging");
+      if (typeof clearXref === "function") clearXref();
+    }
+    if (!moved) return;
+    vx = ovx - dx * (vw / Math.max(1, stage.clientWidth));
+    vy = ovy - dy * (vh / Math.max(1, stage.clientHeight));
+    applyView();
   });
 
   function endDrag(e) {
     if (!dragging) return;
     dragging = false;
     stage.classList.remove("is-dragging");
-    try {
-      stage.releasePointerCapture(e.pointerId);
-    } catch (_) {}
+    if (capturing) {
+      try {
+        stage.releasePointerCapture(e.pointerId);
+      } catch (_) {}
+    }
+    capturing = false;
   }
 
   stage.addEventListener("pointerup", endDrag);
   stage.addEventListener("pointercancel", endDrag);
 
-  // Ignore mermaid click navigation if the gesture was a drag.
+  // Kill navigation only after a real pan.
   stage.addEventListener(
     "click",
     (e) => {
@@ -891,8 +931,7 @@ flowchart TB
         fit();
         return;
       }
-      const r = stage.getBoundingClientRect();
-      zoomAt(act === "in" ? 1.2 : 1 / 1.2, r.width / 2, r.height / 2);
+      zoomAt(act === "in" ? 1.25 : 1 / 1.25, stage.clientWidth / 2, stage.clientHeight / 2);
     });
   });
 
@@ -1228,9 +1267,9 @@ flowchart TB
 
   function keyFromNode(el) {
     const id = el.id || "";
-    const m = id.match(/^flowchart-(.+)-(\d+)$/);
+    // Mermaid 11: mermaid-<ts>-flowchart-Bodin-0
+    const m = id.match(/flowchart-([A-Za-z][A-Za-z0-9]*)-(\d+)$/);
     if (m && NODE[m[1]]) return m[1];
-    // fallback: class list sometimes includes the id
     for (const c of el.classList) {
       if (NODE[c]) return c;
     }
@@ -1344,24 +1383,29 @@ flowchart TB
     }, 220);
   }
 
-  nodeByKey.forEach((el, key) => {
-    el.addEventListener("pointerenter", () => {
-      if (dragging || moved) return;
-      clearTimeout(hideTimer);
-      showXref(key);
-    });
-    el.addEventListener("pointerleave", scheduleHide);
-    el.addEventListener("focusin", () => showXref(key));
+  // Delegate: foreignObject/span targets still resolve to g.node
+  svg.addEventListener("pointerover", (e) => {
+    if (dragging && moved) return;
+    const node = e.target.closest?.("g.node");
+    if (!node) return;
+    const key = node.dataset.treeKey || keyFromNode(node);
+    if (!key || key === activeKey) return;
+    clearTimeout(hideTimer);
+    showXref(key);
+  });
+
+  svg.addEventListener("pointerout", (e) => {
+    const from = e.target.closest?.("g.node");
+    if (!from) return;
+    const to = e.relatedTarget?.closest?.("g.node");
+    if (to === from) return;
+    scheduleHide();
   });
 
   xref.addEventListener("pointerenter", () => clearTimeout(hideTimer));
   xref.addEventListener("pointerleave", scheduleHide);
   xref.addEventListener("pointerdown", (e) => e.stopPropagation());
   xref.addEventListener("wheel", (e) => e.stopPropagation(), { passive: true });
-
-  stage.addEventListener("pointermove", () => {
-    if (dragging && moved && activeKey) clearXref();
-  });
 </script>
 </body>
 </html>
