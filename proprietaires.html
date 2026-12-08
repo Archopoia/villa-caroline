@@ -925,7 +925,7 @@ flowchart RL
       ["Schwab", "Lag", "Pouv", "Bach", "BodinJ", "Bodin"],
       ["Bertin", "Carry", "Blot", "QLot", "Salis"]
     ];
-    const colGap = 72; // clear air between column bounding boxes
+    const colGap = 100; // clear air between column bounding boxes
     const rowGap = 78;
     const startY = 80;
     let nextLeft = 40;
@@ -940,8 +940,11 @@ flowchart RL
         } catch (_) {
           bb = { width: 120, height: 60 };
         }
-        maxW = Math.max(maxW, bb.width || 120);
-        return { g, h: bb.height || 60, w: bb.width || 120 };
+        // Stroke + hex points: pad so measured width isn't optimistic.
+        const w = (bb.width || 120) + 12;
+        const h = (bb.height || 60) + 4;
+        maxW = Math.max(maxW, w);
+        return { g, h, w };
       });
       const x = nextLeft + maxW / 2;
       let y = startY;
