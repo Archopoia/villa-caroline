@@ -925,27 +925,32 @@ flowchart RL
       ["Schwab", "Lag", "Pouv", "Bach", "BodinJ", "Bodin"],
       ["Bertin", "Carry", "Blot", "QLot", "Salis"]
     ];
-    const colGap = 300;
+    const colGap = 72; // clear air between column bounding boxes
     const rowGap = 78;
-    const startX = 160;
     const startY = 80;
-    columns.forEach((ids, ci) => {
-      const x = startX + ci * colGap;
-      let y = startY;
-      // Split maison/surplus visually: Salis sits lower under surplus pile
-      ids.forEach((id) => {
+    let nextLeft = 40;
+    columns.forEach((ids) => {
+      let maxW = 120;
+      const measured = ids.map((id) => {
         const g = byId[id];
-        if (!g) return;
+        if (!g) return null;
         let bb;
         try {
           bb = g.getBBox();
         } catch (_) {
-          bb = { height: 60 };
+          bb = { width: 120, height: 60 };
         }
-        const h = bb.height || 60;
-        setNodeCenter(g, x, y + h / 2);
-        y += Math.max(h + 18, rowGap);
+        maxW = Math.max(maxW, bb.width || 120);
+        return { g, h: bb.height || 60, w: bb.width || 120 };
       });
+      const x = nextLeft + maxW / 2;
+      let y = startY;
+      measured.forEach((m) => {
+        if (!m) return;
+        setNodeCenter(m.g, x, y + m.h / 2);
+        y += Math.max(m.h + 18, rowGap);
+      });
+      nextLeft = x + maxW / 2 + colGap;
     });
 
     // Drop Mermaid clusters/edge chrome — redraw simple connectors.
