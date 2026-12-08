@@ -768,7 +768,7 @@ flowchart TB
     startOnLoad: false,
     theme: "base",
     securityLevel: "loose",
-    flowchart: { htmlLabels: true, curve: "basis", nodeSpacing: 32, rankSpacing: 40 }
+    flowchart: { htmlLabels: false, curve: "basis", nodeSpacing: 36, rankSpacing: 44 }
   });
 
   const stage = document.getElementById("arbre-stage");
@@ -823,9 +823,9 @@ flowchart TB
     vh = vw * (sh / sw);
     vx = base.x - base.w * pad;
     vy = base.y + base.h * 0.28 - vh / 2; // bias slightly toward the forks
-    // Enforce readable node size (~52 CSS px for a ~70u label box).
+    // Enforce readable node size (~64 CSS px for a ~70u label box).
     const nodeSvgH = 70;
-    const minNodePx = 52;
+    const minNodePx = 64;
     const curPx = nodeSvgH * (sh / vh);
     if (curPx < minNodePx) {
       const targetVh = (nodeSvgH / minNodePx) * sh;
