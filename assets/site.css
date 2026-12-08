@@ -160,18 +160,18 @@ a:hover { color: var(--accent); }
   to { opacity: 1; transform: none; }
 }
 
-/* Layout */
+/* Layout — article + right rail only */
 .layout {
   display: grid;
-  grid-template-columns: var(--rail) minmax(0, 1fr) var(--rail);
+  grid-template-columns: minmax(0, 1fr) var(--rail);
   column-gap: clamp(1.75rem, 3.5vw, 3.25rem);
   row-gap: 1.5rem;
-  width: min(100% - 2.5rem, 90rem);
+  width: min(100% - 2.5rem, 78rem);
   margin: 0 auto;
   padding: 2rem 0 5rem;
   align-items: start;
 }
-.toc, .explore {
+.explore {
   position: sticky;
   top: 1.4rem;
   align-self: start;
@@ -180,6 +180,12 @@ a:hover { color: var(--accent); }
   line-height: 1.35;
   max-height: calc(100vh - 2rem);
   overflow: auto;
+}
+.explore .toc {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  font: inherit;
 }
 .rail-label {
   display: block;
@@ -207,6 +213,11 @@ a:hover { color: var(--accent); }
 }
 
 /* Explore rail */
+.explore-sep {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: .35rem 0 1.1rem;
+}
 .explore-block { margin-bottom: 1.35rem; }
 .chip-row { display: flex; flex-wrap: wrap; gap: .35rem; }
 .chip {
@@ -250,7 +261,7 @@ a:hover { color: var(--accent); }
   min-width: 0;
   max-width: var(--measure);
   width: 100%;
-  justify-self: center;
+  justify-self: end;
   text-align: justify;
   text-justify: inter-word;
   hyphens: auto;
@@ -634,19 +645,12 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
 
 @media (max-width: 1200px) {
   .layout {
-    grid-template-columns: 11.5rem minmax(0, 1fr);
-    width: min(100% - 2rem, 78rem);
+    grid-template-columns: minmax(0, 1fr) 11.5rem;
+    width: min(100% - 2rem, 70rem);
   }
-  .explore { display: none; }
   .mobile-explore {
-    display: block;
-    margin: 0 0 1.35rem;
-    padding-bottom: 1rem;
-    border-bottom: 1px solid var(--line);
+    display: none;
   }
-  .mobile-explore .rail-label { margin-top: .75rem; }
-  .mobile-explore .rail-label:first-child { margin-top: 0; }
-  .mobile-explore .chip-row { margin-top: .35rem; }
 }
 
 @media (max-width: 900px) {
@@ -675,6 +679,16 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
     justify-self: stretch;
     max-width: none;
     text-align: left; /* avoid justify rivers on narrow screens */
+  }
+  .explore {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    width: 100%;
+    order: -1;
+  }
+  .explore-sep {
+    margin: .85rem 0;
   }
   .toc {
     position: static;
