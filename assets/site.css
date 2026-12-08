@@ -1236,6 +1236,144 @@ details.annexe summary {
   font-weight: 600;
 }
 
+/* Integrated owner × lot × parcel flow (Propriétaires) */
+.tree-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem .7rem;
+  margin: 0 0 1rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .78rem;
+}
+.tree-legend .leg {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+.tree-legend .leg::before {
+  content: "";
+  width: .7rem;
+  height: .7rem;
+  border: 1px solid var(--line);
+  background: #f7f6f3;
+}
+.tree-legend .leg-case::before { background: #eef3f8; border-color: var(--h); }
+.tree-legend .leg-parc::before { background: #eef6f0; border-color: var(--f); }
+.tree-legend .leg-join::before { background: #f8f1e4; border-color: var(--s); }
+.tree-legend .leg-out::before { background: #f0f0f0; border-style: dashed; }
+.flow-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1rem 0 1.2rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 1rem 1rem 1.15rem;
+}
+.flow-tree {
+  min-width: 36rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .88rem;
+  line-height: 1.4;
+  text-align: left;
+}
+.flow-row.dual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.flow-label {
+  margin: 0 0 .5rem;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.flow-chain {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 .85rem;
+  border-left: 2px solid #b7c4bb;
+}
+.flow-chain.flow-single {
+  max-width: 34rem;
+  margin: 0 auto;
+}
+.flow-chain li {
+  position: relative;
+  margin: 0 0 .55rem;
+  padding: .4rem .55rem .45rem;
+  border: 1px solid var(--line);
+  background: #f7f6f3;
+}
+.flow-chain li:last-child { margin-bottom: 0; }
+.flow-chain li::before {
+  content: "";
+  position: absolute;
+  left: calc(-.85rem - 1px);
+  top: 50%;
+  width: .85rem;
+  border-top: 2px solid #b7c4bb;
+}
+.flow-chain li > a { font-weight: 700; color: var(--accent); text-decoration: none; }
+.flow-chain li > a:hover { text-decoration: underline; }
+.flow-chain li > span {
+  display: block;
+  margin-top: .15rem;
+  color: var(--muted);
+  font-size: .8rem;
+}
+.flow-chain .n-case { background: #eef3f8; border-color: #c5d4e4; }
+.flow-chain .n-parc { background: #eef6f0; border-color: #c3d9cb; }
+.flow-chain .n-join { background: #f8f1e4; border-color: #e0d0b0; }
+.flow-chain .n-open { background: #f6f4ee; border-style: dashed; }
+.flow-chain .sale { background: #f3f6f8; }
+.flow-merge {
+  display: flex;
+  justify-content: center;
+  margin: .85rem 0;
+}
+.flow-merge span {
+  display: inline-block;
+  padding: .28rem .7rem;
+  border: 1px solid var(--s);
+  background: #f8f1e4;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.flow-merge.soft span {
+  border-style: dashed;
+  background: #f7f6f3;
+  border-color: var(--muted);
+  color: var(--muted);
+}
+.flow-out {
+  margin-top: 1.1rem;
+  padding-top: .85rem;
+  border-top: 1px dashed var(--line);
+}
+.flow-out ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .45rem;
+}
+.flow-out .n-out {
+  padding: .4rem .55rem;
+  border: 1px dashed var(--line);
+  background: #f3f3f3;
+  color: var(--muted);
+  font-size: .84rem;
+}
+@media (max-width: 720px) {
+  .flow-tree { min-width: 0; }
+  .flow-row.dual { grid-template-columns: 1fr; }
+}
+
 /* Chronological lots / cases / numbers (Parcelles) */
 .chain-board {
   display: grid;
