@@ -1064,15 +1064,15 @@ a.tree-btn-link {
 }
 .tree-body {
   display: flex;
+  flex-direction: column;
   align-items: stretch;
-  min-height: min(72vh, 44rem);
-  height: min(72vh, 44rem);
+  min-height: 0;
 }
 .tree-stage {
   position: relative;
-  flex: 1 1 auto;
-  min-width: 0;
-  height: 100%;
+  flex: 0 0 auto;
+  width: 100%;
+  height: min(72vh, 44rem);
   overflow: hidden;
   touch-action: none;
   cursor: grab;
@@ -1149,13 +1149,15 @@ a.tree-btn-link {
   stroke-width: 2.15px !important;
 }
 .tree-xref {
-  flex: 0 0 min(17.5rem, 38%);
-  width: min(17.5rem, 38%);
-  max-width: 20rem;
-  align-self: stretch;
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: none;
+  min-height: 5.5rem;
+  max-height: 14rem;
   overflow: auto;
-  padding: .85rem .9rem 1rem;
-  border-right: 1px solid var(--line);
+  padding: .75rem .9rem .85rem;
+  border-right: 0;
+  border-top: 1px solid var(--line);
   background: #f7f6f3;
   font-family: "Source Sans 3", "Segoe UI", sans-serif;
   color: var(--ink);
@@ -1242,18 +1244,8 @@ a.tree-btn-link {
   outline-offset: 1px;
 }
 @media (max-width: 720px) {
-  .tree-body {
-    flex-direction: column;
-    height: auto;
-    min-height: 0;
-  }
   .tree-xref {
-    flex: 0 0 auto;
-    width: 100%;
-    max-width: none;
-    max-height: 11rem;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+    max-height: 12rem;
   }
   .tree-stage {
     height: min(62vh, 36rem);
