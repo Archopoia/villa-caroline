@@ -37,8 +37,8 @@
       <summary>Sommaire</summary>
       <span class="rail-label">Sommaire</span>
       <div class="toc-links">
-        <a href="#arbre">L'arbre intégré</a>
-        <a href="#arbre-personnes">Vue personnes</a>
+        <a href="#arbre">Arbre du bien</a>
+        <a href="#arbre-personnes">Annexe personnes</a>
         <a href="#audy-fiches">Les Audy</a>
         <a href="#chaine">De Leniaud à Blot</a>
         <a href="#louis-pouyaume">Pouyaume</a>
@@ -52,129 +52,152 @@
     <header class="page-head">
       <p class="kicker">Les personnes</p>
       <h1>Propriétaires</h1>
-      <p class="lede">L’arbre intégré lie <strong>qui</strong> tenait le bien et <strong>quel sol</strong> (lots, cases, parcelles, scissions, ajouts). Le récit suivi est dans <a href="histoire.html">l’histoire</a>. Les fiches sont plus bas. Salis n’entre dans aucune branche prouvée de la villa.</p>
+      <p class="lede">Graphe du bien : branches qui se rejoignent, sol qui se scinde, jardins qui s’ajoutent, avec le propriétaire sur chaque arête. Récit suivi dans <a href="histoire.html">l’histoire</a>. Salis hors chaîne.</p>
     </header>
 
-    <h2 id="arbre">Arbre intégré — propriétaires × lots × parcelles</h2>
-    <p>Lire de haut en bas. Les deux lots vivent séparés jusqu’en <strong>1924</strong>, puis se réunissent. Ensuite le cadastre change de numéros (A → AB), AB 86 se <strong>scinde</strong> en 236 + 237, et les jardins <strong>rejoignent</strong> le bien (1958, 1988). Trait plein = acte / matrice ; tirets = déduction ou trou. <span class="tag tag-f">[F]</span> pour les maillons lus · <span class="tag tag-s">[S]</span> pour AB 86 → 236/237 et la maison sur 237.</p>
-    <p class="tree-legend" aria-hidden="true"><span class="leg leg-lot">lot / personne</span><span class="leg leg-case">case matrice</span><span class="leg leg-parc">parcelle AB</span><span class="leg leg-join">réunion / ajout</span><span class="leg leg-out">hors chaîne villa</span></p>
+    <h2 id="arbre">Arbre du bien — forks, réunion, scission</h2>
+    <p>Haut = ancien. Losanges = <strong>réunion</strong> ou <strong>scission</strong>. Flèches latérales = jardins qui <strong>greffent</strong>. Pointillés = déduction / trou. Clic sur un nom → fiche. <span class="tag tag-f">[F]</span> · <span class="tag tag-s">[S]</span> AB 86→236/237 · <span class="tag tag-av">[ÀV]</span> quel lot porte la villa.</p>
+    <p class="tree-legend" aria-hidden="true"><span class="leg leg-lot">personne / lot</span><span class="leg leg-case">case</span><span class="leg leg-parc">parcelle</span><span class="leg leg-join">réunion / scission / greffe</span><span class="leg leg-out">hors chaîne</span></p>
 
-    <div class="flow-scroll" role="img" aria-label="Arbre chronologique reliant propriétaires, lots, cases et parcelles">
-      <div class="flow-tree">
-        <div class="flow-row dual">
-          <div class="flow-col">
-            <p class="flow-label">Lot « maison » · 40 000 F</p>
-            <ol class="flow-chain">
-              <li class="n-lot"><a href="#bodin-louis-veuve">veuve Bodin</a><span>1832 · A 285 maison+cour</span></li>
-              <li class="n-lot"><a href="#bodin-joseph">Bodin Joseph</a><span>1838–1869 · A 285, 286, 288</span></li>
-              <li class="n-case"><a href="#bachelier-benjamin-robin">Bachelier Benjamin Robin</a><span>case 21 · A 285 → case 383 en 1900</span></li>
-              <li class="n-case"><a href="#louis-pouyaume">Louis Pouyaume</a><span>case 383 · 1900–1903 · A 285 « Démolie » 1911</span></li>
-              <li class="n-lot"><a href="#frederic-lagrange">Lagrange</a> → <a href="#baillet">Baillet</a> → <a href="#veuve-baillet">veuve Baillet</a><span>1903 → 1923</span></li>
-              <li class="n-lot"><a href="#charles-schwab">Schwab</a><span>achat 17 avr. 1923 · revend 1924</span></li>
-            </ol>
-          </div>
-          <div class="flow-col">
-            <p class="flow-label">Lot « surplus » · 5 000 F</p>
-            <ol class="flow-chain">
-              <li class="n-lot"><a href="#pierre-blot">Blot</a> &amp; <a href="#caroline-mauny">Mauny</a><span>vendent 19 mars 1875</span></li>
-              <li class="n-lot"><a href="#anne-rimodeau">veuve Carry</a><span>puis <a href="#marie-rose-carry">Marie Rose Carry</a></span></li>
-              <li class="n-lot"><a href="#emile-naturel">Naturel</a> / <a href="#rimodeau">Rimodeau</a><span>héritiers · pas de partage en nature</span></li>
-              <li class="n-lot"><a href="#raymond-bertin">Raymond Bertin</a><span>adjudication 26 juin 1922</span></li>
-              <li class="n-open">quel lot porte la villa ?<span>ouvert · matrices <span class="tag tag-av">[ÀV]</span></span></li>
-            </ol>
-          </div>
-        </div>
+    <div class="mermaid-wrap" role="img" aria-label="Graphe de transmission des lots et parcelles avec propriétaires">
+<pre class="mermaid">
+flowchart TB
+  Bodin["veuve Bodin · 1832<br/>A 285 maison+cour"]
+  BodinJ["Bodin Joseph · 1838–1869<br/>A 285, 286, 288"]
+  Bach["Bachelier · case 21<br/>A 285"]
+  Pouv["Pouyaume · case 383<br/>1900–1903"]
+  Lag["Lagrange → Baillet → veuve Baillet"]
+  Schwab["Schwab · 1923<br/>lot maison · 40 000 F"]
 
-        <div class="flow-merge" aria-hidden="true"><span>réunion 10–11 mars 1924</span></div>
+  Blot["Blot et Mauny · 1875"]
+  Carry["veuve Carry → Marie Rose<br/>→ Naturel / Rimodeau"]
+  Bertin["Bertin · 1922<br/>lot surplus · 5 000 F"]
+  QLot["quel lot = villa ? · ÀV"]
 
-        <ol class="flow-chain flow-single">
-          <li class="n-join"><a href="#paul-huault">Dr Huault</a> &amp; <a href="#marie-verdier">Marie Verdier</a><span>achètent les deux lots · une seule propriété</span></li>
-          <li class="n-lot"><a href="#octave-cherigny">Cherigny</a> / <a href="#dalila-boucq">Boucq</a><span>23 févr. 1928 → 1941</span></li>
-          <li class="n-lot"><a href="#louis-leniaud">Leniaud</a> &amp; <a href="#jeanne-sarrazin">Sarrazin</a><span>16 avr. 1941 → 29 juil. 1951</span></li>
-          <li class="n-lot"><a href="#armand-audy">Armand Audy</a> &amp; <a href="#yvette-lepage">Yvette Lepage</a><span>1951 · section A n° 285–295 ≈ quinze ares</span></li>
-        </ol>
+  Merge{{Réunion<br/>10–11 mars 1924}}
+  Huault["Huault et Verdier"]
+  Cher["Cherigny / Boucq · 1928"]
+  Len["Leniaud et Sarrazin · 1941"]
+  Audy["Armand Audy et Yvette · 1951<br/>A 285–295 ≈ 15 ares"]
 
-        <div class="flow-merge soft" aria-hidden="true"><span>rénovation cadastrale · A → AB</span></div>
+  Reno["Rénovation A → AB"]
+  AB86["AB 86"]
+  AB87["AB 87 · 1 095 m²"]
+  Scis{{Scission AB 86 · ÀV date}}
+  AB236["AB 236 · 216 m²<br/>locaux DVF · F"]
+  AB237["AB 237 · 162 m²<br/>maison ? · S"]
 
-        <div class="flow-row dual">
-          <div class="flow-col">
-            <p class="flow-label">Bloc bâti · ex-AB 86</p>
-            <ol class="flow-chain">
-              <li class="n-parc">AB 86<span>avec AB 87 sur la fiche d’Armand · <span class="tag tag-s">[S]</span></span></li>
-              <li class="n-join">scission AB 86<span>date non lue sur fiche · <span class="tag tag-av">[ÀV]</span></span></li>
-              <li class="n-parc">AB 236 · 216 m²<span>locaux DVF · <span class="tag tag-f">[F]</span></span></li>
-              <li class="n-parc">AB 237 · 162 m²<span>sol publié ; maison = déduction · <span class="tag tag-s">[S]</span></span></li>
-            </ol>
-          </div>
-          <div class="flow-col">
-            <p class="flow-label">Jardins · ajouts latéraux</p>
-            <ol class="flow-chain">
-              <li class="n-parc">AB 87 · 1 095 m²<span>déjà avec Armand 1951/59 · <span class="tag tag-f">[F]</span></span></li>
-              <li class="n-join"><a href="#aubron">Aubron</a> → Audy<span>13 déc. 1958 · <strong>AB 73</strong> · 770 m²</span></li>
-              <li class="n-join"><a href="#garcia">Garcia</a> → <a href="#raymond-audy">Raymond</a><span>16 juin 1988 · <strong>AB 89 + 90</strong></span></li>
-              <li class="n-join"><a href="#cron">Cron</a> → Raymond<span>25 août 1988 · <strong>AB 88</strong></span></li>
-            </ol>
-          </div>
-        </div>
+  Aubron["Aubron"]
+  AB73["AB 73 · 770 m²"]
+  Garcia["Garcia"]
+  AB8990["AB 89 + 90"]
+  Cron["Cron"]
+  AB88["AB 88"]
 
-        <div class="flow-merge" aria-hidden="true"><span>ensemble 2026</span></div>
+  V2026["Vente 17 mars 2026<br/>7 parcelles · 2 685 m²"]
+  Herit["Héritiers Audy · 1996–2026"]
 
-        <ol class="flow-chain flow-single">
-          <li class="n-parc sale"><a href="#acquereurs-2026">Acquéreurs 17 mars 2026</a><span>AB 73 · 87 · 88 · 89 · 90 · 236 · 237 · Σ 2 685 m² · <span class="tag tag-f">[F]</span></span></li>
-          <li class="n-open"><a href="#fabrice-audy">Héritiers Audy</a> 1996–2026<span>succession non publiée sur les fiches</span></li>
-        </ol>
+  Salis["Salis · Naintré<br/>vigne + Tour · hors villa"]
 
-        <div class="flow-out">
-          <p class="flow-label">Hors chaîne villa · ne pas brancher</p>
+  Bodin --> BodinJ --> Bach --> Pouv --> Lag --> Schwab
+  Blot --> Carry --> Bertin
+  Bertin -.-> QLot
+  Schwab --> Merge
+  Bertin --> Merge
+  Merge --> Huault --> Cher --> Len --> Audy
+  Audy --> Reno
+  Reno --> AB86
+  Reno --> AB87
+  AB86 --> Scis
+  Scis --> AB236
+  Scis --> AB237
+  Aubron -->|1958| AB73
+  Garcia -->|1988| AB8990
+  Cron -->|1988| AB88
+  AB236 --> V2026
+  AB237 --> V2026
+  AB87 --> V2026
+  AB73 --> V2026
+  AB8990 --> V2026
+  AB88 --> V2026
+  Herit -.-> V2026
+
+  classDef person fill:#f7f6f3,stroke:#8a968c,color:#1c2420
+  classDef case fill:#eef3f8,stroke:#2a5a8a,color:#1c2420
+  classDef parc fill:#eef6f0,stroke:#1f6b45,color:#1c2420
+  classDef join fill:#f8f1e4,stroke:#9a6b12,color:#1c2420
+  classDef open fill:#f6f4ee,stroke:#6b6f6c,stroke-dasharray:4 3,color:#1c2420
+  classDef out fill:#f0f0f0,stroke:#6b6f6c,stroke-dasharray:4 3,color:#5a6560
+
+  class Bodin,BodinJ,Lag,Schwab,Blot,Carry,Bertin,Huault,Cher,Len,Audy,Aubron,Garcia,Cron,Herit person
+  class Bach,Pouv case
+  class AB86,AB87,AB236,AB237,AB73,AB8990,AB88,V2026 parc
+  class Merge,Scis,Reno join
+  class QLot open
+  class Salis out
+
+  click Bodin "#bodin-louis-veuve"
+  click BodinJ "#bodin-joseph"
+  click Bach "#bachelier-benjamin-robin"
+  click Pouv "#louis-pouyaume"
+  click Lag "#frederic-lagrange"
+  click Schwab "#charles-schwab"
+  click Blot "#pierre-blot"
+  click Bertin "#raymond-bertin"
+  click Huault "#paul-huault"
+  click Cher "#octave-cherigny"
+  click Len "#louis-leniaud"
+  click Audy "#armand-audy"
+  click Aubron "#aubron"
+  click Garcia "#garcia"
+  click Cron "#cron"
+  click V2026 "#acquereurs-2026"
+  click Herit "#fabrice-audy"
+  click Salis "#rodolphe-salis"
+</pre>
+    </div>
+    <p class="tree-note">Hors graphe : cases hypothèques Salis ≠ polygones · <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a> · voisin AB 143 · <a href="parcelles.html">Parcelles</a> · <a href="salis.html">question Salis</a>.</p>
+
+    <details class="arbre-personnes" id="arbre-personnes">
+      <summary>Annexe — même chaîne en liste de personnes (titre)</summary>
+      <p>Vue généalogique inversée (récent en haut). Utile pour les fiches ; pas pour lire les scissions de sol.</p>
+      <div class="tree-scroll">
+        <div class="own">
           <ul>
-            <li class="n-out"><a href="#rodolphe-salis">Rodolphe Salis</a> — vigne Naintré 7.11.1890 · Tour section E 17.8.1892 · inventaire 1897 sans Les Ormes villa · <a href="salis.html">question Salis</a></li>
-            <li class="n-out">Cases hypothèques Salis (148, 294…) — comptes de registre, pas polygones · <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a></li>
-            <li class="n-out">AB 143 — voisin · hors vente 2026 · <a href="parcelles.html">Parcelles</a></li>
+            <li><div class="node sale"><span class="who"><a href="#acquereurs-2026">Acquéreurs du 17 mars 2026</a></span><span class="meta">7 parcelles AB</span></div>
+              <ul>
+                <li><div class="node open"><span class="who"><a href="#fabrice-audy">Héritiers de Raymond</a>, 1996-2026</span></div>
+                  <ul>
+                    <li><div class="node"><span class="who"><a href="#raymond-audy">Raymond Jean Audy</a></span><span class="how">+ AB 88, 89, 90 en 1988</span></div>
+                      <ul>
+                        <li><div class="node"><span class="who"><a href="#armand-audy">Armand Audy</a> et <a href="#yvette-lepage">Yvette Lepage</a></span><span class="how">1951 · + AB 73 en 1958</span></div>
+                          <ul>
+                            <li><div class="node"><span class="who"><a href="#louis-leniaud">Louis Leniaud</a></span></div>
+                              <ul>
+                                <li><div class="node"><span class="who"><a href="#octave-cherigny">Cherigny</a> / <a href="#dalila-boucq">Boucq</a></span></div>
+                                  <ul>
+                                    <li><div class="node"><span class="who"><a href="#paul-huault">Huault</a> · réunion 1924</span></div>
+                                      <ul>
+                                        <li><div class="node"><span class="who">Lot maison → AB 236/237</span><span class="how"><a href="#charles-schwab">Schwab</a> ← … ← <a href="#bodin-louis-veuve">veuve Bodin</a></span></div></li>
+                                        <li><div class="node"><span class="who">Lot surplus</span><span class="how"><a href="#raymond-bertin">Bertin</a> ← … ← <a href="#pierre-blot">Blot</a></span></div></li>
+                                      </ul>
+                                    </li>
+                                  </ul>
+                                </li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
           </ul>
         </div>
       </div>
-    </div>
-    <p class="tree-note">Même histoire en vue purement généalogique des personnes ci-dessous. Les contenances et le plan : <a href="parcelles.html#arbre-lots">Parcelles</a>.</p>
-
-    <h2 id="arbre-personnes">Vue personnes — deux branches, puis une</h2>
-    <p>Un trait plein est une transmission lue. Un trait en pointillé est une hypothèse. Salis reste hors de cet arbre.</p>
-    <div class="tree-scroll">
-      <div class="own">
-        <ul>
-          <li><div class="node sale"><span class="who"><a href="#acquereurs-2026">Acquéreurs du 17 mars 2026</a></span><span class="meta">identité non publiée · 7 parcelles AB</span></div>
-            <ul>
-              <li><div class="node open"><span class="who"><a href="#fabrice-audy">Héritiers de Raymond</a>, 1996-2026</span><span class="how">Succession non publiée sur les fiches</span></div>
-                <ul>
-                  <li><div class="node"><span class="who"><a href="#raymond-audy">Raymond Jean Audy</a></span><span class="meta">1932-1996 · époux de <a href="#caroline-walde">Caroline Walde</a></span><span class="how">Nue-propriété 1977 · pleine propriété 1991 · ajoute AB 88, 89, 90 en 1988</span></div>
-                    <ul>
-                      <li><div class="node"><span class="who"><a href="#armand-audy">Armand Audy</a> et <a href="#yvette-lepage">Yvette Lepage</a></span><span class="meta">29 juillet 1951 · + AB 73 le 13 décembre 1958</span></div>
-                        <ul>
-                          <li><div class="node"><span class="who"><a href="#louis-leniaud">Louis Leniaud</a></span><span class="meta">1941-1951, avec <a href="#jeanne-sarrazin">Jeanne Sarrazin</a></span></div>
-                            <ul>
-                              <li><div class="node"><span class="who"><a href="#octave-cherigny">Cherigny</a> et <a href="#dalila-boucq">Boucq</a></span><span class="meta">1928-1941</span></div>
-                                <ul>
-                                  <li><div class="node"><span class="who"><a href="#paul-huault">Dr Huault</a> et <a href="#marie-verdier">Marie Verdier</a></span><span class="meta">Réunissent les deux lots · 10–11 mars 1924</span></div>
-                                    <ul>
-                                      <li><div class="node"><span class="who">Lot maison · 40 000 F · → AB 236/237</span><span class="how"><a href="#charles-schwab">Schwab</a> ← <a href="#veuve-baillet">veuve Baillet</a> ← <a href="#baillet">Baillet</a> ← <a href="#frederic-lagrange">Lagrange</a> ← <a href="#louis-pouyaume">Pouyaume</a> ← <a href="#bachelier-benjamin-robin">Bachelier</a> ← <a href="#bodin-joseph">Bodin Joseph</a> ← <a href="#bodin-louis-veuve">veuve Bodin</a></span></div></li>
-                                      <li><div class="node"><span class="who">Lot surplus · 5 000 F</span><span class="how"><a href="#raymond-bertin">Bertin</a> ← <a href="#emile-naturel">Naturel</a> / <a href="#rimodeau">Rimodeau</a> ← <a href="#marie-rose-carry">Marie Rose Carry</a> ← <a href="#anne-rimodeau">veuve Carry</a> ← <a href="#pierre-blot">Blot</a> &amp; <a href="#caroline-mauny">Mauny</a></span></div></li>
-                                    </ul>
-                                  </li>
-                                </ul>
-                              </li>
-                            </ul>
-                          </li>
-                        </ul>
-                      </li>
-                    </ul>
-                  </li>
-                </ul>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-    </div>
-    <p class="tree-note">Jardins : <a href="#aubron">Aubron</a> → AB 73 (1958) · <a href="#cron">Cron</a> → AB 88 · <a href="#garcia">Garcia</a> → AB 89–90 (1988).</p>
+    </details>
 
     <h2 id="audy-fiches">La famille Audy</h2>
 
@@ -694,5 +717,14 @@
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
 <script src="assets/site.js"></script>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: "neutral",
+    securityLevel: "loose",
+    flowchart: { htmlLabels: true, curve: "basis", nodeSpacing: 28, rankSpacing: 36 }
+  });
+</script>
 </body>
 </html>

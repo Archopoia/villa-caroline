@@ -955,11 +955,30 @@ body.is-editing .article {
 .mermaid-wrap {
   background: var(--panel);
   border: 1px solid var(--line);
-  padding: .4rem .5rem .6rem;
-  margin: .4rem 0 1.4rem;
+  padding: .6rem .75rem .85rem;
+  margin: .4rem 0 1.1rem;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
-.mermaid-wrap .mermaid { min-width: 640px; }
+.mermaid-wrap .mermaid {
+  min-width: 520px;
+  margin: 0 auto;
+}
+.mermaid-wrap .mermaid svg { max-width: none; height: auto; }
+.arbre-personnes {
+  margin: 0 0 1.6rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: .35rem .75rem .75rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.arbre-personnes > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent);
+  padding: .45rem 0;
+}
+.arbre-personnes[open] > summary { margin-bottom: .35rem; }
 
 .src-grid {
   display: grid;
