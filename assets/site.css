@@ -12,7 +12,7 @@
   --h: #2a5a8a;
   --av: #6b6f6c;
   --measure: 46rem;
-  --rail: 12.5rem;
+  --rail: 11.25rem;
   --flash: #d8e8c8;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -164,11 +164,11 @@ a:hover { color: var(--accent); }
 .layout {
   display: grid;
   grid-template-columns: var(--rail) minmax(0, 1fr);
-  column-gap: clamp(1.75rem, 3.5vw, 3.25rem);
+  column-gap: .85rem;
   row-gap: 1.5rem;
-  width: min(100% - 2.5rem, 78rem);
+  width: min(100% - 1rem, 100rem);
   margin: 0 auto;
-  padding: 2rem 0 5rem;
+  padding: 1.35rem .5rem 5rem;
   align-items: start;
 }
 .layout > .article { grid-column: 2; grid-row: 1; }
@@ -203,9 +203,9 @@ a:hover { color: var(--accent); }
   display: block;
   color: var(--muted);
   text-decoration: none;
-  padding: .32rem 0 .32rem .7rem;
+  padding: .32rem 0 .32rem .55rem;
   border-left: 2px solid transparent;
-  margin-left: -.7rem;
+  margin-left: 0;
   transition: color .15s ease, border-color .15s ease, background .15s ease;
 }
 .toc a:hover { color: var(--ink); border-left-color: #a7b7ab; }
@@ -260,16 +260,22 @@ a:hover { color: var(--accent); }
 }
 .quick-links a:hover { color: var(--link); }
 
-/* Article */
+/* Article — fill the content column (tree/tables need the width) */
 .article {
   min-width: 0;
-  max-width: var(--measure);
+  max-width: none;
   width: 100%;
-  justify-self: end;
+  justify-self: stretch;
   text-align: justify;
   text-justify: inter-word;
   hyphens: auto;
   -webkit-hyphens: auto;
+}
+.article > p,
+.article > ul:not(.tree-legend),
+.article > ol,
+.article > .tag-legend {
+  max-width: var(--measure);
 }
 .article > *:first-child { margin-top: 0; }
 .article h2, .article h3, .article .tag-legend, .article table,
@@ -649,8 +655,9 @@ body.xref-parcelle .xref[data-xref="parcelle"] {
 
 @media (max-width: 1200px) {
   .layout {
-    grid-template-columns: 11.5rem minmax(0, 1fr);
-    width: min(100% - 2rem, 70rem);
+    grid-template-columns: 10.5rem minmax(0, 1fr);
+    width: min(100% - .75rem, 100rem);
+    column-gap: .7rem;
   }
   .mobile-explore {
     display: none;
