@@ -3,30 +3,910 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Villa Caroline — la maison en une page</title>
-<meta name="description" content="La Villa Caroline, aux Ormes : une histoire de maison, de 1831 à 2026 — Salis fermé comme propriétaire (inventaire 1897), reste Deglane, Marie-Louise, et Pouyaume 1900.">
+<title>Villa Caroline - monographie</title>
+<meta name="description" content="Monographie documentée de la Villa Caroline, 13 rue Pierre-d’Argenson, Les Ormes.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<style>:root {
+  --ink: #1c2420;
+  --muted: #5a6560;
+  --paper: #f4f2ee;
+  --panel: #ffffff;
+  --line: #d4d8d3;
+  --accent: #2f4a3c;
+  --accent-soft: rgba(47, 74, 60, 0.12);
+  --link: #1a4f6e;
+  --f: #1f6b45;
+  --s: #9a6b12;
+  --h: #2a5a8a;
+  --av: #6b6f6c;
+  --measure: 46rem;
+  --rail: 12.5rem;
+  --flash: #d8e8c8;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 3.5rem; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #e7ebe4 0%, transparent 55%),
+    var(--paper);
+  font-family: "Source Serif 4", "Libre Baskerville", Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.68;
+}
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: color .15s ease, background-color .15s ease;
+}
+a:hover { color: var(--accent); }
+
+/* Site nav (Monographie | Archives) */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background: rgba(244, 242, 238, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.site-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(100% - 1.5rem, 90rem);
+  margin: 0 auto;
+  padding: .65rem 0;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.site-brand {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+.site-tabs { display: flex; gap: .25rem; }
+.site-tabs a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .88rem;
+  font-weight: 600;
+  padding: .45rem .75rem;
+  border: 1px solid transparent;
+}
+.site-tabs a:hover { color: var(--ink); }
+.site-tabs a.is-active {
+  color: var(--accent);
+  border-color: var(--line);
+  background: var(--panel);
+}
+
+/* Progress */
+.progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 100;
+  background: transparent;
+  pointer-events: none;
+}
+.progress > span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), #6a8f72);
+  transition: width .05s linear;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: min(68vh, 560px);
+  background: #2a3330 center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(12,18,16,.82) 0%, rgba(12,18,16,.28) 48%, rgba(12,18,16,.18) 100%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 2rem, 74rem);
+  margin: 0 auto;
+  padding: 3rem 0 2.4rem;
+  color: #f4f2ee;
+}
+.hero h1 {
+  margin: 0 0 .4rem;
+  font-size: clamp(2.3rem, 5.2vw, 3.55rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  animation: rise .7s ease both;
+}
+.hero .subtitle {
+  margin: 0 0 1.25rem;
+  max-width: 36rem;
+  font-size: 1.05rem;
+  opacity: .92;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  animation: rise .7s .08s ease both;
+}
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .92rem;
+  font-weight: 600;
+  color: #f4f2ee;
+  text-decoration: none;
+  border: 1px solid rgba(244,242,238,.45);
+  padding: .55rem 1rem;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+  animation: rise .7s .16s ease both;
+}
+.hero-cta:hover {
+  background: rgba(244,242,238,.12);
+  border-color: rgba(244,242,238,.85);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.hero-cta::after { content: "↓"; opacity: .8; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr) var(--rail);
+  column-gap: clamp(1.75rem, 3.5vw, 3.25rem);
+  row-gap: 1.5rem;
+  width: min(100% - 2.5rem, 90rem);
+  margin: 0 auto;
+  padding: 2rem 0 5rem;
+  align-items: start;
+}
+.toc, .explore {
+  position: sticky;
+  top: 1.4rem;
+  align-self: start;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .8rem;
+  line-height: 1.35;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+}
+.rail-label {
+  display: block;
+  margin: 0 0 .55rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  font-size: .7rem;
+  font-weight: 700;
+}
+.toc a {
+  display: block;
+  color: var(--muted);
+  text-decoration: none;
+  padding: .32rem 0 .32rem .7rem;
+  border-left: 2px solid transparent;
+  margin-left: -.7rem;
+  transition: color .15s ease, border-color .15s ease, background .15s ease;
+}
+.toc a:hover { color: var(--ink); border-left-color: #a7b7ab; }
+.toc a.is-active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Explore rail */
+.explore-block { margin-bottom: 1.35rem; }
+.chip-row { display: flex; flex-wrap: wrap; gap: .35rem; }
+.chip {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: .74rem;
+  font-weight: 600;
+  padding: .28rem .55rem;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+.chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+.chip.is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #f7f6f3;
+}
+.chip.tag-f.is-on, .chip[data-filter="f"].is-on { background: var(--f); border-color: var(--f); }
+.chip.tag-s.is-on, .chip[data-filter="s"].is-on { background: var(--s); border-color: var(--s); }
+.chip.tag-h.is-on, .chip[data-filter="h"].is-on { background: var(--h); border-color: var(--h); }
+.chip.tag-av.is-on, .chip[data-filter="av"].is-on { background: var(--av); border-color: var(--av); }
+.explore-hint {
+  margin: .55rem 0 0;
+  color: var(--muted);
+  font-size: .72rem;
+  line-height: 1.35;
+}
+.quick-links { display: grid; gap: .25rem; }
+.quick-links a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: .2rem 0;
+}
+.quick-links a:hover { color: var(--link); }
+
+/* Article */
+.article {
+  min-width: 0;
+  max-width: var(--measure);
+  width: 100%;
+  justify-self: center;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.article > *:first-child { margin-top: 0; }
+.article h2, .article h3, .article h4, .article .tag-legend, .article table,
+.article .tag-legend p, .article figcaption, .article p > em:only-child,
+.article .figure-wrap, .article .compare, .article .source-line,
+.article .chain-board, .article .chain-note { text-align: left; }
+
+/* Chronological soil chains (ch. 2) */
+.chain-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem 1rem;
+  margin: 1.15rem 0 1rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .92rem;
+  line-height: 1.45;
+  hyphens: manual;
+}
+.chain-trunk {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .75rem .85rem .85rem;
+  min-width: 0;
+}
+.chain-trunk h4 {
+  margin: 0 0 .65rem;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--accent);
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.chain-trunk[data-soil="maison"] { border-top: 3px solid var(--f); }
+.chain-trunk[data-soil="vigne"] { border-top: 3px solid var(--h); }
+.chain-trunk[data-soil="tour"] { border-top: 3px solid var(--s); }
+.chain-trunk[data-soil="chateau"] { border-top: 3px solid var(--av); }
+.chain-trunk ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 2px solid var(--line);
+  margin-left: .35rem;
+}
+.chain-trunk li {
+  position: relative;
+  margin: 0 0 .55rem;
+  padding: 0 0 0 .85rem;
+}
+.chain-trunk li:last-child { margin-bottom: 0; }
+.chain-trunk li::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: .45rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--panel);
+}
+.chain-trunk li.soft::before {
+  background: transparent;
+  border: 2px solid var(--muted);
+}
+.chain-trunk .when {
+  display: block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .1rem;
+}
+.chain-note {
+  margin: 0 0 1.25rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .95rem;
+  color: var(--muted);
+}
+@media (max-width: 720px) {
+  .chain-board { grid-template-columns: 1fr; }
+}
+h2 {
+  margin: 2.5rem 0 .95rem;
+  font-size: 1.55rem;
+  line-height: 1.25;
+  color: var(--accent);
+  font-weight: 600;
+  scroll-margin-top: 3.5rem;
+}
+h3 {
+  margin: 1.7rem 0 .55rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  scroll-margin-top: 3.5rem;
+}
+h2.is-flash, h3.is-flash, .xref-hit.is-flash {
+  animation: flash 1.2s ease;
+}
+@keyframes flash {
+  0%, 100% { background: transparent; }
+  25% { background: var(--flash); }
+}
+p { margin: 0 0 1rem; }
+blockquote {
+  margin: 1rem 0;
+  padding: .25rem 0 .25rem 1rem;
+  border-left: 3px solid var(--line);
+  color: var(--muted);
+  font-style: italic;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+  margin: 1rem 0 1.4rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+th, td {
+  border-bottom: 1px solid var(--line);
+  padding: .45rem .4rem;
+  text-align: left;
+  vertical-align: top;
+}
+tr:hover td { background: rgba(47,74,60,.04); }
+
+/* Figures + lightbox */
+.figure-wrap {
+  margin: 1.15rem 0 .2rem;
+  position: relative;
+}
+.figure-wrap img,
+.article > p > img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  cursor: zoom-in;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.figure-wrap:hover img,
+.article > p > img:hover {
+  transform: scale(1.01);
+  box-shadow: 0 10px 28px rgba(28,36,32,.12);
+}
+.figure-wrap .zoom-hint {
+  position: absolute;
+  right: .55rem;
+  bottom: .55rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .68rem;
+  font-weight: 600;
+  color: #f4f2ee;
+  background: rgba(12,18,16,.55);
+  padding: .2rem .4rem;
+  opacity: 0;
+  transition: opacity .2s ease;
+  pointer-events: none;
+}
+.figure-wrap:hover .zoom-hint { opacity: 1; }
+.article p:has(> img) { margin-bottom: .2rem; }
+/* Captions only: a paragraph that is entirely <em>…</em> (figure legends).
+   Inline emphasis like *cette* must stay in the body flow. */
+.article p > em:only-child {
+  display: block;
+  font-size: .9rem;
+  color: var(--muted);
+  margin: 0 0 1.25rem;
+  line-height: 1.45;
+}
+
+/* Compare slider */
+.compare {
+  position: relative;
+  margin: 1.2rem 0 1.5rem;
+  overflow: hidden;
+  background: #1c2420;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  cursor: ew-resize;
+  aspect-ratio: 16 / 10;
+}
+.compare:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.compare img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  margin: 0;
+  max-width: none;
+  pointer-events: none;
+  cursor: inherit;
+  transform: none !important;
+  box-shadow: none !important;
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+.compare .compare-top {
+  clip-path: inset(0 50% 0 0);
+  -webkit-clip-path: inset(0 50% 0 0);
+}
+.compare-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #f4f2ee;
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+.compare-handle::before {
+  content: "⟷";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  background: #f4f2ee;
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: .9rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,.25);
+  pointer-events: none;
+}
+.compare-label {
+  position: absolute;
+  top: .6rem;
+  z-index: 2;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #f4f2ee;
+  background: rgba(12,18,16,.5);
+  padding: .2rem .45rem;
+  pointer-events: none;
+}
+.compare-label.before { left: .6rem; }
+.compare-label.after { right: .6rem; }
+.compare-caption {
+  margin: .35rem 0 1.4rem;
+  font-size: .9rem;
+  color: var(--muted);
+  font-style: italic;
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  position: relative;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .72rem;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: .02em;
+  padding: .08em .38em;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  vertical-align: .12em;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: help;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 0 currentColor;
+  background: rgba(255,255,255,.65);
+}
+.tag-f { color: var(--f); }
+.tag-s { color: var(--s); }
+.tag-h { color: var(--h); }
+.tag-av { color: var(--av); }
+.tag[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + .35rem);
+  transform: translateX(-50%) translateY(4px);
+  min-width: 11rem;
+  max-width: 16rem;
+  padding: .4rem .5rem;
+  background: #1c2420;
+  color: #f4f2ee;
+  font-size: .68rem;
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: normal;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .15s ease, transform .15s ease;
+  z-index: 20;
+}
+.tag[data-tip]:hover::after,
+.tag[data-tip]:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+body.is-filtering .article > *.is-proof-dim,
+body.is-filtering .toc a.is-proof-dim {
+  opacity: 0.28;
+  transition: opacity 0.2s ease;
+}
+body.is-filtering .article > *:not(.is-proof-dim),
+body.is-filtering .toc a:not(.is-proof-dim) {
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+body.is-filtering .tag:not(.is-proof-match) {
+  opacity: 0.35;
+}
+body.is-filtering .tag.is-proof-match {
+  opacity: 1;
+}
+.tag-legend {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 1rem 1.1rem;
+  margin: 1.5rem 0 2rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .92rem;
+}
+.tag-legend table { margin-bottom: 0; }
+
+/* Source lines + xrefs */
+.source-line {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .92rem;
+  padding: .35rem .55rem;
+  margin: -.35rem 0 1rem;
+  border-left: 2px solid transparent;
+  transition: background .15s ease, border-color .15s ease;
+}
+.source-line:hover {
+  background: rgba(26,79,110,.06);
+  border-left-color: var(--link);
+}
+.source-line a { word-break: break-word; }
+.xref {
+  appearance: none;
+  border: 0;
+  background: linear-gradient(transparent 60%, rgba(47,74,60,.18) 60%);
+  color: inherit;
+  font: inherit;
+  padding: 0 .05em;
+  cursor: pointer;
+  border-radius: 1px;
+  transition: background .15s ease;
+}
+.xref:hover {
+  background: linear-gradient(transparent 55%, rgba(47,74,60,.32) 55%);
+  color: var(--accent);
+}
+body.xref-salis .xref[data-xref="salis"],
+body.xref-deglane .xref[data-xref="deglane"],
+body.xref-marie-louise .xref[data-xref="marie-louise"],
+body.xref-audy .xref[data-xref="audy"],
+body.xref-naintre .xref[data-xref="naintre"],
+body.xref-parcelle .xref[data-xref="parcelle"] {
+  background: var(--flash);
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(12,18,16,.88);
+  backdrop-filter: blur(4px);
+}
+.lightbox.is-open { display: flex; }
+.lightbox img {
+  max-width: min(1100px, 94vw);
+  max-height: 86vh;
+  object-fit: contain;
+  box-shadow: 0 20px 60px rgba(0,0,0,.4);
+  animation: rise .25s ease;
+}
+.lightbox-cap {
+  position: absolute;
+  left: 50%;
+  bottom: 1.1rem;
+  transform: translateX(-50%);
+  max-width: min(48rem, 90vw);
+  color: #e8ebe6;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .85rem;
+  text-align: center;
+  opacity: .9;
+}
+.lightbox-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  appearance: none;
+  border: 1px solid rgba(244,242,238,.35);
+  background: transparent;
+  color: #f4f2ee;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .85rem;
+  padding: .4rem .7rem;
+  cursor: pointer;
+}
+.lightbox-close:hover { background: rgba(244,242,238,.12); }
+
+.back-top {
+  position: fixed;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  z-index: 50;
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: .55rem .7rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.back-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+.back-top:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+.mobile-explore { display: none; }
+
+@media (max-width: 1200px) {
+  .layout {
+    grid-template-columns: 11.5rem minmax(0, 1fr);
+    width: min(100% - 2rem, 78rem);
+  }
+  .explore { display: none; }
+  .mobile-explore {
+    display: block;
+    margin: 0 0 1.35rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .mobile-explore .rail-label { margin-top: .75rem; }
+  .mobile-explore .rail-label:first-child { margin-top: 0; }
+  .mobile-explore .chip-row { margin-top: .35rem; }
+}
+
+@media (max-width: 900px) {
+  html { scroll-padding-top: 1rem; }
+  body {
+    font-size: 1.05rem;
+    line-height: 1.62;
+  }
+  .hero {
+    min-height: min(52vh, 380px);
+    background-position: center 30%;
+  }
+  .hero-inner {
+    width: min(100% - 1.25rem, 46rem);
+    padding: 1.75rem 0 1.5rem;
+  }
+  .hero h1 { font-size: clamp(1.85rem, 8vw, 2.4rem); }
+  .hero .subtitle { font-size: .95rem; margin-bottom: 1rem; }
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: min(100% - 1.25rem, 46rem);
+    padding: 1.25rem 0 4.5rem;
+  }
+  .article {
+    justify-self: stretch;
+    max-width: none;
+    text-align: left; /* avoid justify rivers on narrow screens */
+  }
+  .toc {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    width: 100%;
+  }
+  .toc-box {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    padding: .15rem .7rem .55rem;
+  }
+  .toc-box > summary {
+    list-style: none;
+    cursor: pointer;
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: .55rem 0;
+  }
+  .toc-box > summary::-webkit-details-marker { display: none; }
+  .toc-box > summary::after {
+    content: " +";
+    float: right;
+    font-weight: 700;
+  }
+  .toc-box[open] > summary::after { content: " −"; }
+  .toc-box .rail-label { display: none; }
+  .toc-box .toc-links {
+    display: grid;
+    gap: .1rem;
+    padding-bottom: .35rem;
+  }
+  .toc a {
+    border: 0;
+    margin: 0;
+    padding: .45rem 0;
+    font-size: .88rem;
+    line-height: 1.3;
+  }
+  .toc a.is-active {
+    background: transparent;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .chip {
+    min-height: 2.5rem;
+    padding: .4rem .7rem;
+    font-size: .8rem;
+  }
+  .tag[data-tip]::after { display: none; } /* tooltips flaky on touch */
+  table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: .88rem;
+  }
+  .compare { aspect-ratio: 4 / 3; min-height: 12rem; }
+  .compare-handle::before {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+  .lightbox {
+    padding: .75rem;
+    padding-top: max(.75rem, env(safe-area-inset-top));
+  }
+  .lightbox img {
+    max-width: 100%;
+    max-height: 78vh;
+  }
+  .lightbox-close {
+    top: max(.65rem, env(safe-area-inset-top));
+    right: .65rem;
+    min-height: 2.6rem;
+    min-width: 4.2rem;
+    padding: .55rem .8rem;
+  }
+  .lightbox-cap {
+    bottom: max(.75rem, env(safe-area-inset-bottom));
+    font-size: .78rem;
+  }
+  .back-top {
+    right: max(.75rem, env(safe-area-inset-right));
+    bottom: max(.75rem, env(safe-area-inset-bottom));
+    min-height: 2.6rem;
+    min-width: 2.6rem;
+  }
+  .source-line { font-size: .88rem; word-break: break-word; }
+  h2 { font-size: 1.35rem; margin-top: 2rem; }
+  h3 { font-size: 1.08rem; }
+}
+
+@media (min-width: 901px) {
+  .toc-box {
+    border: 0;
+    background: transparent;
+    padding: 0;
+  }
+  .toc-box > summary { display: none; }
+  .toc-box .toc-links { display: block; }
+}
+@media print {
+  .site-nav, .progress, .toc, .explore, .mobile-explore, .hero-cta, .back-top, .lightbox, .zoom-hint { display: none !important; }
+  body { background: #fff; font-size: 10.5pt; }
+  .hero { min-height: 180px; }
+  .layout { display: block; width: auto; margin: 0; padding: 0 12mm; }
+  a { color: inherit; text-decoration: none; }
+  .compare { break-inside: avoid; }
+}
+/* edit-bar villa */
+
+.edit-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .55rem;
+  margin-left: auto;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.edit-btn {
+  font: inherit; font-size: .82rem; font-weight: 600;
+  padding: .4rem .7rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line, #d8ddd4); background: #fff; color: var(--ink, #1c241e);
+}
+.edit-btn.edit-save { background: #2f4a3c; color: #fff; border-color: #2f4a3c; }
+.edit-status { font-size: .78rem; color: var(--muted, #5c6b60); max-width: 28rem; }
+.edit-status.is-ok { color: #1e6b3a; }
+.edit-status.is-err { color: #9b1c1c; }
+body.is-editing .article {
+  outline: 2px solid #2f4a3c; outline-offset: 6px;
+  border-radius: 4px;
+}
+body.is-editing .article [contenteditable],
+body.is-editing .article {
+  caret-color: #2f4a3c;
+}
+@media (max-width: 900px) {
+  .site-nav-inner { flex-wrap: wrap; }
+  .edit-bar { width: 100%; margin-left: 0; }
+}
+
+</style>
 </head>
-<body>
+<body class="mono-page">
 <header class="site-nav" role="navigation" aria-label="Sections du site">
   <div class="site-nav-inner">
     <a class="site-brand" href="index.html">Villa Caroline</a>
-    <nav class="site-tabs" aria-label="Catégories">
-      <a href="index.html" class="is-active">Accueil</a>
-      <a href="histoire.html">L'histoire</a>
-      <a href="salis.html">La question Salis</a>
-      <a href="proprietaires.html">Propriétaires</a>
-      <a href="pieces.html">Les pièces</a>
-      <a href="parcelles.html">Parcelles</a>
-      <a href="architecture.html">Architecture</a>
-      <a href="urbanisme.html">Urbanisme</a>
-      <a href="risques.html">Risques</a>
-      <a href="travaux.html">Travaux</a>
+    <nav class="site-tabs">
+      <a href="index.html" class="is-active">Monographie</a>
       <a href="archives.html">Archives</a>
+      <a href="recherche.html">Recherche</a>
     </nav>
   </div>
 </header>
@@ -34,8 +914,8 @@
 <header class="hero" style="background-image:url('assets/hero_facade.jpg')">
   <div class="hero-inner">
     <h1>Villa Caroline</h1>
-    <p class="subtitle">13, rue Pierre-d’Argenson, aux Ormes. L’histoire d’une maison, suivie de pièce en pièce — et le trou d’avant 1903, où restent une légende imprimée dès 2002 et une notice Deglane, après que l’inventaire de Salis a fermé la propriété.</p>
-    <a class="hero-cta" href="#lire">Commencer par le récit</a>
+    <p class="subtitle">13 rue Pierre-d’Argenson, 86220 Les Ormes · autrefois Villa Marie-Louise<br>Dossier de recherche, novembre 2026</p>
+    <a class="hero-cta" href="#en-quelques-mots">Commencer la lecture</a>
   </div>
 </header>
 <div class="layout">
@@ -44,71 +924,1496 @@
       <summary>Sommaire</summary>
       <span class="rail-label">Sommaire</span>
       <div class="toc-links">
-        <a href="#lire">Comment lire</a>
-        <a href="#huit">L'histoire en huit phrases</a>
-        <a href="#questions">Trois questions</a>
-        <a href="#projet">Pour un projet</a>
+      <a href="#en-quelques-mots">En quelques mots</a>
+<a href="#1-la-question">1. La question</a>
+<a href="#2-quatre-biens-des-noms-des-mains">2. Quatre biens, des noms, des mains</a>
+<a href="#3-la-maison-et-son-quartier">3. La maison et son quartier</a>
+<a href="#4-les-personnes">4. Les personnes</a>
+<a href="#5-ce-que-lon-voit-de-la-maison">5. Ce que l’on voit de la maison</a>
+<a href="#6-ce-quil-reste-à-vérifier-àv">6. Ce qu’il reste à vérifier [ÀV]</a>
+<a href="#7-conclusion">7. Conclusion</a>
+<a href="#annexe-chronologie">Annexe - Chronologie</a>
       </div>
     </details>
   </nav>
   <main class="article" id="contenu">
-    <header class="page-head">
-      <p class="kicker">Les Ormes · Vienne</p>
-      <h1>La maison en une page</h1>
-      <p class="lede">Ce site raconte une seule histoire. On la suit d’un bout à l’autre dans <a href="histoire.html">L’histoire de la maison</a>. Les autres pages sont les personnes, les pièces, le sol et les règles : elles renvoient à ce récit, elles ne le recommencent pas.</p>
-    </header>
-
-    <h2 id="lire">Comment lire ce qui suit</h2>
-    <p>Chaque phrase qui affirme quelque chose porte un petit repère. Il dit d’où vient l’affirmation, pas à quel point on y tient.</p>
-    <div class="tag-legend">
-      <p><span class="tag tag-f">[F]</span> Un fait lu sur une pièce, une archive ou une donnée publique, avec le lien ou l’extrait.</p>
-      <p><span class="tag tag-s">[S]</span> Une source secondaire, une tradition rapportée, ou un calcul fait sur une donnée ouverte.</p>
-      <p><span class="tag tag-h">[H]</span> Une hypothèse. Elle est raisonnable, elle n’est pas prouvée, et on dit à partir de quoi on la forme.</p>
-      <p><span class="tag tag-av">[ÀV]</span> Une lecture incertaine, ou une pièce qui existe et qu’on n’a pas encore ouverte.</p>
-    </div>
-    <p>Un nom souligné d’une personne mène à sa <a href="proprietaires.html">fiche</a>. Une phrase qui repose sur un acte montre l’extrait à côté, avec les mots recopiés et la page. On clique l’image pour la voir en grand. Les sigles sont expliqués la première fois, et rassemblés dans le <a href="archives.html#glossaire">glossaire</a>. Les acquéreurs de mars 2026 ne sont pas nommés : leur identité n’est pas publiée ici.</p>
-
-    <h2 id="huit">L’histoire en huit phrases</h2>
-    <p>La maison est au 13 de la rue Pierre-d’Argenson, aux Ormes, dans la Vienne. Les titres la connaissent d’abord comme une propriété de la Grande Rue. Le docteur <a href="proprietaires.html#paul-huault">Paul Huault</a> en fait un seul bien les 10 et 11 mars 1924, en achetant deux lots : l’un vient de <a href="proprietaires.html#pierre-blot">Pierre Blot</a> et <a href="proprietaires.html#caroline-mauny">Caroline Mauny</a>, en 1875 ; l’autre, d’un comptable parisien, <a href="proprietaires.html#louis-pouyaume">Louis Pouyaume</a>, qui le vend le 29 mars 1903. Le nom est celui de la matrice bâtie. <span class="tag tag-f">[F]</span></p>
-    <p><a href="proprietaires.html#armand-audy">Armand Audy</a> et <a href="proprietaires.html#yvette-lepage">Yvette Lepage</a> achètent l’ensemble le 29 juillet 1951, pour un million de francs. Leur fils <a href="proprietaires.html#raymond-audy">Raymond</a> y ajoute les jardins des voisins. La famille donne à la maison le nom de Caroline. <span class="tag tag-f">[F]</span> pour l’achat, <span class="tag tag-s">[S]</span> pour le baptême, qui vient du récit de <a href="proprietaires.html#fabrice-audy">Fabrice Audy</a>. Le titre « Villa Caroline » est déjà celui de la notice Flohic, en 2002. <span class="tag tag-s">[S]</span> <a href="pieces.html#flohic">La page</a>.</p>
-    <p>Le 17 mars 2026, les sept parcelles — AB 73, 87, 88, 89, 90, 236 et 237 — sont vendues. Leur contenance additionnée fait 2 685 m². <span class="tag tag-f">[F]</span> Les <a href="archives.html#glossaire">demandes de valeurs foncières</a> attachent les bâtiments à AB 236. Que la maison principale soit sur AB 237 est une lecture du plan et des photos, pas une phrase d’acte : on la tient pour une déduction. <span class="tag tag-s">[S]</span></p>
-    <p>Aucun de ces actes ne nomme Rodolphe Salis. Pourtant 1890 est partout autour de la maison : une notice d’architecte place « une villa aux Ormes » cette année-là ; Rodolphe transcrit trois acquisitions dans le même bureau — vigne à Naintré (3 300 F), Tour de Naintré (20 600 F) et terres attenantes (19 007 F). Les pages lues de l’inventaire de 1897 les nomment, toutes à Naintré. Les pièces 3 à 8 de la cote 17 manquent. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-    <p>La légende qui lui attribue la villa — Henri Deglane, le Chat Noir, une Marie-Louise — n’est pas née en 2020. En 2002, <em>Le Patrimoine des communes de la Vienne</em> l’imprime déjà, pour cette adresse, avec d’autres mots : 1891, « Rodolphe Bachelier, négociant à Paris, qui ne serait autre que Rodolphe Salis », et une maîtresse « Marie-Louise Bachelier », morte « peu après la construction ». Aucune pièce n’est citée. <span class="tag tag-s">[S]</span> <a href="salis.html#flohic">La notice</a>. Le patronyme « Boulanger », le mot « danseuse » et le mot « art déco » ne sont pas dans ce livre. « Boulanger » et « art déco » viennent d’une modification anonyme de Wikipédia, en 2025. <span class="tag tag-s">[S]</span> Le prénom Marie-Louise, lui, est bien imprimé sur une carte postale de la rue, au début du XX<sup>e</sup> siècle. <span class="tag tag-f">[F]</span></p>
-    <p>La chaîne du n° 285, lue aux matrices, remonte de Pouyaume (1900) à la veuve Bodin (1832), sans Salis. L’inventaire de 1897 ferme aussi la propriété Salis : les acquisitions de 1890 sont à Naintré. Flohic ne comble pas le trou d’avant 1903 : il ne nomme ni Pouyaume, ni Lagrange, ni une vente. Le serrurier des matrices a un fils prénommé Rodolphe, né en 1847, caissier de commerce en 1869. Ce n’est pas Salis, et ce n’est pas, dans les actes, un négociant à Paris. <span class="tag tag-f">[F]</span> <a href="salis.html#bachelier-registres">La comparaison</a>. Ce qui reste ouvert, c’est une construction éventuelle pour un tiers, la source Deglane hors Léonore, et l’acte de Pouyaume.</p>
-    <p>Le récit complet, avec les extraits, est <a href="histoire.html">l’histoire de la maison</a>. On ne le réécrit pas ailleurs.</p>
-
-    <h2 id="questions">Trois questions, trois pages</h2>
-    <div class="questions">
-      <a class="q" href="histoire.html"><strong>Qui a tenu cette maison, et depuis quand ?</strong> Deux lots réunis en 1924, une famille de 1951 à 2026, et la chaîne du n° 285 depuis 1832. Le récit est continu, les pièces sont à côté des phrases.</a>
-      <a class="q" href="salis.html"><strong>Que reste-t-il du fil de 1890 ?</strong> Les acquisitions muettes sont la Tour de Naintré. Inventaire sans Les Ormes. Restent la légende, Deglane, Marie-Louise — et une chaîne cadastrale sans Salis.</a>
-      <a class="q" href="archives.html#liens"><strong>Qu’est-ce qui est vraiment lié à quoi ?</strong> Chaque vente, chaque case, chaque parcelle : ce qui tient, ce qui attend une pièce, et pourquoi la recherche déjà faite n’était pas inutile.</a>
-      <a class="q" href="archives.html#ouvrir"><strong>Comment ouvrir 20&nbsp;600&nbsp;F / 19&nbsp;007&nbsp;F / 38&nbsp;100&nbsp;F ?</strong> Lire les transcriptions 895/44, 903/49, 1055/15 et 1154/61 — et pourquoi il n’existe pas de cadastre des « cases ».</a>
-      <a class="q" href="urbanisme.html"><strong>Que peut-on y faire aujourd’hui ?</strong> Le plan local d’urbanisme, les abords du château, les jardins protégés — qui sont ceux achetés en 1958 et en 1988 — puis les risques et les travaux.</a>
-    </div>
-
-    <h2 id="projet">Ce que l’histoire change déjà pour un projet</h2>
-    <p>Les jardins protégés ne sont pas ceux d’un voisin. L’élément n° 28 du plan, pris au titre de l’article L. 151-19 du code de l’urbanisme, couvre les parcelles AB 88, 89, 90 et 73 en entier, environ la moitié d’AB 87, et pas les parcelles bâties AB 236 et 237. <span class="tag tag-f">[F]</span> pour le zonage, <span class="tag tag-s">[S]</span> pour la part calculée. Ce sont les jardins que les Audy ont rachetés aux Aubron, aux Cron et aux Garcia. Le détail est dans <a href="urbanisme.html">Urbanisme</a>.</p>
-    <p>La maison n’est pas un monument historique. Elle est à une dizaine de mètres du parc classé du château, donc dans les abords : selon que l’on voit le monument en même temps que la maison, l’architecte des Bâtiments de France donne un accord ou un simple avis. <span class="tag tag-s">[S]</span> pour la distance, mesurée sur le plan. On l’explique une fois dans <a href="urbanisme.html#abords">Urbanisme</a>.</p>
-    <p>La distance à la zone inondable est à mesurer depuis AB 237 et depuis AB 73. <span class="tag tag-av">[ÀV]</span> Le reste des risques est dans <a href="risques.html">Risques</a>.</p>
-    <p>En 1951, le notaire écrivait que la maison était en état de vétusté partielle : peintures, tentures, eau et électricité étaient à refaire. C’est le plus ancien état des lieux dont on dispose, et le point de départ de <a href="travaux.html">Travaux</a>. <span class="tag tag-f">[F]</span></p>
-  </main>
-  <aside class="explore" aria-label="Accès">
-    <div class="explore-block">
-      <span class="rail-label">Aller à</span>
-      <div class="quick-links">
-        <a href="histoire.html">Le récit</a>
-        <a href="salis.html">Salis</a>
-        <a href="pieces.html">Les pièces</a>
-        <a href="archives.html#glossaire">Le glossaire</a>
-      </div>
-    </div>
-  </aside>
+<div class="mobile-explore" aria-label="Explorer">
+  <span class="rail-label">Fils narratifs</span>
+  <div class="chip-row"><button type="button" class="chip" data-xref-chip="deglane">Deglane</button>
+<button type="button" class="chip" data-xref-chip="salis">Salis</button>
+<button type="button" class="chip" data-xref-chip="marie-louise">Marie-Louise</button>
+<button type="button" class="chip" data-xref-chip="audy">Audy</button>
+<button type="button" class="chip" data-xref-chip="naintre">Naintré</button>
+<button type="button" class="chip" data-xref-chip="parcelle">AB 143</button></div>
+  <span class="rail-label">Filtrer par preuve</span>
+  <div class="chip-row"><button type="button" class="chip" data-filter="f">[F]</button>
+<button type="button" class="chip" data-filter="s">[S]</button>
+<button type="button" class="chip" data-filter="h">[H]</button>
+<button type="button" class="chip" data-filter="av">[ÀV]</button></div>
 </div>
-<footer class="site-foot">
-  <p>Réécrit le 2 décembre 2026. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
-</footer>
+<div class="tag-legend"><p><strong>Comment lire les niveaux de confiance</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Sens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tag tag-f">[F]</span></td>
+<td>Fait établi (document officiel, archive, photo datée contrôlée)</td>
+</tr>
+<tr>
+<td><span class="tag tag-s">[S]</span></td>
+<td>Source secondaire (presse, blog, office de tourisme, tradition rapportée)</td>
+</tr>
+<tr>
+<td><span class="tag tag-h">[H]</span></td>
+<td>Hypothèse plausible, pas encore prouvée</td>
+</tr>
+<tr>
+<td><span class="tag tag-av">[ÀV]</span></td>
+<td>À vérifier — cité ailleurs, pas encore contrôlé sur pièce</td>
+</tr>
+</tbody>
+</table>
+<p>Après chaque source : <strong>lien cliquable</strong>, citation courte, et <strong>image</strong> quand elle existe.</p></div>
+<p>Le détail des dépouillements (tables, recensements, actes lus) est rassemblé dans l’onglet <a href="recherche.html">Recherche</a>.</p>
+<hr>
+<h2 id="en-quelques-mots">En quelques mots</h2>
+<h3 id="a-établi-sur-pièces">A — Établi sur pièces</h3>
+<p>La maison que l’on appelle aujourd’hui Villa Caroline se trouve au <strong>13 rue Pierre-d’Argenson</strong>, aux Ormes. Au cadastre, c’est la parcelle <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> (référence nationale 86183000AB0143) <span class="tag tag-f">[F]</span>. Le plan cadastral informatisé lui donne une surface de <strong>366 m²</strong> : c’est une figure de plan, pas un arpentage de géomètre <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">Cadastre — AB 143</a></p>
+<p>Vers 1903, une carte postale de <em>cette</em> rue porte déjà la légende « la Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> à droite » <span class="tag tag-f">[F]</span>. Le nom est donc ancien sur la rue ; cela ne dit pas encore, à lui seul, que le bâtiment photographié est exactement le n°13 / <button type="button" class="xref" data-xref="parcelle">AB 143</button>.</p>
+<p class="source-line">→ <a href="https://en.geneanet.org/postcards/view/7781445">Geneanet — carte postale #7781445</a></p>
+<p>Sur les orthophotos des années <strong>1950–1965</strong>, le volume principal de la maison est déjà là. Il n’y a pas encore de piscine. Celle-ci apparaît au plus tard sur les vues <strong>2000–2005</strong> <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://remonterletemps.ign.fr/comparer/?lon=0.603394&amp;lat=46.975082&amp;z=19">IGN — Remonter le temps</a></p>
+<p>La maison n’est <strong>pas</strong> classée monument historique <span class="tag tag-f">[F]</span>. Elle tombe en revanche dans le <strong>régime des abords</strong> du château voisin : dans un rayon de 500 mètres, les travaux qui touchent à l’aspect extérieur passent par l’<strong>avis de l’architecte des Bâtiments de France</strong> <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/document/by-id/567b5bf6a339134f0bc34c21786068d0">PLU / abords — GPU</a><br>
+→ <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00105572">POP — château / Mérimée PA00105572</a></p>
+<p>Sur le règlement graphique du PLU des Ormes (10 septembre 2018), la parcelle <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> est en zone <strong>UA</strong>, secteur « LE BOURG GRAND » — autrement dit le centre-bourg <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">Règlement graphique PLU — 10 sept. 2018 (PDF)</a></p>
+<p>Dans la notice biographique AGORHA, <button type="button" class="xref" data-xref="deglane">Henri Deglane</button> a réalisé « une villa aux Ormes (Vienne) en 1890 » <span class="tag tag-f">[F]</span>. C’est un fait de catalogue : la notice ne désigne pas le n°13, ni la <button type="button" class="xref" data-xref="parcelle">parcelle AB</button> 143.</p>
+<p class="source-line">→ <a href="https://agorha.inha.fr/ark:/54721/0cc32af3-1b5d-4c63-8d69-244e6863cdaf">AGORHA — notice Deglane</a></p>
+<p>Le 7 novembre 1890, <button type="button" class="xref" data-xref="salis">Rodolphe Salis</button> achète une vigne au lieu-dit « les Ormes », mais dans la <strong>commune de <button type="button" class="xref" data-xref="naintre">Naintré</button></strong> : <strong>1 ha 48 a 4 ca</strong>, pour 3 300 francs. Ce n’est <strong>pas</strong> la villa de la rue Pierre-d’Argenson <span class="tag tag-f">[F]</span>. Il devient adjudicataire de la Tour de <button type="button" class="xref" data-xref="naintre">Naintré</button> en 1892, et meurt à <button type="button" class="xref" data-xref="naintre">Naintré</button> en 1897 <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">AD86 — répertoire Lasserré, vue 37</a><br>
+→ <a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">FranceArchives — inventaire / succession Salis</a></p>
+<p>Aujourd’hui, un annuaire agrégateur place bien <strong>Fabrice <button type="button" class="xref" data-xref="audy">Audy</button></strong> au n°13 <span class="tag tag-f">[F]</span>. C’est une adresse d’annuaire, pas un titre de propriété.</p>
+<p class="source-line">→ <a href="https://gepatroj.com/a/adresse-et-telephone-audy-1.php">Annuaire agrégateur — Audy Fabrice</a></p>
+<h3 id="b-tradition-et-questions-ouvertes">B — Tradition et questions ouvertes</h3>
+<p>Que la carte postale « <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> » montre <em>exactement</em> le bâtiment du n°13 / <button type="button" class="xref" data-xref="parcelle">AB 143</button> reste une hypothèse <span class="tag tag-h">[H]</span>, tant qu’un calage de façade ou une matrice cadastrale ne l’ont pas scellé.</p>
+<p>L’identification <button type="button" class="xref" data-xref="deglane">Deglane</button> = n°13 / <button type="button" class="xref" data-xref="parcelle">AB 143</button> est encore <span class="tag tag-h">[H]/[ÀV]</span>.</p>
+<p>La tradition locale — office de tourisme, presse, blog : un même courant, pas trois sources indépendantes — raconte qu’<button type="button" class="xref" data-xref="deglane">Henri Deglane</button> aurait dessiné la maison en 1890, que <button type="button" class="xref" data-xref="salis">Rodolphe Salis</button> l’aurait commandée pour une <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button>, que la famille <button type="button" class="xref" data-xref="audy">Audy</button> l’aurait reprise vers le milieu du XXᵉ siècle et l’aurait rebaptisée Caroline en hommage à Caroline Waldé <span class="tag tag-s">[S]</span>. L’acquisition de <em>cette</em> maison vers 1950, et le lien Waldé, ne reposent pour l’instant que sur ce témoignage : <span class="tag tag-s">[S]/[ÀV]</span>, pas une date lue sur un acte.</p>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT Grand Châtellerault, 2020</a></p>
+<p><button type="button" class="xref" data-xref="salis">Salis</button> maître d’ouvrage de <em>cette</em> maison : tradition seulement <span class="tag tag-s">[S]/[H]</span>. Le patronyme <strong>Boulanger</strong> parfois collé à <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> vient d’une révision Wikipédia anonyme de 2025, sans source <span class="tag tag-s">[S]</span>.</p>
+<p class="source-line">→ <a href="https://fr.wikipedia.org/w/index.php?title=Les_Ormes_(Vienne)&amp;oldid=226575693">Wiki — rév. 17/06/2025</a></p>
+<p>À l’œil, la maison relève plutôt de la villégiature Belle Époque / fin XIXᵉ <span class="tag tag-h">[H]</span> ; le PLU, lui, écrit « art déco » <span class="tag tag-f">[F]</span>. Vitraux et plafond « d’origine 1890 » : on les voit en photos récentes, on n’en a pas la datation <span class="tag tag-h">[H]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/document/by-id/567b5bf6a339134f0bc34c21786068d0">PLU — GPU</a><br>
+→ <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">Règlement graphique PLU — 10 sept. 2018 (PDF)</a></p>
+<p>Pour aller plus loin : matrices de la <button type="button" class="xref" data-xref="parcelle">parcelle AB</button> 143, minute notariale de 1890, inventaire de 1897 lu en entier, acte d’acquisition <button type="button" class="xref" data-xref="audy">Audy</button> — et le détail des contrôles déjà faits dans <a href="recherche.html">Recherche</a>.</p>
+<hr>
+<h2 id="1-la-question">1. La question</h2>
+<p>Qui a fait bâtir la maison du 13 rue Pierre-d’Argenson ? Pour qui ? Et sous quel titre de propriété ?</p>
+<p>La tradition locale répond : <button type="button" class="xref" data-xref="deglane">Deglane</button> architecte, <button type="button" class="xref" data-xref="salis">Salis</button> commanditaire, <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> dédicataire, famille <button type="button" class="xref" data-xref="audy">Audy</button> au XXᵉ siècle <span class="tag tag-s">[S]</span>.</p>
+<p>Ce que l’on tient vraiment sur <button type="button" class="xref" data-xref="salis">Salis</button> pour 1890 est autre chose : une vigne à <button type="button" class="xref" data-xref="naintre">Naintré</button>, pas la villa <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">Archives Deux-Sèvres-Vienne - répertoire Lasserré, vue 37</a></p>
+<hr>
+<h2 id="2-quatre-biens-des-noms-des-mains">2. Quatre biens, des noms, des mains</h2>
+<p>Quatre sols portent des mots proches. Chaque vente ci-dessous reste sur son sol.</p>
+<h3 id="le-même-mot-pas-le-même-bien">Le même mot, pas le même bien</h3>
+<table>
+<thead>
+<tr>
+<th>On lit</th>
+<th>C’est</th>
+<th>Ce n’est pas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>les Ormes</strong>, lieu-dit, 7 nov. 1890</td>
+<td>une vigne à <strong><button type="button" class="xref" data-xref="naintre">Naintré</button></strong>, 1 ha 48 a 4 ca</td>
+<td>la commune Les Ormes, ni la villa</td>
+</tr>
+<tr>
+<td><strong>Les Ormes</strong></td>
+<td>la commune du 13 rue Pierre-d’Argenson</td>
+<td>le lieu-dit de cette vigne</td>
+</tr>
+<tr>
+<td><strong>Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button></strong></td>
+<td>un nom de maison sur <em>cette</em> rue, vers 1903</td>
+<td>le patronyme Boulanger</td>
+</tr>
+<tr>
+<td><strong>Villa Caroline</strong></td>
+<td>le nom actuel, hommage à Caroline Waldé</td>
+<td>un nom lu au XIXᵉ siècle</td>
+</tr>
+<tr>
+<td><strong>rue Pierre-d’Argenson</strong></td>
+<td>la rue de la maison, aux Ormes</td>
+<td>la rue d’Argenson à Châtellerault</td>
+</tr>
+<tr>
+<td><strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong></td>
+<td>la parcelle actuelle de la maison, 366 m²</td>
+<td>la Tour, le château, les feuilles AN et AO</td>
+</tr>
+<tr>
+<td><strong>section E de <button type="button" class="xref" data-xref="naintre">Naintré</button></strong> (n° 27–40, 963–965…)</td>
+<td>des parcelles de la Tour</td>
+<td><button type="button" class="xref" data-xref="parcelle">AB 143</button></td>
+</tr>
+</tbody>
+</table>
+<p class="source-line">→ <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">Cadastre — AB 143</a><br>
+→ <a href="https://en.geneanet.org/postcards/view/7781445">Carte postale Marie-Louise</a><br>
+→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">Vente de la vigne, 7 nov. 1890</a></p>
+<h3 id="arbre-chronologique-tout-en-un-lieu">Arbre chronologique — tout en un lieu</h3>
+<p><strong>Règle :</strong> quatre sols distincts. <button type="button" class="xref" data-xref="salis">Rodolphe Salis</button> traverse la <strong>vigne</strong> et la <strong>Tour</strong> ; aucun acte lu ne le place sur la parcelle <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong>. Traits pleins = acte ou source primaire ; tirets = tradition ou trou.</p>
+<table>
+<thead>
+<tr>
+<th>Bien</th>
+<th>Où</th>
+<th>Numéros / lots</th>
+<th>Surface</th>
+<th>Mains lues</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Maison</strong> (objet du dossier)</td>
+<td>Les Ormes · 13 rue Pierre-d’Argenson</td>
+<td><strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> ; voisin <strong>AB 144</strong></td>
+<td>366 m² + 144 m²</td>
+<td>trou 1897→≈1950 ; famille <button type="button" class="xref" data-xref="audy">Audy</button> <span class="tag tag-s">[S]</span> ; pas <button type="button" class="xref" data-xref="salis">Salis</button> en acte</td>
+</tr>
+<tr>
+<td><strong>Vigne</strong></td>
+<td><button type="button" class="xref" data-xref="naintre">Naintré</button> · lieu-dit <em>les Ormes</em></td>
+<td>1 lot (minute cadastrale <span class="tag tag-av">[ÀV]</span>)</td>
+<td><strong>1 ha 48 a 4 ca</strong></td>
+<td>Beaupoil &amp; Pingault → <button type="button" class="xref" data-xref="salis">Salis</button>, 7 nov. 1890 <span class="tag tag-f">[F]</span></td>
+</tr>
+<tr>
+<td><strong>Tour</strong></td>
+<td><button type="button" class="xref" data-xref="naintre">Naintré</button></td>
+<td><strong>section E</strong> n° <strong>27–40</strong>, <strong>963–965</strong>…</td>
+<td>parc ≈ <strong>11 ha</strong></td>
+<td><button type="button" class="xref" data-xref="salis">Salis</button> 17 août 1892 → Thiennet / Sarah / Jacques 1897 → vente ≈1905 <span class="tag tag-s">[S]</span></td>
+</tr>
+<tr>
+<td><strong>Château</strong></td>
+<td>Les Ormes, domaine d’en face</td>
+<td><strong>AB 1, 3, 6…</strong> (classement MH)</td>
+<td>domaine</td>
+<td>Marans → … → René d’Argenson 1891 <span class="tag tag-f">[F]</span> · <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button> hors classement</strong></td>
+</tr>
+<tr>
+<td><strong>Faux amis</strong></td>
+<td>Châtellerault</td>
+<td>Lasserré n° <strong>457, 479, 498, 670</strong></td>
+<td>—</td>
+<td>rue <em>d’Argenson</em> / baron · même livre, autre ville <span class="tag tag-f">[F]</span></td>
+</tr>
+</tbody>
+</table>
+<div class="chain-board" role="group" aria-label="Arbre chronologique des quatre sols">
+  <div class="chain-trunk" data-soil="maison">
+    <h4>1 · Maison · AB 143</h4>
+    <ol>
+      <li><span class="when">avant 1890</span> propriétaire inconnu <span class="tag tag-av">[ÀV]</span></li>
+      <li class="soft"><span class="when">1890</span> <button type="button" class="xref" data-xref="deglane">Deglane</button> · « une villa aux Ormes » <span class="tag tag-f">[F]</span> notice · adresse <span class="tag tag-h">[H]</span></li>
+      <li class="soft"><span class="when">≈1903</span> nom Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> sur <em>cette</em> rue <span class="tag tag-f">[F]</span> · = n°13 ? <span class="tag tag-h">[H]</span></li>
+      <li class="soft"><span class="when">tradition</span> <button type="button" class="xref" data-xref="salis">Salis</button> maître d’ouvrage <span class="tag tag-s">[S]</span><span class="tag tag-h">[H]</span></li>
+      <li><span class="when">1897</span> succession <button type="button" class="xref" data-xref="salis">Salis</button> ouverte · maison non nommée dans la notice <span class="tag tag-f">[F]</span> · présence dans les feuillets <span class="tag tag-h">[H]</span></li>
+      <li><span class="when">1897 → ≈1950</span> mains inconnues <span class="tag tag-av">[ÀV]</span></li>
+      <li class="soft"><span class="when">≈1950</span> famille <button type="button" class="xref" data-xref="audy">Audy</button> · nom → Villa Caroline <span class="tag tag-s">[S]</span><span class="tag tag-av">[ÀV]</span></li>
+      <li><span class="when">aujourd’hui</span> Fabrice <button type="button" class="xref" data-xref="audy">Audy</button> au n°13 (annuaire) <span class="tag tag-f">[F]</span> · 2014–2026 : 0 mutation DVF <span class="tag tag-f">[F]</span></li>
+    </ol>
+  </div>
+  <div class="chain-trunk" data-soil="vigne">
+    <h4>2 · Vigne · Naintré</h4>
+    <ol>
+      <li><span class="when">avant 1890</span> Fernand Beaupoil + Marie Alexandrine Laure Pingault</li>
+      <li><span class="when">7 nov. 1890</span> vente n°676 → <button type="button" class="xref" data-xref="salis">Rodolphe Salis</button> · 3 300 F <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">1897</span> même acte recopié dans l’inventaire <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">après 1897</span> qui garde la vigne ? <span class="tag tag-av">[ÀV]</span></li>
+    </ol>
+  </div>
+  <div class="chain-trunk" data-soil="tour">
+    <h4>3 · Tour · section E</h4>
+    <ol>
+      <li><span class="when">17 août 1892</span> adjudication <button type="button" class="xref" data-xref="salis">Salis</button> · ≈20 700 F <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">20 mars 1897</span> mort de <button type="button" class="xref" data-xref="salis">Salis</button> à la Tour <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">1897</span> Thiennet (tutrice) + Sarah + Jacques · Delarue ≠ héritier <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">partage</span> quote-parts Tour / vigne non lues <span class="tag tag-av">[ÀV]</span></li>
+      <li class="soft"><span class="when">1899</span> Thiennet × Léon Russeil · mariage, pas vente <span class="tag tag-s">[S]</span></li>
+      <li class="soft"><span class="when">≈1905</span> vente de la Tour / collections <span class="tag tag-s">[S]</span></li>
+    </ol>
+  </div>
+  <div class="chain-trunk" data-soil="chateau">
+    <h4>4 · Château MH</h4>
+    <ol>
+      <li><span class="when">1434–1604</span> famille de Marans <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">1652</span> Antoine-Martin Pussort <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">1729</span> Marc-Pierre d’Argenson <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">1891</span> René d’Argenson · Place de la Halle <span class="tag tag-f">[F]</span></li>
+      <li><span class="when">classement</span> AB 1, 3, 6… · <strong>pas <button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> <span class="tag tag-f">[F]</span></li>
+    </ol>
+  </div>
+</div>
+
+<p class="chain-note"><strong><button type="button" class="xref" data-xref="salis">Salis</button></strong> = même personne sur les troncs 2 et 3. Le lien <button type="button" class="xref" data-xref="salis">Salis</button> → maison (tronc 1) reste tradition <span class="tag tag-s">[S]</span><span class="tag tag-h">[H]</span>.</p>
+
+<p><strong>Étiquette cadastrale de la maison</strong> (le numéro change, le sol non) : 1831 · ancien n° <span class="tag tag-av">[ÀV]</span> → feuilles AN / AO hors maison <span class="tag tag-f">[F]</span> → aujourd’hui <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> (+ <strong>AB 144</strong> au sud ; date du détachement <span class="tag tag-av">[ÀV]</span>).</p>
+<p>Le détail de chaque tronc suit.</p>
+<h3 id="1-la-maison-13-rue-pierre-dargenson">1. La maison — 13 rue Pierre-d’Argenson</h3>
+<p>Aujourd’hui : adresse ci-dessus, parcelle <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong>, <strong>366 m²</strong> <span class="tag tag-f">[F]</span>. Au sud, <strong>AB 144</strong> (144 m²) touche ce sol : autre numéro, souvent pris pour « le jardin » <span class="tag tag-f">[F]</span>. La date de ce détachement, et les propriétaires d’AB 144, restent <span class="tag tag-av">[ÀV]</span>.</p>
+<p>Mains et noms, dans l’ordre :</p>
+<ul>
+<li><strong>Avant 1890</strong> — propriétaire inconnu <span class="tag tag-av">[ÀV]</span>.</li>
+<li><strong>1890</strong> — le catalogue de <button type="button" class="xref" data-xref="deglane">Deglane</button> dit « une villa aux Ormes ». C’est une ligne de notice <span class="tag tag-f">[F]</span>. Elle ne nomme ni le n°13 ni <button type="button" class="xref" data-xref="parcelle">AB 143</button> <span class="tag tag-h">[H]/[ÀV]</span>.</li>
+</ul>
+<p class="source-line">→ <a href="https://agorha.inha.fr/ark:/54721/0cc32af3-1b5d-4c63-8d69-244e6863cdaf">AGORHA — notice Deglane</a></p>
+<ul>
+<li><strong>Vers 1903</strong> — le nom <strong>Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button></strong> est sur <em>cette</em> rue <span class="tag tag-f">[F]</span>. Que la carte montre le n°13 : <span class="tag tag-h">[H]</span>.</li>
+<li><strong><button type="button" class="xref" data-xref="salis">Salis</button>, maître d’ouvrage de cette maison</strong> — tradition seulement <span class="tag tag-s">[S]/[H]</span>. L’acte de 1890 est la vigne du tronc 2.</li>
+<li><strong>1897</strong> — la succession <button type="button" class="xref" data-xref="salis">Salis</button> est ouverte pour la veuve <strong>Marie Gabrielle Thiennet</strong>, tutrice, et les deux enfants <strong>Françoise Geneviève Sarah <button type="button" class="xref" data-xref="salis">Salis</button></strong> et <strong>Jacques Louis Jean <button type="button" class="xref" data-xref="salis">Rodolphe Salis</button></strong> <span class="tag tag-f">[F]</span>. La notice ne nomme pas cette maison. Qu’elle soit dans les feuillets non lus : <span class="tag tag-h">[H]/[ÀV]</span>.</li>
+<li><strong>1897 → vers 1950</strong> — mains inconnues <span class="tag tag-av">[ÀV]</span>.</li>
+<li><strong>Vers 1950</strong> — la famille <strong><button type="button" class="xref" data-xref="audy">Audy</button></strong>, d’après « dans sa famille depuis 70 ans » dit en 2020 <span class="tag tag-s">[S]/[ÀV]</span>. Père <strong>Raymond <button type="button" class="xref" data-xref="audy">Audy</button></strong>, mère <strong>Caroline Waldé</strong>, fils <strong>Fabrice <button type="button" class="xref" data-xref="audy">Audy</button></strong> <span class="tag tag-s">[S]</span>. Le nom passe à <strong>Villa Caroline</strong>, hommage à la mère <span class="tag tag-s">[S]</span>.</li>
+<li><strong>Aujourd’hui</strong> — un annuaire place Fabrice <button type="button" class="xref" data-xref="audy">Audy</button> au n°13 <span class="tag tag-f">[F]</span>. Ce n’est pas un titre.</li>
+<li><strong>2014–2026</strong> — aucune mutation publique du n°13 <span class="tag tag-f">[F]</span>.</li>
+</ul>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT, 8 sept. 2020</a><br>
+→ <a href="https://www.tanghaywenarchives.com/fr/friends/raymond-audy">Archives T’ang Haywen — Raymond Audy</a><br>
+→ <a href="https://gepatroj.com/a/adresse-et-telephone-audy-1.php">Annuaire — Audy Fabrice</a><br>
+→ <a href="https://www.immo-data.fr/marche-immobilier/nouvelle-aquitaine-75/vienne-86/les-ormes-86183/voie/rue-pierre-d-argenson-861830090/13">Pas de vente publique du n°13</a></p>
+<p>Le texte Tang situe une Villa Caroline <button type="button" class="xref" data-xref="audy">Audy</button> « sur les rives de la Loire » <span class="tag tag-f">[F]</span> comme phrase du texte. Que ce soit cette maison : <span class="tag tag-h">[H]</span>.</p>
+<p class="source-line">→ <a href="https://www.tanghaywenarchives.com/fr/friends/raymond-audy">Archives T’ang Haywen — Raymond Audy</a><br>
+Le patronyme <strong>Boulanger</strong> parfois ajouté à <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> vient d’une révision Wikipédia de 2025, sans source <span class="tag tag-s">[S]</span>. Il n’entre pas dans les mains.</p>
+<p class="source-line">→ <a href="https://fr.wikipedia.org/w/index.php?title=Les_Ormes_(Vienne)&amp;oldid=226575693">Wiki — rév. 17 juin 2025</a></p>
+<h3 id="2-la-vigne-lieu-dit-les-ormes-commune-de-naintré">2. La vigne — lieu-dit les Ormes, commune de Naintré</h3>
+<p>Un seul lot, une seule vente lue :</p>
+<ul>
+<li><strong>Vendeurs</strong> — <strong>Fernand Beaupoil</strong> et <strong>Marie Alexandrine Laure Pingault</strong>, son épouse, à Châtellerault.</li>
+<li><strong>7 novembre 1890</strong> — vente à <strong>Rodolphe Maximin Constant <button type="button" class="xref" data-xref="salis">Salis</button></strong>, directeur du Chat Noir, Paris, 12 rue Victor-Massé.</li>
+<li><strong>Objet</strong> — pièce de terre <strong>en vigne</strong>, lieu-dit <strong>les Ormes</strong>, <strong>commune de <button type="button" class="xref" data-xref="naintre">Naintré</button></strong>.</li>
+<li><strong>Contenance et prix</strong> — <strong>1 ha 48 a 4 ca</strong>, <strong>3 300 F</strong> comptant.</li>
+<li><strong>Notaire</strong> — Me Lasserré, à Châtellerault.</li>
+</ul>
+<p><span class="tag tag-f">[F]</span>. L’inventaire de 1897 recopie le même acte <span class="tag tag-f">[F]</span>. Qui garde la vigne après 1897 : <span class="tag tag-av">[ÀV]</span>.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">Répertoire Lasserré, 7 nov. 1890</a><br>
+→ <a href="https://latourdenaintre.fr/wp-content/uploads/2026/09/FRAN_0159_22721_L-medium.jpg">Inventaire — même vente</a></p>
+<h3 id="3-la-tour-de-naintré-autre-sol-puis-trois-personnes">3. La Tour de Naintré — autre sol, puis trois personnes</h3>
+<ul>
+<li><strong>17 août 1892</strong> — <button type="button" class="xref" data-xref="salis">Salis</button> est adjudicataire du <strong>château de la Tour de <button type="button" class="xref" data-xref="naintre">Naintré</button></strong> : maison de maître, dépendances, parc d’environ <strong>11 ha</strong>, cadastre de <button type="button" class="xref" data-xref="naintre">Naintré</button> <strong>section E</strong> (notamment n° <strong>27 à 40</strong> et <strong>963 à 965</strong>), prix principal d’environ <strong>20 700 F</strong> <span class="tag tag-f">[F]</span>.</li>
+<li><strong>20 mars 1897</strong> — il meurt à la Tour <span class="tag tag-f">[F]</span>.</li>
+<li>L’inventaire est dressé à la requête de <strong>Marie Gabrielle Thiennet</strong>, pour elle et comme tutrice de <strong>Sarah</strong> et de <strong>Jacques</strong> <span class="tag tag-f">[F]</span>. <strong>Léon Delarue</strong> est là comme subrogé tuteur : présent, pas héritier du sol <span class="tag tag-f">[F]</span>.</li>
+<li>La part de chacun sur la Tour, ou sur la vigne, n’est pas lue <span class="tag tag-av">[ÀV]</span>.</li>
+<li><strong>1899</strong> — Thiennet épouse <strong>Léon Russeil</strong> <span class="tag tag-s">[S]</span>. C’est un mariage, pas une vente de la Tour.</li>
+<li><strong>1905</strong> — vente de la Tour et dispersion des collections, dans les récits locaux <span class="tag tag-s">[S]</span>.</li>
+</ul>
+<p class="source-line">→ <a href="https://latourdenaintre.fr/wp-content/uploads/2026/09/FRAN_0159_22721_L-medium.jpg">Folio d’inventaire — Tour et vigne</a><br>
+→ <a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">FranceArchives — parties à l’inventaire</a><br>
+→ <a href="https://latourdenaintre.fr/le-chateau/rodolphe-salis/">Tour de Naintré — récit 1905</a><br>
+→ <a href="https://laparentele.wordpress.com/2022/10/14/encore-un-cousin-celebre/">Remariage Russeil</a></p>
+<h3 id="4-le-château-des-ormes-le-domaine-den-face">4. Le château des Ormes — le domaine d’en face</h3>
+<p>Autre immeuble, classé. Ses parcelles incluent AB 1, AB 3, AB 6… <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button> n’en fait pas partie</strong> <span class="tag tag-f">[F]</span>.</p>
+<p>Mains de la seigneurie, pas de la villa : famille de <strong>Marans</strong> (1434–1604), <strong>Antoine-Martin Pussort</strong> (baronnie, 1652), <strong>Marc-Pierre d’Argenson</strong> (1729) <span class="tag tag-f">[F]</span>. En <strong>1891</strong>, <strong>René d’Argenson</strong> est propriétaire place de la Halle, avec son ménage <span class="tag tag-f">[F]</span> — une autre maison du bourg.</p>
+<p class="source-line">→ <a href="https://www.pop.culture.gouv.fr/notice/merimee/IA86000547">POP — château IA86000547</a><br>
+→ <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00105572">POP — classement PA00105572</a></p>
+<h3 id="autres-lots-du-même-registre">Autres lots du même registre</h3>
+<p>En octobre–novembre 1890, le même répertoire de Lasserré porte d’autres entrées (n° 457, 479, 498, 670) sur la <strong>rue d’Argenson</strong> et un terrain du <strong>baron d’Argenson</strong>, à <strong>Châtellerault</strong> <span class="tag tag-f">[F]</span>. Même livre que la vigne. Autre ville, autre rue.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/36">Répertoire Lasserré, vue 36</a></p>
+<h3 id="le-numéro-de-la-maison-pas-encore-ses-propriétaires">Le numéro de la maison, pas encore ses propriétaires</h3>
+<p>Le cadastre de <strong>1831</strong> (sections A à G) a un ancien numéro pour ce sol : non lu <span class="tag tag-av">[ÀV]</span>. Les feuilles remaniées <strong>AN</strong> (1991) et <strong>AO</strong> (1981) sont les flancs de la commune : elles ne contiennent pas la maison <span class="tag tag-f">[F]</span>. Le numéro actuel est <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> <span class="tag tag-f">[F]</span>. La case de matrice — le feuillet au nom du propriétaire — n’a pas été ouverte <span class="tag tag-av">[ÀV]</span>. C’est elle qui donnera les ventes manquantes entre 1897 et les <button type="button" class="xref" data-xref="audy">Audy</button>.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5cbc91aa6b9d3a0">Plans remaniés AN et AO</a></p>
+<hr>
+<h2 id="3-la-maison-et-son-quartier">3. La maison et son quartier</h2>
+<h3 id="face-au-domaine-dargenson">Face au domaine d’Argenson</h3>
+<p>La villa s’installe côté est du parc du château, sur une lanière entre la rue et le jardin. L’office de tourisme relie la maison au domaine voisin, notamment via le vitrail rabelaisien de la salle à manger <span class="tag tag-s">[S]</span>.</p>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT Grand Châtellerault, 8 sept. 2020</a></p>
+<div class="figure-wrap"><img alt="Vitrail à sujet rabelaisien" src="assets/2026-11-13_OT_vitraux_rabelais_0e1a0d70.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Vitrail de la salle à manger (reportage OT 2020) <span class="tag tag-s">[S]</span>. Source : <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">tourisme-chatellerault.fr</a>. État récent ; origine 1890 non prouvée <span class="tag tag-h">[H]</span>.</em></p>
+<h3 id="la-parcelle">La parcelle</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adresse</td>
+<td>13 rue Pierre-d’Argenson, 86220 Les Ormes</td>
+<td><span class="tag tag-f">[F]</span></td>
+</tr>
+<tr>
+<td>Parcelle</td>
+<td><button type="button" class="xref" data-xref="parcelle">AB 143</button> (référence nationale 86183000AB0143)</td>
+<td><span class="tag tag-f">[F]</span></td>
+</tr>
+<tr>
+<td>Surface</td>
+<td>366 m² (PCI — figure cadastrale, non arpentée géomètre)</td>
+<td><span class="tag tag-f">[F]</span></td>
+</tr>
+<tr>
+<td>Emplacement</td>
+<td>environ 46,975° N / 0,603° E</td>
+<td><span class="tag tag-f">[F]</span></td>
+</tr>
+</tbody>
+</table>
+<p class="source-line">→ <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">Carte cadastrale interactive - AB 143</a></p>
+<p>La parcelle voisine au sud (AB 144, 144 m²) prolonge le jardin : quand on imagine « la villa et son jardin », on ne regarde pas seulement les 366 m² <span class="tag tag-f">[F]</span>.</p>
+<div class="figure-wrap"><img alt="Parcelle AB 143 sur le cadastre actuel" src="assets/capture_AB0143_selectionnee_abcabdaf.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Parcelle <button type="button" class="xref" data-xref="parcelle">AB 143</button> <span class="tag tag-f">[F]</span>. Source : <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">cadastre.data.gouv.fr</a>. Fixe l’adresse et l’emprise actuelle - pas le propriétaire historique ni la date de construction.</em></p>
+<h3 id="urbanisme">Urbanisme</h3>
+<p>Le PLU (2018) range la maison parmi le patrimoine bâti <strong>non classé</strong> monument historique, avec la mention « villa de style art déco » <span class="tag tag-f">[F]</span>. À l’œil, le vocabulaire est plutôt celui d’une villégiature Belle Époque / fin XIXᵉ <span class="tag tag-h">[H]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/document/by-id/567b5bf6a339134f0bc34c21786068d0">Document PLU - Géoportail de l’urbanisme</a><br>
+→ <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_rapport_20180910.pdf">Rapport de présentation (PDF)</a></p>
+<p>La parcelle <strong><button type="button" class="xref" data-xref="parcelle">AB 143</button></strong> est en zone <strong>UA</strong> (« LE BOURG GRAND », centre-bourg) sur le règlement graphique du 10 septembre 2018 <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">Règlement graphique PLU — 10 sept. 2018 (PDF)</a></p>
+<div class="figure-wrap"><img alt="AB 143 dans la zone UA du règlement graphique" src="assets/PLU_143_wide_f174392e.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Règlement graphique, 10 septembre 2018 <span class="tag tag-f">[F]</span>. Source : <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">PDF</a>. Prouve : le n° 143, section AB, rue Pierre-d’Argenson, dans la trame UA « LE BOURG GRAND ».</em></p>
+<p>La maison se trouve aussi dans le <strong>périmètre de 500 mètres</strong> autour des monuments protégés du château : régime des <strong>abords</strong>, avis ABF pour les travaux sensibles <span class="tag tag-f">[F]</span>. Elle n’est pas elle-même classée <span class="tag tag-f">[F]</span> - <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00105572">base POP / Mérimée PA00105572</a>.</p>
+<h3 id="photos-aériennes">Photos aériennes</h3>
+<p>Dès les années 1950-1965, le volume principal est déjà là <span class="tag tag-f">[F]</span>. Il n’y a pas encore de piscine <span class="tag tag-f">[F]</span>. Entre 2000 et 2005, une piscine rectangulaire apparaît dans le jardin <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://remonterletemps.ign.fr/comparer/?lon=0.603394&amp;lat=46.975082&amp;z=19">IGN - Remonter le temps (comparer)</a></p>
+<div class="compare" role="group" tabindex="0" aria-label="Comparaison aérienne 1950 et 2000 — glisser ou flèches gauche/droite"><img src="assets/2000-2005_9e6b607b.jpg" alt="Vue aérienne 2000-2005" draggable="false"><img class="compare-top" src="assets/1950-1960_d60fb7b4.jpg" alt="Vue aérienne 1950-1960" draggable="false"><div class="compare-handle" aria-hidden="true"></div><span class="compare-label before">1950-60</span><span class="compare-label after">2000-05</span></div><p class="compare-caption">Glisser pour comparer : orthophoto 1950-1960 (sans piscine) et 2000-2005 (avec piscine).</p>
+<p>Attribution du creusement à la famille <button type="button" class="xref" data-xref="audy">Audy</button> : tradition locale <span class="tag tag-s">[S]</span> - <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT 2020</a>.</p>
+<hr>
+<h2 id="4-les-personnes">4. Les personnes</h2>
+<h3 id="henri-deglane">Henri Deglane</h3>
+<p>Prix de Rome, puis l’un des architectes du Grand Palais. Dans sa notice AGORHA, on lit qu’il a réalisé « <strong>une villa aux Ormes (Vienne) en 1890</strong> » <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://agorha.inha.fr/ark:/54721/0cc32af3-1b5d-4c63-8d69-244e6863cdaf">AGORHA - notice Deglane</a></p>
+<div class="figure-wrap"><img alt="Portrait d’Henri Deglane" src="assets/wiki_Henri_Deglane_portrait_500_6df8aade.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em><button type="button" class="xref" data-xref="deglane">Henri Deglane</button> (portrait ≤1905) <span class="tag tag-f">[F]</span> illustratif. Source : <a href="https://commons.wikimedia.org/wiki/File:Henri_Deglane.jpg">Wikimedia Commons</a>. Identité de l’architecte ; pas le lien avec <button type="button" class="xref" data-xref="parcelle">AB 143</button>.</em></p>
+<p>Que cette villa soit le numéro 13 de la rue Pierre-d’Argenson n’est pas établi : la carte postale <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> sur cette rue nourrit l’hypothèse, sans plan ni matrice pour la sceller <span class="tag tag-h">[H]/[ÀV]</span>. La tradition locale l’affirme à cette adresse <span class="tag tag-s">[S]</span> - <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT 2020</a> · <a href="https://daysontheclaise.blogspot.com/2021/02/villa-caroline.html">blog 2021</a>.</p>
+<h3 id="rodolphe-salis">Rodolphe Salis</h3>
+<p>Fondateur du Chat Noir à Paris, acquéreur de la Tour de <button type="button" class="xref" data-xref="naintre">Naintré</button> en 1892 <span class="tag tag-f">[F]</span>, mort à <button type="button" class="xref" data-xref="naintre">Naintré</button> en 1897 <span class="tag tag-f">[F]</span>. Autour des Ormes, on raconte qu’il aurait fait bâtir la villa pour une « <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> » <span class="tag tag-s">[S]</span> — OT, France 3 et un blog reprennent en pratique <strong>un même courant</strong>, pas trois preuves indépendantes.</p>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT 2020</a><br>
+→ <a href="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/itineraire-bis-aux-ormes-vienne-1428261.html">France 3</a></p>
+<p>L’acte de 1890 que l’on lit vraiment concerne une vigne à <button type="button" class="xref" data-xref="naintre">Naintré</button>, lieu-dit « les Ormes », <strong>1 ha 48 a 4 ca</strong>, 3 300 F — sans rapport avec les 366 m² de la villa <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">Vue 37 du registre Lasserré</a></p>
+<div class="figure-wrap"><img alt="Extrait du registre notarial, vente de 1890" src="assets/4E46_485_n676_crop_db1b203f.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Vente d’une vigne à <button type="button" class="xref" data-xref="naintre">Naintré</button> <span class="tag tag-f">[F]</span>. Source : <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">AD86, vue 37</a>. Prouve l’achat de <button type="button" class="xref" data-xref="salis">Salis</button> en 1890 - <strong>pas</strong> la propriété de la villa.</em></p>
+<p><button type="button" class="xref" data-xref="salis">Salis</button> est donc documenté dans la région <span class="tag tag-f">[F]</span> ; son rôle de maître d’ouvrage de <em>cette</em> maison reste une tradition <span class="tag tag-s">[S]/[H]</span>. Les contrôles d’état civil et de recensement sont détaillés dans <a href="recherche.html#salis-aux-ormes">Recherche</a>.</p>
+<div class="figure-wrap"><img alt="Portrait de Rodolphe Salis" src="assets/wiki_Portrait_de_Rodolphe_Salis_500_fc1a76df.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em><button type="button" class="xref" data-xref="salis">Rodolphe Salis</button> <span class="tag tag-f">[F]</span> illustratif. Source : <a href="https://commons.wikimedia.org/wiki/File:Portrait_de_Rodolphe_Salis.jpg">Wikimedia Commons</a>. Identité connue ; propriété de la villa <span class="tag tag-s">[S]/[H]</span>.</em></p>
+<h3 id="marie-louise">Marie-Louise</h3>
+<p>Vers 1903, une carte postale de la rue Pierre-d’Argenson montre « la Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> à droite » <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://en.geneanet.org/postcards/view/7781445">Geneanet - carte postale #7781445</a></p>
+<div class="figure-wrap"><img alt="Carte postale Villa Marie-Louise" src="assets/Geneanet_7781445_Villa_Marie-Louise_1903_bdf17f6f.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> à droite <span class="tag tag-f">[F]</span>. Source : <a href="https://en.geneanet.org/postcards/view/7781445">Geneanet #7781445</a>. Prouve le <em>nom</em> sur <em>cette</em> rue. Ne prouve pas le calage <button type="button" class="xref" data-xref="parcelle">AB 143</button> / n°13 <span class="tag tag-h">[H]</span>.</em></p>
+<p>Le patronyme <strong>Boulanger</strong>, parfois ajouté sur Internet, ne repose que sur une révision Wikipédia anonyme de 2025, sans source <span class="tag tag-s">[S]</span> - <a href="https://fr.wikipedia.org/w/index.php?title=Les_Ormes_(Vienne)&amp;oldid=226575693">rév. 226575693</a>. On garde le prénom de maison ; on laisse le patronyme de côté <span class="tag tag-av">[ÀV]</span>.</p>
+<h3 id="la-famille-audy">La famille Audy</h3>
+<p>Selon l’office de tourisme (2020), Fabrice <button type="button" class="xref" data-xref="audy">Audy</button> présente une maison « dans sa famille depuis 70 ans », rebaptisée Villa Caroline en hommage à sa mère, Caroline Waldé <span class="tag tag-s">[S]</span>. Si l’on fait le calcul, on arrive vers 1950 — estimation à partir d’un témoignage, pas une date d’acte <span class="tag tag-s">[S]/[ÀV]</span>.</p>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT - « Les Ormes, la surprise du chef »</a></p>
+<p>Un annuaire contemporain place bien <strong>Fabrice <button type="button" class="xref" data-xref="audy">Audy</button></strong> au <strong>13 rue Pierre-d’Argenson</strong> <span class="tag tag-f">[F]</span> — adresse d’annuaire, pas un titre.</p>
+<p class="source-line">→ <a href="https://gepatroj.com/a/adresse-et-telephone-audy-1.php">Annuaire agrégateur - Audy Fabrice</a></p>
+<p>Le 16 avril 1898 aux Ormes, l’acte de mariage n° 2 dit <strong>Antzlinger × Coutard</strong> ; ce n’est pas un <button type="button" class="xref" data-xref="audy">Audy</button>, et l’acte ne date pas la villa <span class="tag tag-f">[F]</span>. Détail et images : <a href="recherche.html#mariage-1898">Recherche</a>.</p>
+<hr>
+<h2 id="5-ce-que-lon-voit-de-la-maison">5. Ce que l’on voit de la maison</h2>
+<p>Toiture débordante, bois apparent, baies hautes, jeux de brique et de pierre, frises, ferronnerie, vitraux : le vocabulaire est celui d’une <strong>villégiature éclectique de la fin du XIXᵉ siècle</strong>, pas celui de l’Art déco géométrique des années 1920 <span class="tag tag-h">[H]</span>. Le PLU dit « art déco » <span class="tag tag-f">[F]</span>.</p>
+<p class="source-line">→ <a href="https://www.geoportail-urbanisme.gouv.fr/document/by-id/567b5bf6a339134f0bc34c21786068d0">PLU Les Ormes</a></p>
+<p class="source-line">→ <a href="https://daysontheclaise.blogspot.com/2021/02/villa-caroline.html">Days on the Claise - Villa Caroline (2021)</a></p>
+<div class="figure-wrap"><img alt="Façade sur rue, 2021" src="assets/2021_DaysOnTheClaise_facade_rue_d5e17b1c.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Façade vue de la rue en 2021 <span class="tag tag-s">[S]</span>. Source : <a href="https://daysontheclaise.blogspot.com/2021/02/villa-caroline.html">daysontheclaise.blogspot.com</a>. Aspect contemporain ; pas une preuve de l’état de 1890.</em></p>
+<div class="figure-wrap"><img alt="Monogramme au sol" src="assets/2026-11-13_blog_monogramme_LR_hires_056cafc3.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Monogramme en carrelage <span class="tag tag-s">[S]</span>. Source : <a href="https://daysontheclaise.blogspot.com/2021/02/villa-caroline.html">même article</a>. Présence claire sur photo récente ; date d’origine <span class="tag tag-h">[H]</span>.</em></p>
+<p class="source-line">→ <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT Grand Châtellerault, 2020</a></p>
+<div class="figure-wrap"><img alt="Plafond peint" src="assets/2026-11-13_OT_plafond_allegorie_4c63a9ed.jpg"><span class="zoom-hint">Agrandir</span></div>
+<p><em>Plafond allégorique <span class="tag tag-s">[S]</span>. Source : <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT 2020</a>. État récent ; pas d’attribution ni de date <span class="tag tag-h">[H]</span>.</em></p>
+<hr>
+<h2 id="6-ce-quil-reste-à-vérifier-àv">6. Ce qu’il reste à vérifier <span class="tag tag-av">[ÀV]</span></h2>
+<ol>
+<li><strong>Matrices cadastrales</strong> de la <button type="button" class="xref" data-xref="parcelle">parcelle AB</button> 143 - <a href="https://archives-deux-sevres-vienne.fr/">AD86</a> · <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">cadastre</a>.</li>
+<li><strong>Minute</strong> de la vente de 1890 (pas seulement le résumé du registre) - <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">vue 37</a>.</li>
+<li><strong>Inventaire après décès</strong> de <button type="button" class="xref" data-xref="salis">Salis</button>, feuillets complets - <a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">FranceArchives</a>.</li>
+<li><strong>Acte d’acquisition</strong> de la famille <button type="button" class="xref" data-xref="audy">Audy</button> (titre / matrices) - pour sortir de l’estimation « depuis 70 ans » (<a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT</a>).</li>
+<li><strong>Plans</strong> de la villa hors de la cote AJ/52/361 (dossier d’élève, pas plans de maison) — détail dans <a href="recherche.html#plans-deglane">Recherche</a>.</li>
+</ol>
+<hr>
+<h2 id="7-conclusion">7. Conclusion</h2>
+<p>On peut tenir pour solide l’adresse, le cadastre (366 m² au PCI), les orthophotos, le régime des abords et le zonage UA <span class="tag tag-f">[F]</span> - <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394">cadastre</a>, <a href="https://remonterletemps.ign.fr/comparer/?lon=0.603394&amp;lat=46.975082&amp;z=19">IGN</a>, <a href="https://www.geoportail-urbanisme.gouv.fr/document/by-id/567b5bf6a339134f0bc34c21786068d0">PLU</a>. Le nom <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> est attesté sur <em>cette</em> rue dès le début du XXᵉ siècle <span class="tag tag-f">[F]</span> - <a href="https://en.geneanet.org/postcards/view/7781445">Geneanet</a> ; que ce soit exactement le n°13 / <button type="button" class="xref" data-xref="parcelle">AB 143</button> reste <span class="tag tag-h">[H]</span>.</p>
+<p><button type="button" class="xref" data-xref="deglane">Deglane</button> a bien une villa aux Ormes dans son catalogue, en 1890 <span class="tag tag-f">[F]</span> - <a href="https://agorha.inha.fr/ark:/54721/0cc32af3-1b5d-4c63-8d69-244e6863cdaf">AGORHA</a> ; que ce soit le 13 rue Pierre-d’Argenson n’est pas établi <span class="tag tag-h">[H]/[ÀV]</span>. <button type="button" class="xref" data-xref="salis">Salis</button> est documenté dans la région <span class="tag tag-f">[F]</span> ; en faire le propriétaire de <em>cette</em> maison relève encore de la tradition <span class="tag tag-s">[S]/[H]</span> - <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT</a>. L’acte de 1890 que l’on lit porte sur une vigne à <button type="button" class="xref" data-xref="naintre">Naintré</button> <span class="tag tag-f">[F]</span> - <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">registre AD86</a>.</p>
+<p>Fabrice <button type="button" class="xref" data-xref="audy">Audy</button> figure au n°13 dans un annuaire contemporain <span class="tag tag-f">[F]</span> - <a href="https://gepatroj.com/a/adresse-et-telephone-audy-1.php">annuaire</a> ; l’acquisition vers 1950 reste <span class="tag tag-s">[S]/[ÀV]</span>.</p>
+<p>Pour un projet : orientation Belle Époque / fin XIXᵉ <span class="tag tag-h">[H]</span> ; abords MH (avis ABF) <span class="tag tag-f">[F]</span> ; parcelle en zone UA « LE BOURG GRAND » <span class="tag tag-f">[F]</span> - <a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">règlement graphique</a>. La tradition Chat Noir / <button type="button" class="xref" data-xref="deglane">Deglane</button> / <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> reste un récit <span class="tag tag-s">[S]</span>, pas un titre. Volume principal ancien ; piscine = ajout <span class="tag tag-f">[F]</span>.</p>
+<hr>
+<h2 id="annexe-chronologie">Annexe - Chronologie</h2>
+<table>
+<thead>
+<tr>
+<th>Quand</th>
+<th>Quoi</th>
+<th>Tag</th>
+<th>Lien</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vers 1890</td>
+<td>Notice : <button type="button" class="xref" data-xref="deglane">Deglane</button> a « une villa aux Ormes »</td>
+<td><span class="tag tag-f">[F]</span> notice · ID maison = <span class="tag tag-h">[H]/[ÀV]</span></td>
+<td><a href="https://agorha.inha.fr/ark:/54721/0cc32af3-1b5d-4c63-8d69-244e6863cdaf">AGORHA</a></td>
+</tr>
+<tr>
+<td>7 nov. 1890</td>
+<td><button type="button" class="xref" data-xref="salis">Salis</button> achète une vigne « les Ormes », cne <button type="button" class="xref" data-xref="naintre">Naintré</button></td>
+<td><span class="tag tag-f">[F]</span> - pas la villa</td>
+<td><a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta39b1102e998b87df/daogrp/0/37">AD86 vue 37</a></td>
+</tr>
+<tr>
+<td>17 août 1892</td>
+<td><button type="button" class="xref" data-xref="salis">Salis</button> acquiert la Tour de <button type="button" class="xref" data-xref="naintre">Naintré</button></td>
+<td><span class="tag tag-f">[F]</span></td>
+<td><a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">latour / FA</a></td>
+</tr>
+<tr>
+<td>20 mars 1897</td>
+<td>Mort de <button type="button" class="xref" data-xref="salis">Salis</button> ; inventaire</td>
+<td><span class="tag tag-f">[F]</span> · corps non lu = <span class="tag tag-h">[H]/[ÀV]</span></td>
+<td><a href="https://francearchives.gouv.fr/fr/facomponent/5c6be812e8374f0f70ae78d3b5c3288fb48117a9">FranceArchives</a></td>
+</tr>
+<tr>
+<td>Vers 1903</td>
+<td>CP Villa <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button> (nom sur <em>cette</em> rue)</td>
+<td><span class="tag tag-f">[F]</span> · ID n°13 = <span class="tag tag-h">[H]</span></td>
+<td><a href="https://en.geneanet.org/postcards/view/7781445">Geneanet</a></td>
+</tr>
+<tr>
+<td>Tradition locale</td>
+<td><button type="button" class="xref" data-xref="salis">Salis</button> commanditaire pour <button type="button" class="xref" data-xref="marie-louise">Marie-Louise</button></td>
+<td><span class="tag tag-s">[S]/[H]</span></td>
+<td><a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT</a></td>
+</tr>
+<tr>
+<td>Vers 1950 ?</td>
+<td>Famille <button type="button" class="xref" data-xref="audy">Audy</button> ; nom Caroline</td>
+<td><span class="tag tag-s">[S]/[ÀV]</span></td>
+<td><a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">OT</a></td>
+</tr>
+<tr>
+<td>10 sept. 2018</td>
+<td>PLU : <button type="button" class="xref" data-xref="parcelle">AB 143</button> en zone UA</td>
+<td><span class="tag tag-f">[F]</span></td>
+<td><a href="https://www.geoportail-urbanisme.gouv.fr/api/document/567b5bf6a339134f0bc34c21786068d0/files/86183_reglement_graphique_20180910.pdf">règlement graphique</a></td>
+</tr>
+<tr>
+<td>Début années 2000</td>
+<td>Piscine visible</td>
+<td><span class="tag tag-f">[F]</span></td>
+<td><a href="https://remonterletemps.ign.fr/comparer/?lon=0.603394&amp;lat=46.975082&amp;z=19">IGN</a></td>
+</tr>
+<tr>
+<td>Contemporain</td>
+<td>Fabrice <button type="button" class="xref" data-xref="audy">Audy</button> @ n°13 (annuaire)</td>
+<td><span class="tag tag-f">[F]</span></td>
+<td><a href="https://gepatroj.com/a/adresse-et-telephone-audy-1.php">annuaire</a></td>
+</tr>
+</tbody>
+</table>
+  </main>
+  
+<aside class="explore" aria-label="Explorer">
+  <div class="explore-block">
+    <span class="rail-label">Fils narratifs</span>
+    <div class="chip-row">
+      <button type="button" class="chip" data-xref-chip="deglane">Deglane</button>
+<button type="button" class="chip" data-xref-chip="salis">Salis</button>
+<button type="button" class="chip" data-xref-chip="marie-louise">Marie-Louise</button>
+<button type="button" class="chip" data-xref-chip="audy">Audy</button>
+<button type="button" class="chip" data-xref-chip="naintre">Naintré ≠ villa</button>
+<button type="button" class="chip" data-xref-chip="parcelle">Parcelle AB 143</button>
+    </div>
+    <p class="explore-hint">Survolez les noms soulignés dans le texte, ou cliquez un fil pour y aller.</p>
+  </div>
+  <div class="explore-block">
+    <span class="rail-label">Filtrer par preuve</span>
+    <div class="chip-row">
+      <button type="button" class="chip" data-filter="f">[F]</button>
+<button type="button" class="chip" data-filter="s">[S]</button>
+<button type="button" class="chip" data-filter="h">[H]</button>
+<button type="button" class="chip" data-filter="av">[ÀV]</button>
+    </div>
+    <p class="explore-hint">Atténue titres, images et passages hors de ce niveau de preuve.</p>
+  </div>
+  <div class="explore-block">
+    <span class="rail-label">Accès rapides</span>
+    <div class="quick-links">
+      <a href="#en-quelques-mots">Résumé</a>
+      <a href="#3-les-personnes">Personnes</a>
+      <a href="#5-ce-quil-reste-à-vérifier-àv">À vérifier</a>
+      <a href="#annexe-chronologie">Chronologie</a>
+      <a href="recherche.html">Recherche (contrôles)</a>
+      <a href="https://cadastre.data.gouv.fr/map?parcel=86183000AB0143#18/46.975082/0.603394" target="_blank" rel="noopener">Cadastre AB 143 ↗</a>
+      <a href="https://remonterletemps.ign.fr/comparer/?lon=0.603394&amp;lat=46.975082&amp;z=19" target="_blank" rel="noopener">IGN Remonter le temps ↗</a>
+    </div>
+  </div>
+</aside>
+
+</div>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
-<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
-<script src="assets/site.js"></script>
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie">
+  <button type="button" class="lightbox-close">Fermer</button>
+  <img src="" alt="">
+  <div class="lightbox-cap"></div>
+</div>
+<script>(() => {
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+  /* Progress + back-to-top */
+  const bar = $(".progress > span");
+  const backTop = $(".back-top");
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    if (bar) bar.style.width = `${pct}%`;
+    if (backTop) backTop.classList.toggle("is-visible", window.scrollY > 700);
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  backTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  /* TOC: collapsible on phone, always open on desktop */
+  const tocBox = $(".toc-box");
+  const syncTocOpen = () => {
+    if (!tocBox) return;
+    tocBox.open = !window.matchMedia("(max-width: 900px)").matches;
+  };
+  syncTocOpen();
+  window.addEventListener("resize", syncTocOpen, { passive: true });
+
+  /* TOC scroll-spy */
+  const tocLinks = $$(".toc a[href^='#']");
+  const sections = tocLinks
+    .map((a) => document.getElementById(a.getAttribute("href").slice(1)))
+    .filter(Boolean);
+  if (sections.length && "IntersectionObserver" in window) {
+    const map = new Map();
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => map.set(e.target.id, e.isIntersecting));
+        let current = null;
+        for (const s of sections) {
+          if (map.get(s.id)) current = s.id;
+        }
+        if (!current) return;
+        tocLinks.forEach((a) => {
+          a.classList.toggle("is-active", a.getAttribute("href") === `#${current}`);
+        });
+      },
+      { rootMargin: "-20% 0px -65% 0px", threshold: 0 }
+    );
+    sections.forEach((s) => io.observe(s));
+  }
+  tocLinks.forEach((a) => {
+    a.addEventListener("click", () => {
+      if (tocBox && window.matchMedia("(max-width: 900px)").matches) {
+        tocBox.open = false;
+      }
+    });
+  });
+
+  /* Tag tips */
+  const TIPS = {
+    f: "Fait établi - document, archive ou photo contrôlée",
+    s: "Source secondaire - tradition, presse, blog, OT",
+    h: "Hypothèse plausible - pas encore prouvée",
+    av: "À vérifier - cité ailleurs, pas contrôlé sur pièce",
+  };
+  $$(".tag").forEach((el) => {
+    const cls = [...el.classList].find((c) => c.startsWith("tag-") && c !== "tag");
+    const key = (cls || "").replace("tag-", "");
+    if (TIPS[key]) el.setAttribute("data-tip", TIPS[key]);
+  });
+
+  /* Filter chips - hide titles, images, blocks without matching proof tags */
+  const article = $(".article");
+
+  const clearProofFilter = () => {
+    document.body.classList.remove("is-filtering", "filter-f", "filter-s", "filter-h", "filter-av");
+    $$(".is-proof-dim").forEach((el) => el.classList.remove("is-proof-dim"));
+    $$(".tag.is-proof-match").forEach((el) => el.classList.remove("is-proof-match"));
+    $$("[data-filter]").forEach((b) => b.classList.remove("is-on"));
+  };
+
+  const headingRank = (el) => {
+    if (!el || !/^H[23]$/.test(el.tagName)) return 99;
+    return Number(el.tagName[1]);
+  };
+
+  const applyProofFilter = (key) => {
+    clearProofFilter();
+    if (!key || !article) return;
+
+    document.body.classList.add("is-filtering", `filter-${key}`);
+    $$("[data-filter]").forEach((b) =>
+      b.classList.toggle("is-on", b.dataset.filter === key)
+    );
+
+    const tagSel = `.tag-${key}`;
+    $$(".tag").forEach((t) => {
+      if (t.classList.contains(`tag-${key}`)) t.classList.add("is-proof-match");
+    });
+
+    const nodes = [...article.children].filter(
+      (n) => !n.classList.contains("mobile-explore")
+    );
+    const keep = nodes.map(() => false);
+    const hasTag = (el) => !!(el && el.querySelector?.(tagSel));
+
+    for (let i = 0; i < nodes.length; i++) {
+      const el = nodes[i];
+      if (el.classList.contains("tag-legend")) {
+        keep[i] = true;
+        continue;
+      }
+      if (hasTag(el)) keep[i] = true;
+    }
+
+    // Media kept when its caption (next tagged block) matches
+    for (let i = 0; i < nodes.length; i++) {
+      const el = nodes[i];
+      const isMedia =
+        el.classList.contains("figure-wrap") ||
+        el.classList.contains("compare") ||
+        el.classList.contains("compare-caption");
+      if (!isMedia) continue;
+      for (let j = i + 1; j < Math.min(i + 3, nodes.length); j++) {
+        if (headingRank(nodes[j]) <= 3) break;
+        if (hasTag(nodes[j])) {
+          keep[i] = true;
+          keep[j] = true;
+          break;
+        }
+      }
+    }
+
+    // Caption with tag → keep preceding media
+    for (let i = 1; i < nodes.length; i++) {
+      if (!hasTag(nodes[i])) continue;
+      const prev = nodes[i - 1];
+      if (
+        prev.classList.contains("figure-wrap") ||
+        prev.classList.contains("compare") ||
+        prev.classList.contains("compare-caption")
+      ) {
+        keep[i - 1] = true;
+      }
+    }
+
+    // Source lines travel with the previous kept statement
+    for (let i = 1; i < nodes.length; i++) {
+      if (nodes[i].classList.contains("source-line") && keep[i - 1]) {
+        keep[i] = true;
+      }
+    }
+
+    // Headings: keep only if something below (until next equal/higher heading) is kept
+    for (let i = 0; i < nodes.length; i++) {
+      const r = headingRank(nodes[i]);
+      if (r > 3) continue;
+      let any = false;
+      for (let j = i + 1; j < nodes.length; j++) {
+        if (headingRank(nodes[j]) <= r) break;
+        if (keep[j]) {
+          any = true;
+          break;
+        }
+      }
+      keep[i] = any;
+    }
+
+    // Lone <hr> between hidden blocks → hide
+    for (let i = 0; i < nodes.length; i++) {
+      if (nodes[i].tagName !== "HR") continue;
+      const prevKept = i > 0 && keep[i - 1];
+      const nextKept = i < nodes.length - 1 && keep[i + 1];
+      keep[i] = prevKept && nextKept;
+    }
+
+    nodes.forEach((el, i) => {
+      if (!keep[i]) el.classList.add("is-proof-dim");
+    });
+
+    tocLinks.forEach((a) => {
+      const id = (a.getAttribute("href") || "").slice(1);
+      const target = id ? document.getElementById(id) : null;
+      a.classList.toggle(
+        "is-proof-dim",
+        !!(target && target.classList.contains("is-proof-dim"))
+      );
+    });
+  };
+
+  const setFilter = (key) => applyProofFilter(key);
+  $$("[data-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.filter;
+      const on = btn.classList.contains("is-on");
+      setFilter(on ? null : key);
+    });
+  });
+
+  /* Cross-references */
+  const XREF_TARGETS = {
+    deglane: "#henri-deglane-1855-1931-larchitecte",
+    salis: "#rodolphe-salis-1851-1897-et-le-chat-noir",
+    "marie-louise": "#marie-louise-un-prénom-de-maison-pas-un-état-civil",
+    audy: "#la-famille-audy-et-le-nom-caroline",
+    naintre: "#lachat-du-7-novembre-1890-vigne-à-naintré",
+    parcelle: "#la-parcelle",
+  };
+
+  const flash = (el) => {
+    if (!el) return;
+    el.classList.remove("is-flash");
+    void el.offsetWidth;
+    el.classList.add("is-flash");
+  };
+
+  const goXref = (key) => {
+    const sel = XREF_TARGETS[key];
+    const el = sel ? $(sel) : null;
+    $$("[data-xref-chip]").forEach((b) => b.classList.toggle("is-on", b.dataset.xrefChip === key));
+    ["salis", "deglane", "marie-louise", "audy", "naintre", "parcelle"].forEach((k) => {
+      document.body.classList.toggle(`xref-${k}`, k === key);
+    });
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      flash(el);
+      $$(".xref-hit").forEach((n) => n.classList.remove("xref-hit"));
+      $$(`.xref[data-xref="${key}"]`).forEach((n) => {
+        n.classList.add("xref-hit");
+        flash(n);
+      });
+    }
+  };
+
+  $$("[data-xref-chip]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.xrefChip;
+      if (btn.classList.contains("is-on")) {
+        btn.classList.remove("is-on");
+        document.body.classList.remove(`xref-${key}`);
+        return;
+      }
+      goXref(key);
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".xref");
+    if (!btn) return;
+    e.preventDefault();
+    goXref(btn.dataset.xref);
+  });
+
+  /* Lightbox */
+  const lb = $(".lightbox");
+  const lbImg = $(".lightbox img");
+  const lbCap = $(".lightbox-cap");
+  const openLb = (src, cap) => {
+    if (!lb || !lbImg) return;
+    lbImg.src = src;
+    if (lbCap) lbCap.textContent = cap || "";
+    lb.classList.add("is-open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+  const closeLb = () => {
+    lb?.classList.remove("is-open");
+    lb?.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+  /* Lightbox — delegated so restored article HTML still works */
+  const articleRoot = $(".article");
+  articleRoot?.addEventListener("click", (e) => {
+    const img = e.target.closest(".figure-wrap img, .article > p > img");
+    if (!img || img.closest(".compare")) return;
+    const cap =
+      img.closest(".figure-wrap")?.nextElementSibling?.textContent?.trim() ||
+      img.alt ||
+      "";
+    openLb(img.src, cap);
+  });
+  lb?.addEventListener("click", (e) => {
+    if (e.target === lb || e.target.classList.contains("lightbox-close")) closeLb();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLb();
+  });
+
+  /* Compare sliders (touch + mouse) — rebindable after article restore.
+     WeakSet (not data-*) so IDB/localStorage restores never skip rebinding. */
+  const compareBound = new WeakSet();
+  const bindCompare = (root = document) => {
+    $$(".compare", root).forEach((box) => {
+      box.removeAttribute("data-compare-bound");
+      if (compareBound.has(box)) return;
+      const top = $(".compare-top", box);
+      const handle = $(".compare-handle", box);
+      if (!top || !handle) return;
+      compareBound.add(box);
+      let dragging = false;
+      let activePointer = null;
+      const setPos = (clientX) => {
+        const rect = box.getBoundingClientRect();
+        if (!rect.width) return;
+        let x = ((clientX - rect.left) / rect.width) * 100;
+        x = Math.max(2, Math.min(98, x));
+        const clip = `inset(0 ${100 - x}% 0 0)`;
+        top.style.clipPath = clip;
+        top.style.webkitClipPath = clip;
+        handle.style.left = `${x}%`;
+      };
+      const move = (e) => {
+        if (!dragging) return;
+        if (activePointer != null && e.pointerId != null && e.pointerId !== activePointer) return;
+        setPos(e.clientX);
+      };
+      const end = (e) => {
+        if (activePointer != null && e?.pointerId != null && e.pointerId !== activePointer) return;
+        dragging = false;
+        activePointer = null;
+        window.removeEventListener("pointermove", move);
+        window.removeEventListener("pointerup", end);
+        window.removeEventListener("pointercancel", end);
+        try {
+          if (e?.pointerId != null) box.releasePointerCapture?.(e.pointerId);
+        } catch (_) {
+          /* ignore */
+        }
+      };
+      const start = (e) => {
+        if (e.button != null && e.button !== 0) return;
+        dragging = true;
+        activePointer = e.pointerId ?? null;
+        try {
+          if (activePointer != null) box.setPointerCapture(activePointer);
+        } catch (_) {
+          /* ignore */
+        }
+        window.addEventListener("pointermove", move, { passive: true });
+        window.addEventListener("pointerup", end);
+        window.addEventListener("pointercancel", end);
+        setPos(e.clientX);
+        e.preventDefault();
+      };
+      box.addEventListener("pointerdown", start, { passive: false });
+      // Click anywhere on the strip also jumps the divider (discoverability)
+      box.addEventListener(
+        "keydown",
+        (e) => {
+          if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+          const cur = parseFloat(handle.style.left) || 50;
+          setPos(
+            box.getBoundingClientRect().left +
+              ((e.key === "ArrowLeft" ? cur - 5 : cur + 5) / 100) *
+                box.getBoundingClientRect().width,
+          );
+          e.preventDefault();
+        },
+        { passive: false },
+      );
+      if (!box.hasAttribute("tabindex")) box.tabIndex = 0;
+    });
+  };
+  bindCompare();
+  document.addEventListener("villa:article-restored", () => bindCompare(articleRoot || document));
+})();
+
+</script>
+<!-- villa-history-editor -->
+<script>/* History tracks: incremental saves; soft paragraph/sentence highlights (site formatting) */
+(() => {
+  const DB_NAME = "villa-caroline-history";
+  const DB_VER = 1;
+  const STORE = "tracks";
+  const META = "meta";
+  const API_BASE = "http://127.0.0.1:8765";
+
+  const openDb = () =>
+    new Promise((resolve, reject) => {
+      const req = indexedDB.open(DB_NAME, DB_VER);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains(STORE)) {
+          db.createObjectStore(STORE, { keyPath: "id" }).createIndex("createdAt", "createdAt");
+        }
+        if (!db.objectStoreNames.contains(META)) {
+          db.createObjectStore(META, { keyPath: "key" });
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+
+  const idbGetAll = async () => {
+    const db = await openDb();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readonly");
+      const r = tx.objectStore(STORE).getAll();
+      r.onsuccess = () => resolve(r.result || []);
+      r.onerror = () => reject(r.error);
+    });
+  };
+
+  const idbPut = async (track) => {
+    const db = await openDb();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, "readwrite");
+      tx.objectStore(STORE).put(track);
+      tx.oncomplete = () => resolve(track);
+      tx.onerror = () => reject(tx.error);
+    });
+  };
+
+  const idbMetaGet = async (key) => {
+    const db = await openDb();
+    return new Promise((resolve, reject) => {
+      const r = db.transaction(META, "readonly").objectStore(META).get(key);
+      r.onsuccess = () => resolve(r.result?.value);
+      r.onerror = () => reject(r.error);
+    });
+  };
+
+  const idbMetaSet = async (key, value) => {
+    const db = await openDb();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(META, "readwrite");
+      tx.objectStore(META).put({ key, value });
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+    });
+  };
+
+  const esc = (s) =>
+    String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+
+  const norm = (t) =>
+    String(t || "")
+      .replace(/\u00a0/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+
+  const lcsOps = (a, b) => {
+    const n = a.length;
+    const m = b.length;
+    const dp = Array.from({ length: n + 1 }, () => new Uint32Array(m + 1));
+    for (let i = n - 1; i >= 0; i--) {
+      for (let j = m - 1; j >= 0; j--) {
+        dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }
+    }
+    const ops = [];
+    let i = 0;
+    let j = 0;
+    while (i < n && j < m) {
+      if (a[i] === b[j]) {
+        ops.push({ op: "eq", ai: i, bi: j, text: a[i] });
+        i++;
+        j++;
+      } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+        ops.push({ op: "del", ai: i, text: a[i++] });
+      } else {
+        ops.push({ op: "ins", bi: j, text: b[j++] });
+      }
+    }
+    while (i < n) ops.push({ op: "del", ai: i, text: a[i++] });
+    while (j < m) ops.push({ op: "ins", bi: j, text: b[j++] });
+    return ops;
+  };
+
+  const splitSentences = (text) => {
+    const t = String(text || "").trim();
+    if (!t) return [];
+    // Keep separators attached to previous sentence
+    const parts = t.split(/(?<=[.!?…])\s+(?=[A-ZÀÂÄÉÈÊËÏÎÔÙÛÜÇ«"0-9])/);
+    return parts.map((p) => p.trim()).filter(Boolean);
+  };
+
+  /**
+   * One paragraph only (the new text). Unchanged sentences: light tint.
+   * New/changed sentences: stronger green. Dropped sentences: one compact red line above.
+   */
+  const sentenceDiffHtml = (oldText, newText) => {
+    const a = splitSentences(oldText);
+    const b = splitSentences(newText);
+    if (!b.length) {
+      return `<span class="hist-sent hist-sent-del">${esc(oldText)}</span>`;
+    }
+    if (!a.length) {
+      return `<span class="hist-sent hist-sent-ins">${esc(newText)}</span>`;
+    }
+    const ops = lcsOps(a, b);
+    const removed = [];
+    const body = [];
+    for (let i = 0; i < ops.length; i++) {
+      const op = ops[i];
+      const next = ops[i + 1];
+      if (op.op === "eq") {
+        body.push(`<span class="hist-sent hist-sent-same">${esc(op.text)}</span> `);
+      } else if (op.op === "del" && next && next.op === "ins") {
+        // Replaced sentence → show only the new one (green), skip duplicating old
+        body.push(`<span class="hist-sent hist-sent-ins">${esc(next.text)}</span> `);
+        i++;
+      } else if (op.op === "del") {
+        removed.push(op.text);
+      } else {
+        body.push(`<span class="hist-sent hist-sent-ins">${esc(op.text)}</span> `);
+      }
+    }
+    let html = body.join("").trim();
+    if (removed.length) {
+      html =
+        `<span class="hist-sent hist-sent-del hist-sent-removed">${esc(removed.join(" "))}</span> ` +
+        html;
+    }
+    return html;
+  };
+
+  const wrapBlock = (el, kind, innerHtml) => {
+    const tag = (el?.tagName || "P").toLowerCase();
+    const cls = ["hist-block", `hist-block-${kind}`];
+    if (el?.className) cls.push(el.className);
+    return `<${tag} class="${esc(cls.join(" "))}">${innerHtml}</${tag}>`;
+  };
+
+  const cloneKeep = (el) => el.outerHTML;
+
+  /**
+   * Formatted article: unchanged blocks keep site HTML;
+   * changed paragraphs get soft full-block wash (+ sentence wash inside replaces).
+   */
+  const proseDiffHtml = (beforeHtml, afterHtml) => {
+    const parse = (html) => {
+      const d = document.createElement("div");
+      d.innerHTML = html || "";
+      return [...d.children];
+    };
+    const before = parse(beforeHtml);
+    const after = parse(afterHtml);
+    if (!before.length && after.length) return afterHtml || "";
+    if (before.length && !after.length) {
+      return before.map((el) => wrapBlock(el, "del", el.innerHTML)).join("\n");
+    }
+
+    const aKeys = before.map((el) => norm(el.innerText));
+    const bKeys = after.map((el) => norm(el.innerText));
+    const ops = lcsOps(aKeys, bKeys);
+    const out = [];
+
+    for (let i = 0; i < ops.length; i++) {
+      const op = ops[i];
+      const next = ops[i + 1];
+      if (op.op === "eq") {
+        out.push(cloneKeep(after[op.bi]));
+      } else if (op.op === "del" && next && next.op === "ins") {
+        const oldEl = before[op.ai];
+        const newEl = after[next.bi];
+        const oldT = oldEl?.innerText || op.text;
+        const newT = newEl?.innerText || next.text;
+        const tag = (newEl?.tagName || "P").toUpperCase();
+        const rich =
+          /^(H[1-6]|TABLE|UL|OL|DIV|FIGURE|DETAILS|SECTION)$/.test(tag) ||
+          /figure-wrap|compare|tag-legend|mobile-explore/i.test(newEl?.className || "");
+        // One copy only: the current (after) block, softly marked.
+        // Short prose can get sentence-level tint; tables/media = whole-block green wash.
+        if (rich || newT.length > 400) {
+          out.push(wrapBlock(newEl, "ins", newEl.innerHTML));
+        } else {
+          out.push(wrapBlock(newEl, "changed", sentenceDiffHtml(oldT, newT)));
+        }
+        i++;
+      } else if (op.op === "del") {
+        // Removed with no replacement — show once, compact
+        const el = before[op.ai];
+        out.push(wrapBlock(el, "del", el.innerHTML));
+      } else if (op.op === "ins") {
+        const el = after[op.bi];
+        out.push(wrapBlock(el, "ins", el.innerHTML));
+      }
+    }
+    return out.join("\n");
+  };
+
+  /** Last resort if only plain hunks (should be rare). */
+  const proseFromHunks = (hunks) => {
+    const parts = [];
+    let dels = [];
+    let inss = [];
+    const flush = () => {
+      if (!dels.length && !inss.length) return;
+      const oldT = dels.join(" ").trim();
+      const newT = inss.join(" ").trim();
+      if (oldT && newT) {
+        parts.push(`<p class="hist-block hist-block-changed">${sentenceDiffHtml(oldT, newT)}</p>`);
+      } else if (oldT) {
+        parts.push(`<p class="hist-block hist-block-del">${esc(oldT)}</p>`);
+      } else if (newT) {
+        parts.push(`<p class="hist-block hist-block-ins">${esc(newT)}</p>`);
+      }
+      dels = [];
+      inss = [];
+    };
+    (hunks || []).forEach((h) => {
+      if (h.op === "eq") {
+        flush();
+      } else if (h.op === "del") {
+        dels.push(h.text);
+      } else if (h.op === "ins") {
+        inss.push(h.text);
+      }
+    });
+    flush();
+    return parts.join("\n");
+  };
+
+  const renderTrackProse = (track) => {
+    if (track?.beforeHtml && track?.snapshotHtml) {
+      return proseDiffHtml(track.beforeHtml, track.snapshotHtml);
+    }
+    if (track?.snapshotHtml && !track?.beforeHtml) return track.snapshotHtml;
+    if (track?.hunks?.length) return proseFromHunks(track.hunks);
+    return track?.snapshotHtml || "";
+  };
+
+  const diffIncremental = (oldText, newText) => {
+    const a = String(oldText || "").replace(/\r\n/g, "\n").split("\n");
+    const b = String(newText || "").replace(/\r\n/g, "\n").split("\n");
+    const ops = lcsOps(a, b);
+    const hunks = [];
+    const stats = { delete: 0, insert: 0 };
+    ops.forEach((o) => {
+      if (o.op === "del") {
+        stats.delete++;
+        hunks.push({ op: "del", text: o.text });
+      } else if (o.op === "ins") {
+        stats.insert++;
+        hunks.push({ op: "ins", text: o.text });
+      }
+    });
+    return { hunks, stats, empty: stats.delete === 0 && stats.insert === 0 };
+  };
+
+  const uid = () => {
+    const d = new Date();
+    const p = (n) => String(n).padStart(2, "0");
+    return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}-${Math.random().toString(36).slice(2, 7)}`;
+  };
+
+  const articlePlain = (articleEl) => {
+    if (!articleEl) return "";
+    return articleEl.innerText.replace(/\u00a0/g, " ").replace(/\r\n/g, "\n").trimEnd() + "\n";
+  };
+
+  const probeApi = async () => {
+    try {
+      const r = await fetch(`${API_BASE}/api/ping`, { method: "GET" });
+      return r.ok;
+    } catch {
+      return false;
+    }
+  };
+
+  const pushApi = async (payload) => {
+    const r = await fetch(`${API_BASE}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (!r.ok) throw new Error(await r.text());
+    return r.json();
+  };
+
+  const listTracks = async () => {
+    const local = await idbGetAll();
+    local.sort((a, b) => (a.createdAt || "").localeCompare(b.createdAt || ""));
+    return local;
+  };
+
+  const createTrack = async ({ label, oldText, newText, snapshotHtml, beforeHtml, source }) => {
+    const { hunks, stats, empty } = diffIncremental(oldText, newText);
+    if (empty) return { ok: false, reason: "no-change" };
+    const prev = await idbMetaGet("headId");
+    const track = {
+      id: uid(),
+      createdAt: new Date().toISOString(),
+      label: (label || "Correction").trim(),
+      parentId: prev || null,
+      source: source || "browser",
+      stats,
+      hunks,
+      beforeHtml: beforeHtml || null,
+      snapshotHtml: snapshotHtml || null,
+    };
+    await idbPut(track);
+    await idbMetaSet("headId", track.id);
+    await idbMetaSet("headPlain", newText);
+    await idbMetaSet("headHtml", snapshotHtml || null);
+    if (snapshotHtml) {
+      try {
+        localStorage.setItem("villa-caroline-head-html-v3", snapshotHtml);
+      } catch (_) {
+        /* quota / private mode */
+      }
+    }
+    let api = null;
+    if (await probeApi()) {
+      try {
+        api = await pushApi({ track, plain: newText, html: snapshotHtml, beforeHtml });
+      } catch (e) {
+        api = { ok: false, error: String(e.message || e) };
+      }
+    }
+    return { ok: true, track, api };
+  };
+
+  const ensureSeed = async (seedTrack) => {
+    if (!seedTrack?.id) return;
+    const all = await idbGetAll();
+    const existing = all.find((t) => t.id === seedTrack.id);
+    if (existing) {
+      // Force-upgrade seed HTML when rebuild improved snapshots
+      if (
+        seedTrack.snapshotHtml &&
+        (!existing.snapshotHtml ||
+          !existing.beforeHtml ||
+          (seedTrack.beforeHtml && existing.beforeHtml !== seedTrack.beforeHtml))
+      ) {
+        await idbPut({ ...existing, ...seedTrack });
+      }
+      return;
+    }
+    await idbPut(seedTrack);
+    const head = await idbMetaGet("headId");
+    if (!head) {
+      await idbMetaSet("headId", seedTrack.id);
+      if (seedTrack.headPlain) await idbMetaSet("headPlain", seedTrack.headPlain);
+    }
+  };
+
+  window.VillaHistory = {
+    articlePlain,
+    diffIncremental,
+    proseDiffHtml,
+    proseFromHunks,
+    renderTrackProse,
+    listTracks,
+    createTrack,
+    ensureSeed,
+    idbMetaGet,
+    idbMetaSet,
+    probeApi,
+    API_BASE,
+  };
+})();
+</script>
+<script>/* Review/edit monography → Corriger / Enregistrer updates live article (+ disk via API) */
+(() => {
+  if (!document.body.classList.contains("mono-page")) return;
+  const H = window.VillaHistory;
+  if (!H) return;
+
+  const article = document.querySelector(".article");
+  const navInner = document.querySelector(".site-nav-inner");
+  if (!article || !navInner) return;
+
+  // bump when shipped article chrome/widgets change (avoids stale IDB wiping fixes)
+  const HEAD_VER = "v6";
+  const LS_HEAD = `villa-caroline-head-html-${HEAD_VER}`;
+  const IDB_HEAD = `headHtml-${HEAD_VER}`;
+  const IDB_PLAIN = `headPlain-${HEAD_VER}`;
+  let editing = false;
+  let snapshotBefore = "";
+  let htmlBefore = "";
+
+  const readLsHead = () => {
+    try {
+      return localStorage.getItem(LS_HEAD) || null;
+    } catch (_) {
+      return null;
+    }
+  };
+
+  const writeLsHead = (html) => {
+    try {
+      if (html) localStorage.setItem(LS_HEAD, html);
+    } catch (_) {
+      /* quota / private mode */
+    }
+  };
+
+  const scrubRuntimeAttrs = (html) =>
+    (html || "")
+      .replace(/\sdata-compare-bound="[^"]*"/gi, "")
+      .replace(/\sdata-compare-bound(?=[\s>])/gi, "");
+
+  const applyArticleHtml = (html) => {
+    if (!html) return false;
+    article.innerHTML = scrubRuntimeAttrs(html);
+    document.dispatchEvent(new CustomEvent("villa:article-restored"));
+    return true;
+  };
+
+  const persistHead = async (html, plain) => {
+    if (!html) return;
+    const clean = scrubRuntimeAttrs(html);
+    writeLsHead(clean);
+    await H.idbMetaSet(IDB_HEAD, clean);
+    if (plain != null) await H.idbMetaSet(IDB_PLAIN, plain);
+  };
+
+  /** Browser head → `_history/current-article.html` + patched indexes (API), else download. */
+  const pushToDisk = async (html) => {
+    const body = scrubRuntimeAttrs(html || article.innerHTML);
+    if (!body) return { ok: false, reason: "empty" };
+    await persistHead(body, H.articlePlain(article));
+    if (!(await H.probeApi())) return { ok: false, reason: "no-api" };
+    const r = await fetch(`${H.API_BASE}/api/current`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ html: body }),
+    });
+    if (!r.ok) throw new Error(await r.text());
+    return { ok: true, via: "api", ...(await r.json()) };
+  };
+
+  /** Restore last saved monography so tab switches don’t wipe edits. */
+  const restoreCurrent = async () => {
+    // Prefer versioned head only — do not fall back to pre-v4 IDB/tracks
+    // (those snapshots can drop widget markup / leave compare unbound).
+    let html = readLsHead() || (await H.idbMetaGet(IDB_HEAD));
+    if (!html && (await H.probeApi())) {
+      try {
+        const r = await fetch(`${H.API_BASE}/api/current`);
+        if (r.ok) {
+          const data = await r.json();
+          html = data.html || null;
+        }
+      } catch (_) {
+        /* ignore */
+      }
+    }
+    if (html) {
+      applyArticleHtml(html);
+      await persistHead(html);
+      // Auto-écrase le disque dès que l’API locale tourne
+      try {
+        await pushToDisk(html);
+      } catch (_) {
+        /* ignore */
+      }
+    }
+  };
+
+  const bar = document.createElement("div");
+  bar.className = "edit-bar";
+  bar.innerHTML = `
+    <button type="button" class="edit-btn" data-edit-action="toggle">Corriger</button>
+    <button type="button" class="edit-btn edit-save" data-edit-action="save" hidden>Enregistrer</button>
+    <button type="button" class="edit-btn edit-cancel" data-edit-action="cancel" hidden>Annuler</button>
+    <span class="edit-status" aria-live="polite"></span>
+  `;
+  navInner.appendChild(bar);
+
+  const status = bar.querySelector(".edit-status");
+  const btnToggle = bar.querySelector('[data-edit-action="toggle"]');
+  const btnSave = bar.querySelector('[data-edit-action="save"]');
+  const btnCancel = bar.querySelector('[data-edit-action="cancel"]');
+
+  const setStatus = (msg, ok) => {
+    status.textContent = msg || "";
+    status.classList.toggle("is-ok", !!ok);
+    status.classList.toggle("is-err", ok === false);
+  };
+
+  const setEditing = (on) => {
+    editing = on;
+    document.body.classList.toggle("is-editing", on);
+    article.contentEditable = on ? "true" : "false";
+    article.setAttribute("spellcheck", on ? "true" : "false");
+    btnToggle.hidden = on;
+    btnSave.hidden = !on;
+    btnCancel.hidden = !on;
+    if (on) article.focus({ preventScroll: true });
+    else setStatus("");
+  };
+
+  btnToggle.addEventListener("click", async () => {
+    snapshotBefore = H.articlePlain(article);
+    htmlBefore = article.innerHTML;
+    await H.idbMetaSet("draftBasePlain", snapshotBefore);
+    setEditing(true);
+  });
+
+  btnCancel.addEventListener("click", () => {
+    article.innerHTML = htmlBefore;
+    document.dispatchEvent(new CustomEvent("villa:article-restored"));
+    setEditing(false);
+  });
+
+  btnSave.addEventListener("click", async () => {
+    const plain = H.articlePlain(article);
+    const htmlSnap = article.innerHTML;
+    btnSave.disabled = true;
+    try {
+      const { empty } = H.diffIncremental(snapshotBefore, plain);
+      if (empty) {
+        setStatus("Aucun changement.", false);
+        btnSave.disabled = false;
+        return;
+      }
+      await persistHead(htmlSnap, plain);
+      let diskOk = false;
+      try {
+        const disk = await pushToDisk(htmlSnap);
+        diskOk = !!disk?.ok;
+      } catch (_) {
+        diskOk = false;
+      }
+      snapshotBefore = plain;
+      htmlBefore = htmlSnap;
+      setEditing(false);
+      setStatus(
+        diskOk ? "Enregistré (monographie + disque)." : "Enregistré sur la monographie.",
+        true,
+      );
+    } catch (e) {
+      setStatus(String(e.message || e), false);
+    } finally {
+      btnSave.disabled = false;
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!editing) return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+      e.preventDefault();
+      btnSave.click();
+    }
+    if (e.key === "Escape") btnCancel.click();
+  });
+
+  // Sync warm restore (no flash of canon HTML), then reconcile IDB/API.
+  const warm = readLsHead();
+  if (warm) applyArticleHtml(warm);
+  restoreCurrent();
+})();
+</script>
 </body>
 </html>
