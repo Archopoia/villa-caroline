@@ -29,7 +29,7 @@ Urbanisme, Risques et Travaux s’ouvrent par un encadré « ce que l’histoire
 - **[H]** une hypothèse. On dit à partir de quoi on la forme.
 - **[ÀV]** une lecture incertaine, ou une pièce encore à ouvrir.
 
-Une graphie douteuse reste douteuse. On n’invente pas un volume, une case, une distance, une URL ou une citation. Les acquéreurs de mars 2026 restent non nommés. On ne publie pas de coordonnées privées. On ne contacte personne.
+Une graphie douteuse reste douteuse. On n’invente pas un volume, une case, une distance, une URL ou une citation. La mutation de mars 2026 se traite comme un fait de sol (date, parcelles, surfaces), sans fiche de personne. On ne publie pas de coordonnées privées. On ne contacte personne.
 
 La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré. « Art déco » ne vient pas du plan local d’urbanisme.
 

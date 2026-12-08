@@ -179,7 +179,7 @@ flowchart TB
   click AB8990 "parcelles.html#surfaces"
   click Cron "#cron"
   click AB88 "parcelles.html#surfaces"
-  click V2026 "#acquereurs-2026"
+  click V2026 "#vente-mars-2026"
   click Herit "#fabrice-audy"
   click Salis "salis.html#ailleurs"
 </pre>
@@ -207,7 +207,7 @@ flowchart TB
       <div class="tree-scroll">
         <div class="own">
           <ul>
-            <li><div class="node sale"><span class="who"><a href="#acquereurs-2026">Acquéreurs du 17 mars 2026</a></span><span class="meta">7 parcelles AB</span></div>
+            <li><div class="node sale"><span class="who"><a href="#vente-mars-2026">Vente du 17 mars 2026</a></span><span class="meta">7 parcelles AB</span></div>
               <ul>
                 <li><div class="node open"><span class="who"><a href="#fabrice-audy">Héritiers de Raymond</a>, 1996-2026</span></div>
                   <ul>
@@ -244,9 +244,10 @@ flowchart TB
 
     <h2 id="audy-fiches">La famille Audy</h2>
 
-    <section class="fiche" id="acquereurs-2026">
-      <h3>Les acquéreurs du 17 mars 2026</h3>
-      <p><strong>Relation à la maison.</strong> Ils tiennent les sept parcelles actuelles : AB 73, 87, 88, 89, 90, 236 et 237, soit 2 685 m². Les demandes de valeurs foncières ne publient pas les noms ; ce site non plus. L’acte n’a pas été lu. <span class="tag tag-f">[F]</span> pour la vente, <span class="tag tag-av">[ÀV]</span> pour l’acte. <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">Donnée DVF</a>.</p>
+    <section class="fiche" id="vente-mars-2026">
+      <span id="acquereurs-2026" hidden></span>
+      <h3>17 mars 2026</h3>
+      <p>Les sept parcelles actuelles — AB 73, 87, 88, 89, 90, 236 et 237 — changent de main ce jour-là, pour 2 685 m² au total. <span class="tag tag-f">[F]</span> <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">Demandes de valeurs foncières</a>.</p>
       <p class="person-links"><a href="histoire.html#vente-2026">Dans le récit</a> · <a href="parcelles.html#surfaces">Les contenances</a></p>
     </section>
 
@@ -1079,7 +1080,7 @@ flowchart TB
       links: [
         { href: "parcelles.html#surfaces", label: "Surfaces 2026" },
         { href: "parcelles.html#concordance", label: "Concordance" },
-        { href: "#acquereurs-2026", label: "Vente 2026" }
+        { href: "#vente-mars-2026", label: "Vente 2026" }
       ]
     },
     AB87: {
@@ -1108,7 +1109,7 @@ flowchart TB
       links: [
         { href: "parcelles.html#surfaces", label: "Surfaces" },
         { href: "https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB", label: "DVF AB" },
-        { href: "#acquereurs-2026", label: "Acquéreurs 2026" }
+        { href: "#vente-mars-2026", label: "Vente 2026" }
       ]
     },
     AB237: {
@@ -1118,7 +1119,7 @@ flowchart TB
       links: [
         { href: "parcelles.html#surfaces", label: "Surfaces" },
         { href: "architecture.html", label: "Architecture" },
-        { href: "#acquereurs-2026", label: "Acquéreurs 2026" }
+        { href: "#vente-mars-2026", label: "Vente 2026" }
       ]
     },
     Aubron: {
@@ -1180,10 +1181,10 @@ flowchart TB
     },
     V2026: {
       title: "Vente 17 mars 2026",
-      blurb: "Sept parcelles, 2 685 m². Noms non publiés (DVF).",
+      blurb: "Sept parcelles, 2 685 m². Terminus public du sol Audy.",
       related: ["AB236", "AB237", "AB87", "AB73", "AB8990", "AB88", "Herit"],
       links: [
-        { href: "#acquereurs-2026", label: "Fiche" },
+        { href: "#vente-mars-2026", label: "Note" },
         { href: "histoire.html#vente-2026", label: "Récit" },
         { href: "parcelles.html#surfaces", label: "Contenances" }
       ]
