@@ -56,11 +56,27 @@
     </header>
 
     <h2 id="arbre">Arbre du bien — forks, réunion, scission</h2>
-    <p>Haut = ancien. Losanges = <strong>réunion</strong> ou <strong>scission</strong>. Flèches latérales = jardins qui <strong>greffent</strong>. Pointillés = déduction / trou. Clic sur un nom → fiche. <span class="tag tag-f">[F]</span> · <span class="tag tag-s">[S]</span> AB 86→236/237 · <span class="tag tag-av">[ÀV]</span> quel lot porte la villa.</p>
-    <p class="tree-legend" aria-hidden="true"><span class="leg leg-lot">personne / lot</span><span class="leg leg-case">case</span><span class="leg leg-parc">parcelle</span><span class="leg leg-join">réunion / scission / greffe</span><span class="leg leg-out">hors chaîne</span></p>
+    <p>Haut = ancien. Losanges = <strong>réunion</strong> / <strong>scission</strong>. Flèches latérales = jardins greffés. Pointillés = trou. Molette = zoom · glisser = déplacer · clic court = fiche.</p>
+    <ul class="tree-legend" aria-label="Légende de l’arbre">
+      <li><span class="leg leg-lot">Personne / lot</span></li>
+      <li><span class="leg leg-case">Case matrice</span></li>
+      <li><span class="leg leg-parc">Parcelle AB</span></li>
+      <li><span class="leg leg-join">Réunion · scission · greffe</span></li>
+      <li><span class="leg leg-open">Ouvert / à vérifier</span></li>
+      <li><span class="leg leg-out">Hors chaîne villa</span></li>
+    </ul>
 
-    <div class="mermaid-wrap" role="img" aria-label="Graphe de transmission des lots et parcelles avec propriétaires">
+    <div class="tree-viewport" id="arbre-viewport">
+      <div class="tree-toolbar" role="group" aria-label="Navigation de l’arbre">
+        <button type="button" class="tree-btn" data-tree-zoom="in" aria-label="Zoom avant">+</button>
+        <button type="button" class="tree-btn" data-tree-zoom="out" aria-label="Zoom arrière">−</button>
+        <button type="button" class="tree-btn" data-tree-zoom="reset">Recadrer</button>
+        <span class="tree-hint">Molette · glisser</span>
+      </div>
+      <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant.">
+        <div class="mermaid-wrap">
 <pre class="mermaid">
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Source Sans 3, Segoe UI, sans-serif","fontSize":"16px","lineColor":"#5a6560","primaryTextColor":"#1c2420"}}}%%
 flowchart TB
   Bodin["veuve Bodin · 1832<br/>A 285 maison+cour"]
   BodinJ["Bodin Joseph · 1838–1869<br/>A 285, 286, 288"]
@@ -122,12 +138,12 @@ flowchart TB
   AB88 --> V2026
   Herit -.-> V2026
 
-  classDef person fill:#f7f6f3,stroke:#8a968c,color:#1c2420
-  classDef case fill:#eef3f8,stroke:#2a5a8a,color:#1c2420
-  classDef parc fill:#eef6f0,stroke:#1f6b45,color:#1c2420
-  classDef join fill:#f8f1e4,stroke:#9a6b12,color:#1c2420
-  classDef open fill:#f6f4ee,stroke:#6b6f6c,stroke-dasharray:4 3,color:#1c2420
-  classDef out fill:#f0f0f0,stroke:#6b6f6c,stroke-dasharray:4 3,color:#5a6560
+  classDef person fill:#e8e4dc,stroke:#5a6560,color:#1c2420,stroke-width:1px
+  classDef case fill:#c9dbef,stroke:#1a4f6e,color:#102030,stroke-width:1px
+  classDef parc fill:#c5e0cc,stroke:#1f6b45,color:#102818,stroke-width:1px
+  classDef join fill:#efd2a8,stroke:#7a5510,color:#2a1c08,stroke-width:1px
+  classDef open fill:#efe6d4,stroke:#6b6f6c,stroke-dasharray:5 4,color:#1c2420,stroke-width:1px
+  classDef out fill:#e2e2e2,stroke:#6b6f6c,stroke-dasharray:5 4,color:#4a524e,stroke-width:1px
 
   class Bodin,BodinJ,Lag,Schwab,Blot,Carry,Bertin,Huault,Cher,Len,Audy,Aubron,Garcia,Cron,Herit person
   class Bach,Pouv case
@@ -155,6 +171,8 @@ flowchart TB
   click Herit "#fabrice-audy"
   click Salis "#rodolphe-salis"
 </pre>
+        </div>
+      </div>
     </div>
     <p class="tree-note">Hors graphe : cases hypothèques Salis ≠ polygones · <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a> · voisin AB 143 · <a href="parcelles.html">Parcelles</a> · <a href="salis.html">question Salis</a>.</p>
 
@@ -719,11 +737,141 @@ flowchart TB
 <script src="assets/site.js"></script>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+
   mermaid.initialize({
-    startOnLoad: true,
-    theme: "neutral",
+    startOnLoad: false,
+    theme: "base",
     securityLevel: "loose",
-    flowchart: { htmlLabels: true, curve: "basis", nodeSpacing: 28, rankSpacing: 36 }
+    flowchart: { htmlLabels: true, curve: "basis", nodeSpacing: 32, rankSpacing: 40 }
+  });
+
+  const stage = document.getElementById("arbre-stage");
+  const viewport = document.getElementById("arbre-viewport");
+  if (!stage || !viewport) throw new Error("arbre viewport missing");
+
+  await mermaid.run({ nodes: stage.querySelectorAll(".mermaid") });
+
+  const wrap = stage.querySelector(".mermaid-wrap");
+  const svg = stage.querySelector("svg");
+  if (!wrap || !svg) throw new Error("mermaid svg missing");
+
+  svg.style.maxWidth = "none";
+  svg.removeAttribute("height");
+  svg.setAttribute("role", "img");
+
+  let scale = 1;
+  let tx = 0;
+  let ty = 0;
+  const minZ = 0.45;
+  const maxZ = 3.2;
+
+  function apply() {
+    wrap.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+  }
+
+  function zoomAt(factor, cx, cy) {
+    const next = Math.min(maxZ, Math.max(minZ, scale * factor));
+    const k = next / scale;
+    tx = cx - (cx - tx) * k;
+    ty = cy - (cy - ty) * k;
+    scale = next;
+    apply();
+  }
+
+  function fit() {
+    const vb = svg.viewBox && svg.viewBox.baseVal;
+    const gw = vb && vb.width ? vb.width : svg.getBBox().width;
+    const gh = vb && vb.height ? vb.height : svg.getBBox().height;
+    const pad = 24;
+    const sw = Math.max(120, stage.clientWidth - pad * 2);
+    const sh = Math.max(120, stage.clientHeight - pad * 2);
+    scale = Math.min(sw / gw, sh / gh, 1.15);
+    scale = Math.max(minZ, Math.min(maxZ, scale));
+    tx = (stage.clientWidth - gw * scale) / 2;
+    ty = Math.max(12, (stage.clientHeight - gh * scale) / 2);
+    apply();
+  }
+
+  wrap.style.transformOrigin = "0 0";
+  fit();
+
+  stage.addEventListener(
+    "wheel",
+    (e) => {
+      e.preventDefault();
+      const r = stage.getBoundingClientRect();
+      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+      zoomAt(factor, e.clientX - r.left, e.clientY - r.top);
+    },
+    { passive: false }
+  );
+
+  let dragging = false;
+  let moved = false;
+  let sx = 0;
+  let sy = 0;
+  let ox = 0;
+  let oy = 0;
+
+  stage.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    dragging = true;
+    moved = false;
+    sx = e.clientX;
+    sy = e.clientY;
+    ox = tx;
+    oy = ty;
+    stage.setPointerCapture(e.pointerId);
+    stage.classList.add("is-dragging");
+  });
+
+  stage.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - sx;
+    const dy = e.clientY - sy;
+    if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+    tx = ox + dx;
+    ty = oy + dy;
+    apply();
+  });
+
+  function endDrag(e) {
+    if (!dragging) return;
+    dragging = false;
+    stage.classList.remove("is-dragging");
+    try {
+      stage.releasePointerCapture(e.pointerId);
+    } catch (_) {}
+  }
+
+  stage.addEventListener("pointerup", endDrag);
+  stage.addEventListener("pointercancel", endDrag);
+
+  // Ignore mermaid click navigation if the gesture was a drag.
+  stage.addEventListener(
+    "click",
+    (e) => {
+      if (!moved) return;
+      e.preventDefault();
+      e.stopPropagation();
+    },
+    true
+  );
+
+  viewport.querySelectorAll("[data-tree-zoom]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const act = btn.getAttribute("data-tree-zoom");
+      if (act === "reset") {
+        fit();
+        return;
+      }
+      const r = stage.getBoundingClientRect();
+      zoomAt(act === "in" ? 1.2 : 1 / 1.2, r.width / 2, r.height / 2);
+    });
+  });
+
+  window.addEventListener("resize", () => {
+    fit();
   });
 </script>
 </body>
