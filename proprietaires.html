@@ -56,7 +56,7 @@
     </header>
 
     <h2 id="arbre">Arbre du bien — forks, réunion, scission</h2>
-    <p>Haut = ancien. Losanges = <strong>réunion</strong> / <strong>scission</strong>. Flèches latérales = jardins greffés. Pointillés = trou. Survol = liens croisés · molette = zoom · glisser = déplacer · clic court = détail.</p>
+    <p>Haut = ancien. Losanges = <strong>réunion</strong> / <strong>scission</strong>. Flèches latérales = jardins greffés. Pointillés = trou. Survol = renvois · <strong>Figer</strong> sur le panneau pour le garder · molette = zoom · glisser = déplacer · clic = détail.</p>
     <ul class="tree-legend" aria-label="Légende de l’arbre">
       <li><span class="leg leg-lot">Personne / lot</span></li>
       <li><span class="leg leg-case">Case matrice</span></li>
@@ -185,6 +185,12 @@ flowchart TB
 </pre>
         </div>
         <aside class="tree-xref" id="arbre-xref" hidden aria-live="polite">
+          <div class="tree-xref-lockbar">
+            <button type="button" class="tree-xref-lock" id="arbre-xref-lock" aria-pressed="false">
+              Figer ce renvoi
+            </button>
+            <p class="tree-xref-lockhint" id="arbre-xref-lockhint">Survol = aperçu · clic ici = figer</p>
+          </div>
           <p class="tree-xref-kicker">Renvois</p>
           <p class="tree-xref-title"></p>
           <p class="tree-xref-blurb"></p>
@@ -1268,6 +1274,8 @@ flowchart TB
   const xrefChips = xref.querySelector(".tree-xref-chips");
   const xrefLinks = xref.querySelector(".tree-xref-links");
   const xrefList = xref.querySelector(".tree-xref-list");
+  const xrefLockBtn = document.getElementById("arbre-xref-lock");
+  const xrefLockHint = document.getElementById("arbre-xref-lockhint");
 
   const nodeEls = [...svg.querySelectorAll("g.node")];
   const edgeEls = [...svg.querySelectorAll("g.edgePath, g.edgePaths > g")];
@@ -1316,18 +1324,44 @@ flowchart TB
 
   let hideTimer = 0;
   let activeKey = null;
+  let xrefLocked = false;
 
-  function clearXref() {
+  function syncLockUi() {
+    xref.classList.toggle("is-locked", xrefLocked);
+    xrefLockBtn.setAttribute("aria-pressed", xrefLocked ? "true" : "false");
+    if (xrefLocked) {
+      xrefLockBtn.textContent = "Libérer";
+      xrefLockHint.textContent = "Figé — le survol ne change plus ce panneau · Échap ou Libérer";
+    } else {
+      xrefLockBtn.textContent = "Figer ce renvoi";
+      xrefLockHint.textContent = "Survol = aperçu · clic ici = figer";
+    }
+  }
+
+  function setXrefLocked(on) {
+    xrefLocked = !!on;
+    syncLockUi();
+    if (!xrefLocked && !xref.matches(":hover") && !stage.matches(":hover")) {
+      // stay visible until leave; only clear if already away
+    }
+  }
+
+  function clearXref(force = false) {
+    if (xrefLocked && !force) return;
+    clearTimeout(hideTimer);
     activeKey = null;
+    xrefLocked = false;
+    syncLockUi();
     stage.classList.remove("is-xrefing");
-    nodeEls.forEach((n) => n.classList.remove("is-xref-hot", "is-xref-dim"));
+    nodeEls.forEach((n) => n.classList.remove("is-xref-hot", "is-xref-dim", "is-xref-pinned"));
     edgePairs.forEach(({ el }) => el.classList.remove("is-xref-hot", "is-xref-dim"));
     xref.hidden = true;
   }
 
-  function showXref(key) {
+  function showXref(key, { fromChip = false } = {}) {
     const meta = NODE[key];
     if (!meta) return;
+    if (xrefLocked && key === activeKey && !fromChip) return;
     activeKey = key;
     const hot = new Set([key, ...(meta.related || [])]);
 
@@ -1335,6 +1369,7 @@ flowchart TB
     nodeByKey.forEach((el, k) => {
       el.classList.toggle("is-xref-hot", hot.has(k));
       el.classList.toggle("is-xref-dim", !hot.has(k));
+      el.classList.toggle("is-xref-pinned", xrefLocked && k === key);
     });
     edgePairs.forEach(({ el, ends }) => {
       const on = !!(
@@ -1362,7 +1397,7 @@ flowchart TB
       b.addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        showXref(k);
+        showXref(k, { fromChip: true });
       });
       xrefChips.appendChild(b);
     });
@@ -1381,18 +1416,34 @@ flowchart TB
       xrefList.appendChild(a);
     });
 
+    syncLockUi();
     xref.hidden = false;
   }
 
   function scheduleHide() {
+    if (xrefLocked) return;
     clearTimeout(hideTimer);
     hideTimer = setTimeout(() => {
+      if (xrefLocked) return;
       if (!xref.matches(":hover")) clearXref();
     }, 220);
   }
 
+  xrefLockBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (!activeKey) return;
+    if (xrefLocked) {
+      clearXref(true);
+      return;
+    }
+    setXrefLocked(true);
+    showXref(activeKey); // refresh pin ring
+  });
+
   // Delegate: foreignObject/span targets still resolve to g.node
   svg.addEventListener("pointerover", (e) => {
+    if (xrefLocked) return;
     if (dragging && moved) return;
     const node = e.target.closest?.("g.node");
     if (!node) return;
@@ -1403,6 +1454,7 @@ flowchart TB
   });
 
   svg.addEventListener("pointerout", (e) => {
+    if (xrefLocked) return;
     const from = e.target.closest?.("g.node");
     if (!from) return;
     const to = e.relatedTarget?.closest?.("g.node");
@@ -1410,10 +1462,34 @@ flowchart TB
     scheduleHide();
   });
 
+  // Click a node while locked: re-pin to that node (don’t let hover steal).
+  svg.addEventListener(
+    "click",
+    (e) => {
+      if (!xrefLocked || moved) return;
+      const node = e.target.closest?.("g.node");
+      if (!node) return;
+      const key = node.dataset.treeKey || keyFromNode(node);
+      if (!key) return;
+      e.preventDefault();
+      e.stopPropagation();
+      showXref(key, { fromChip: true });
+    },
+    true
+  );
+
   xref.addEventListener("pointerenter", () => clearTimeout(hideTimer));
   xref.addEventListener("pointerleave", scheduleHide);
   xref.addEventListener("pointerdown", (e) => e.stopPropagation());
   xref.addEventListener("wheel", (e) => e.stopPropagation(), { passive: true });
+
+  window.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    if (xref.hidden) return;
+    clearXref(true);
+  });
+
+  syncLockUi();
 </script>
 </body>
 </html>
