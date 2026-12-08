@@ -1043,6 +1043,13 @@ body.is-editing .article {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
+a.tree-btn-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
+}
 .tree-hint {
   margin-left: .15rem;
   color: var(--muted);
