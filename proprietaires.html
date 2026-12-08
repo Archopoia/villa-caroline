@@ -73,7 +73,24 @@
         <button type="button" class="tree-btn" data-tree-zoom="reset">Recadrer</button>
         <span class="tree-hint">Molette · glisser</span>
       </div>
-      <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant, survol pour les renvois.">
+      <div class="tree-body">
+        <aside class="tree-xref is-empty" id="arbre-xref" aria-live="polite">
+          <p class="tree-xref-empty">Survolez un nœud</p>
+          <div class="tree-xref-body">
+            <p class="tree-xref-kicker">Renvois</p>
+            <p class="tree-xref-title"></p>
+            <p class="tree-xref-blurb"></p>
+            <div class="tree-xref-rel" hidden>
+              <span class="tree-xref-label">Dans l’arbre</span>
+              <div class="tree-xref-chips"></div>
+            </div>
+            <div class="tree-xref-links" hidden>
+              <span class="tree-xref-label">Sur le site</span>
+              <div class="tree-xref-list"></div>
+            </div>
+          </div>
+        </aside>
+        <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant, survol pour les renvois.">
         <div class="mermaid-wrap">
 <pre class="mermaid">
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Source Sans 3, Segoe UI, sans-serif","fontSize":"18px","lineColor":"#5a6560","primaryTextColor":"#1c2420"}}}%%
@@ -184,19 +201,7 @@ flowchart RL
   click Salis "salis.html#ailleurs"
 </pre>
         </div>
-        <aside class="tree-xref" id="arbre-xref" hidden aria-live="polite">
-          <p class="tree-xref-kicker">Renvois</p>
-          <p class="tree-xref-title"></p>
-          <p class="tree-xref-blurb"></p>
-          <div class="tree-xref-rel" hidden>
-            <span class="tree-xref-label">Dans l’arbre</span>
-            <div class="tree-xref-chips"></div>
-          </div>
-          <div class="tree-xref-links" hidden>
-            <span class="tree-xref-label">Sur le site</span>
-            <div class="tree-xref-list"></div>
-          </div>
-        </aside>
+        </div>
       </div>
     </div>
     <p class="tree-note">Hors graphe : cases hypothèques Salis ≠ polygones · <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a> · voisin AB 143 · <a href="parcelles.html">Parcelles</a> · <a href="salis.html">question Salis</a>.</p>
@@ -1323,7 +1328,13 @@ flowchart RL
     stage.classList.remove("is-xrefing");
     nodeEls.forEach((n) => n.classList.remove("is-xref-hot", "is-xref-dim", "is-xref-pinned"));
     edgePairs.forEach(({ el }) => el.classList.remove("is-xref-hot", "is-xref-dim"));
-    xref.hidden = true;
+    xref.classList.add("is-empty");
+    xrefTitle.textContent = "";
+    xrefBlurb.textContent = "";
+    xrefRel.hidden = true;
+    xrefLinks.hidden = true;
+    xrefChips.replaceChildren();
+    xrefList.replaceChildren();
   }
 
   function showXref(key) {
@@ -1383,14 +1394,14 @@ flowchart RL
       xrefList.appendChild(a);
     });
 
-    xref.hidden = false;
+    xref.classList.remove("is-empty");
   }
 
   function scheduleHide() {
     clearTimeout(hideTimer);
     hideTimer = setTimeout(() => {
       if (!xref.matches(":hover")) clearXref();
-    }, 220);
+    }, 280);
   }
 
   svg.addEventListener("pointerover", (e) => {
