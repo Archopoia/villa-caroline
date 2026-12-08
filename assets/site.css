@@ -1117,19 +1117,28 @@ a.tree-btn-link {
   max-width: none;
   user-select: none;
 }
-.tree-stage .mermaid .node foreignObject,
-.tree-stage .mermaid .node span,
-.tree-stage .mermaid .node div {
-  font-size: 15px !important;
-  line-height: 1.3 !important;
+.tree-stage .mermaid .node foreignObject {
+  overflow: visible;
 }
 .tree-stage .mermaid .node .label,
-.tree-stage .mermaid .node text {
-  font-family: "Source Sans 3", "Segoe UI", sans-serif !important;
-  font-size: 15px !important;
+.tree-stage .mermaid .node foreignObject div,
+.tree-stage .mermaid .node foreignObject span {
+  overflow: visible;
 }
 .tree-stage .mermaid a {
   cursor: pointer;
+}
+/* Era piles: keep cluster chrome quiet so columns read as time, not boxes */
+.tree-stage .mermaid .cluster rect {
+  fill: rgba(28, 36, 32, 0.03) !important;
+  stroke: rgba(90, 101, 96, 0.28) !important;
+  stroke-width: 1px !important;
+  rx: 10px;
+  ry: 10px;
+}
+.tree-stage .mermaid .cluster span,
+.tree-stage .mermaid .cluster .nodeLabel {
+  display: none !important;
 }
 .tree-stage.is-xrefing .node.is-xref-dim {
   opacity: .22;
