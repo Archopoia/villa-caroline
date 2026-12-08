@@ -817,19 +817,27 @@ flowchart TB
   function fit() {
     const sw = Math.max(120, stage.clientWidth);
     const sh = Math.max(120, stage.clientHeight);
-    const pad = 0.06;
-    const stageR = sw / sh;
-    const graphR = base.w / base.h;
-    if (stageR > graphR) {
-      vh = base.h * (1 + pad * 2);
-      vw = vh * stageR;
-      vx = base.x + base.w / 2 - vw / 2;
-      vy = base.y - base.h * pad;
-    } else {
-      vw = base.w * (1 + pad * 2);
-      vh = vw / stageR;
-      vx = base.x - base.w * pad;
-      vy = base.y + base.h / 2 - vh / 2;
+    const pad = 0.03;
+    // Width-first so a tall TB graph isn’t a postage stamp.
+    vw = base.w * (1 + pad * 2);
+    vh = vw * (sh / sw);
+    vx = base.x - base.w * pad;
+    vy = base.y + base.h * 0.28 - vh / 2; // bias slightly toward the forks
+    // Enforce readable node size (~52 CSS px for a ~70u label box).
+    const nodeSvgH = 70;
+    const minNodePx = 52;
+    const curPx = nodeSvgH * (sh / vh);
+    if (curPx < minNodePx) {
+      const targetVh = (nodeSvgH / minNodePx) * sh;
+      const cx = 0.5;
+      const cy = 0.42;
+      const px = vx + cx * vw;
+      const py = vy + cy * vh;
+      const k = vh / targetVh;
+      vw /= k;
+      vh = targetVh;
+      vx = px - cx * vw;
+      vy = py - cy * vh;
     }
     applyView();
   }
