@@ -199,6 +199,11 @@ a:hover { color: var(--accent); }
   font-size: .7rem;
   font-weight: 700;
 }
+.toc-links {
+  display: flex;
+  flex-direction: column;
+  gap: .05rem;
+}
 .toc a {
   display: block;
   color: var(--muted);
@@ -208,21 +213,23 @@ a:hover { color: var(--accent); }
   margin-left: 0;
   transition: color .15s ease, border-color .15s ease, background .15s ease;
 }
+.toc a.toc-child {
+  padding-left: 1.35rem;
+  font-size: .92em;
+  font-weight: 500;
+  color: #6a746e;
+}
 .toc a:hover { color: var(--ink); border-left-color: #a7b7ab; }
 .toc a.is-active {
   color: var(--accent);
   border-left-color: var(--accent);
   background: var(--accent-soft);
 }
-
-/* Explore rail — sommaire above, cross-links below */
-.explore-sep {
-  border: 0;
-  border-top: 1px solid var(--line);
-  margin: 1rem 0 1rem;
+.toc a.toc-child.is-active {
+  border-left-color: transparent;
+  background: transparent;
+  font-weight: 700;
 }
-.explore-block { margin: 0 0 1.1rem; }
-.explore-block:last-child { margin-bottom: 0; }
 .chip-row { display: flex; flex-wrap: wrap; gap: .35rem; }
 .chip {
   appearance: none;
