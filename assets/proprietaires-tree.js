@@ -199,6 +199,7 @@
     btn.addEventListener("click", function () {
       pinned = pinned === n.id ? null : n.id;
       show(n.id, null);
+      placeDetail();
     });
     nodesEl.appendChild(btn);
     n.el = btn;
@@ -254,8 +255,10 @@
     }
     NODES.forEach(function (n) {
       var hot = !!(current && hotNodes[n.id]);
+      var out = !!filter && !inFilter(n.id) && !hot;
       n.el.classList.toggle("is-hot", hot);
-      n.el.classList.toggle("is-dim", (!!current && !hot) || (!!filter && !inFilter(n.id) && !hot));
+      n.el.classList.toggle("is-out", out);
+      n.el.classList.toggle("is-dim", (!!current && !hot) || out);
       n.el.classList.toggle("is-pin", pinned === n.id);
       n.el.setAttribute("aria-pressed", pinned === n.id ? "true" : "false");
     });
@@ -286,6 +289,7 @@
       btn.addEventListener("click", function () {
         pinned = other(e, id);
         show(other(e, id), null);
+        placeDetail();
       });
       var p = document.createElement("p");
       p.textContent = e.source;
@@ -310,7 +314,7 @@
     currentEdge = null;
     kicker.textContent = "Les liens";
     title.textContent = "Choisissez un nom";
-    blurb.textContent = "Le survol, le clic ou la tabulation ouvre la source de chaque lien. Échap retire l’épingle.";
+    blurb.textContent = "Touchez ou survolez un nom. Un second toucher, ou Échap, retire l’épingle.";
     ties.replaceChildren();
     fiche.hidden = true;
     paint();
@@ -329,25 +333,100 @@
       history.replaceState(null, "", url);
       pinned = null;
       clearDetail();
+      placeDetail();
       paint();
     });
   });
 
   function applyScale() {
+    var parent = zoomEl.parentElement;
+    if (!parent) return;
     zoomEl.style.transform = "scale(" + scale + ")";
-    zoomEl.parentElement.style.width = (W * scale) + "px";
-    zoomEl.parentElement.style.height = (H * scale) + "px";
+    parent.style.width = (W * scale) + "px";
+    parent.style.height = (H * scale) + "px";
   }
-  var avail = stage.clientWidth - 2;
-  if (avail > 80 && avail < W) {
-    scale = Math.round((avail / W) * 100) / 100;
+  function fitScale() {
+    var avail = stage.clientWidth - 2;
+    if (avail > 80 && avail < W) {
+      scale = Math.round((avail / W) * 100) / 100;
+    } else {
+      scale = 1;
+    }
+  }
+  function placeDetail() {
+    if (!root.classList.contains("is-linear") || !toolbar) return;
+    if (pinned && byId[pinned] && byId[pinned].el.isConnected) {
+      byId[pinned].el.after(detail);
+      detail.scrollIntoView({ block: "nearest" });
+    } else {
+      toolbar.after(detail);
+    }
   }
   var sizer = document.createElement("div");
   sizer.className = "rel-sizer";
   zoomEl.parentNode.insertBefore(sizer, zoomEl);
   sizer.appendChild(zoomEl);
   sizer.style.position = "relative";
+  fitScale();
   applyScale();
+
+  var stageWrap = stage.parentElement;
+  var toolbar = stageWrap.querySelector(".rel-toolbar");
+  var list = null;
+  var groups = {};
+  var linear = false;
+  var phoneQ = window.matchMedia("(max-width: 800px)");
+
+  function ensureList() {
+    if (list) return;
+    list = document.createElement("div");
+    list.className = "rel-list";
+    [
+      ["lieu", "Châtellerault"],
+      ["paris", "Paris"],
+      ["art", "Le décor"],
+      ["famille", "La famille"],
+      ["cercle", "La chaîne et le cercle"]
+    ].forEach(function (pair) {
+      var sec = document.createElement("section");
+      sec.className = "rel-group";
+      var h = document.createElement("h4");
+      h.textContent = pair[1];
+      var box = document.createElement("div");
+      box.className = "rel-group-nodes";
+      sec.appendChild(h);
+      sec.appendChild(box);
+      groups[pair[0]] = box;
+      list.appendChild(sec);
+    });
+    toolbar.after(list);
+  }
+
+  function applyLayout() {
+    var want = phoneQ.matches;
+    if (want === linear && list) return;
+    linear = want;
+    root.classList.toggle("is-linear", linear);
+    if (linear) {
+      ensureList();
+      toolbar.after(detail);
+      detail.after(list);
+      NODES.forEach(function (n) {
+        n.el.style.left = "";
+        n.el.style.top = "";
+        if (groups[n.cluster]) groups[n.cluster].appendChild(n.el);
+      });
+    } else if (list) {
+      stageWrap.after(detail);
+      NODES.forEach(function (n) {
+        n.el.style.left = n.x + "px";
+        n.el.style.top = n.y + "px";
+        nodesEl.appendChild(n.el);
+      });
+    }
+  }
+  applyLayout();
+  phoneQ.addEventListener("change", applyLayout);
 
   document.querySelectorAll("[data-rel-zoom]").forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -363,6 +442,7 @@
     if (e.key === "Escape") {
       pinned = null;
       clearDetail();
+      placeDetail();
     }
   });
   stage.addEventListener("keydown", function (e) {

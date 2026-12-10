@@ -15,6 +15,34 @@
   onScroll();
   backTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
+  /* Sticky nav height, so in-page links clear it. Tabs scroll, with the current one in view. */
+  const siteNav = $(".site-nav");
+  const tabNav = $(".site-tabs");
+  const syncNav = () => {
+    if (siteNav) {
+      document.documentElement.style.setProperty("--nav-h", `${siteNav.offsetHeight}px`);
+    }
+    if (!tabNav) return;
+    const max = tabNav.scrollWidth - tabNav.clientWidth;
+    const overflows = max > 8;
+    tabNav.classList.toggle("can-scroll", overflows);
+    tabNav.classList.toggle("is-fit", !overflows);
+    tabNav.classList.toggle("is-start", overflows && tabNav.scrollLeft <= 4);
+    tabNav.classList.toggle("is-end", overflows && tabNav.scrollLeft >= max - 4);
+    tabNav.classList.toggle("is-mid", overflows && tabNav.scrollLeft > 4 && tabNav.scrollLeft < max - 4);
+  };
+  if (tabNav) {
+    const active = tabNav.querySelector(".is-active, [aria-current='page']");
+    if (active) {
+      const left = active.offsetLeft - (tabNav.clientWidth - active.offsetWidth) / 2;
+      tabNav.scrollLeft = Math.max(0, left);
+    }
+    tabNav.addEventListener("scroll", syncNav, { passive: true });
+  }
+  syncNav();
+  window.addEventListener("resize", syncNav, { passive: true });
+  document.fonts?.ready.then(syncNav);
+
   /* TOC: collapsible on phone, always open on desktop */
   const tocBox = $(".toc-box");
   const syncTocOpen = () => {
