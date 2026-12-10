@@ -1,10 +1,14 @@
+# Correction du 10 décembre 2026
+
+La chaîne du n° 285 n’est pas celle de la villa. A 285 est la petite maison du serrurier. La villa est A 286 : Babin (1831), Rey ou Roy née Élisabeth Babin, Rodolphe Bachellier comptable à Paris (case 298, 1885-86), trou 1897-1900, Pouyaume (1900). La case 298 est une origine, pas une destination. Le plan ci-dessous reste celui du 2 décembre pour l’ordre des onglets ; toute phrase qui fait du 285 la maison, ou de Salis le bâtisseur prouvé, est retirée.
+
 # Plan de réécriture — 2 décembre 2026
 
 La maison se raconte une seule fois, dans l’ordre du temps. Les autres onglets montrent les personnes, les pièces, le sol et les règles, et renvoient à ce récit. On ne recommence pas la chaîne.
 
 ## Ce qui commande le texte
 
-La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré. La chaîne du n° 285, lue aux matrices, va de la veuve Bodin (1832) à Pouyaume (1900) sans Salis. La transcription 4 Q 1657, volume 1154, numéro 61, reste utile pour l’acte de 1900 et une éventuelle construction.
+La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronologique. L’audit des sources, plus tardif sur quelques lectures, corrige le récit là où il se trompait. L’enquête Salis fixe la conclusion : aucune chaîne prouvée entre la villa et Rodolphe Salis. La vigne de novembre 1890 est à Naintré, au lieu-dit les Viornes. La chaîne de la villa est celle du n° 286. La chaîne du n° 285, de la veuve Bodin à Benjamin Bachelier, est celle de la petite maison voisine. La transcription 4 Q 1657, volume 1154, numéro 61, reste utile pour l’acte de 1900.
 
 ## Corrections tenues partout
 
@@ -17,7 +21,7 @@ La synthèse du 2 décembre donne l’ordre des onze onglets et le fil chronolog
 - En 1898, Périgord est la femme de Gabriel, pas celle de Rodolphe.
 - Les dates du répertoire sont des dates de transcription. Septembre s’écrit 7bre, novembre 9bre. La case 148 porte donc trois acquisitions transcrites vers le 25 avril, le 6 septembre et le 14 novembre 1890. La troisième, 3 300 F, est la vigne de Naintré. L’inscription de droite se lit 579, pas 729.
 - Jacques est né à Paris le 24 août 1886 ou 1887. Le volume de Rodolphe est 97.
-- La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. La distance au plan de prévention des risques, depuis AB 237 et AB 73, reste [ÀV].
+- Le corps de la villa est sur AB 237, au n° 13. Les demandes de valeurs foncières attachent les locaux à AB 236 par l’invariant de l’ancien AB 86. La distance au plan de prévention des risques, depuis AB 237 et AB 73, reste [ÀV].
 
 ## Les onze pages
 

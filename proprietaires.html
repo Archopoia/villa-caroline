@@ -36,7 +36,7 @@
     <header class="page-head">
       <p class="kicker">Les personnes</p>
       <h1>Propriétaires</h1>
-      <p class="lede">Graphe du bien : branches qui se rejoignent, sol qui se scinde, jardins qui s’ajoutent, avec le propriétaire sur chaque arête. Récit suivi dans <a href="histoire.html">l’histoire</a>. Salis hors chaîne.</p>
+      <p class="lede">Deux branches se rejoignent chez Pouyaume en 1900. L’une est la villa : Babin, puis sa fille, puis Rodolphe Bachellier, comptable à Paris, sur le n°&nbsp;A&nbsp;286. L’autre est la petite maison du serrurier, le n°&nbsp;A&nbsp;285. Salis est hors de l’une et de l’autre. Le récit suivi est dans <a href="histoire.html">l’histoire</a>.</p>
     </header>
 
     <h2 id="arbre">Arbre du bien</h2>
@@ -61,19 +61,21 @@
 <pre class="mermaid">
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Source Sans 3, Segoe UI, sans-serif","fontSize":"16px","lineColor":"#5a6560","primaryTextColor":"#1c2420"}}}%%
 flowchart RL
-  Bodin["veuve Bodin · 1832\nA 285 maison+cour"]
-  BodinJ["Bodin Joseph · 1838–1869\nA 285, 286, 288"]
-  Bach["Bachelier · case 21\nA 285"]
-  Pouv["Pouyaume · case 383\n1900–1903"]
+  Babin["Babin Jean · 1831\nA 286 maison"]
+  Rey["Rey née Babin\ncase 298"]
+  Rodo["Rodolphe Bachellier\ncomptable · 1885-86"]
+  Gap["trou 1897–1900\nÀV"]
+  Bodin["veuve Bodin · 1831\nA 285 · pas la villa"]
+  BodinJ["Bodin Joseph\nA 285"]
+  Bach["Benjamin · case 21\nA 285 · 45 F"]
+  Pouv["Pouyaume · case 383\nreçoit 285 et 286"]
   Lag["Lagrange → Baillet → veuve Baillet"]
   Schwab["Schwab · 1923\nlot maison · 40 000 F"]
 
   Blot["Blot et Mauny · 1875"]
   Carry["veuve Carry → Marie Rose\n→ Naturel / Rimodeau"]
   Bertin["Bertin · 1922\nlot surplus · 5 000 F"]
-  QLot["quel lot = villa ? · ÀV"]
-
-  Merge{{Réunion\n10–11 mars 1924}}
+  Merge{{Réunion\n10–11 mars 1924\nvilla = lot 40 000 F}}
   Huault["Huault et Verdier"]
   Cher["Cherigny / Boucq · 1928"]
   Len["Leniaud et Sarrazin · 1941"]
@@ -84,7 +86,7 @@ flowchart RL
   AB87["AB 87 · 1 095 m²"]
   Scis{{Scission AB 86 · ÀV date}}
   AB236["AB 236 · 216 m²\nlocaux DVF · F"]
-  AB237["AB 237 · 162 m²\nmaison ? · S"]
+  AB237["AB 237 · 162 m²\ncorps de la villa"]
 
   Aubron["Aubron"]
   AB73["AB 73 · 770 m²"]
@@ -98,9 +100,10 @@ flowchart RL
 
   Salis["Salis · Naintré\nvigne + Tour · hors villa"]
 
-  Bodin --> BodinJ --> Bach --> Pouv --> Lag --> Schwab
+  Babin --> Rey --> Rodo --> Gap --> Pouv
+  Bodin --> BodinJ --> Bach --> Pouv
+  Pouv --> Lag --> Schwab
   Blot --> Carry --> Bertin
-  Bertin -.-> QLot
   Schwab --> Merge
   Bertin --> Merge
   Merge --> Huault --> Cher --> Len --> Audy
@@ -128,13 +131,17 @@ flowchart RL
   classDef open fill:#efe6d4,stroke:#6b6f6c,stroke-dasharray:5 4,color:#1c2420,stroke-width:1px
   classDef out fill:#e2e2e2,stroke:#6b6f6c,stroke-dasharray:5 4,color:#4a524e,stroke-width:1px
 
-  class Bodin,BodinJ,Lag,Schwab,Blot,Carry,Bertin,Huault,Cher,Len,Audy,Aubron,Garcia,Cron,Herit person
+  class Babin,Rey,Rodo,Bodin,BodinJ,Lag,Schwab,Blot,Carry,Bertin,Huault,Cher,Len,Audy,Aubron,Garcia,Cron,Herit person
   class Bach,Pouv case
   class AB86,AB87,AB236,AB237,AB73,AB8990,AB88,V2026 parc
   class Merge,Scis,Reno join
-  class QLot open
+  class Gap open
   class Salis out
 
+  click Babin "#jean-babin"
+  click Rey "#elisabeth-babin"
+  click Rodo "#rodolphe-bachellier"
+  click Gap "archives.html#ouvertures-10-decembre"
   click Bodin "#bodin-louis-veuve"
   click BodinJ "#bodin-joseph"
   click Bach "#bachelier-benjamin-robin"
@@ -144,7 +151,6 @@ flowchart RL
   click Blot "#pierre-blot"
   click Carry "#anne-rimodeau"
   click Bertin "#raymond-bertin"
-  click QLot "#raymond-bertin"
   click Merge "histoire.html#reunion"
   click Huault "#paul-huault"
   click Cher "#octave-cherigny"
@@ -207,7 +213,7 @@ flowchart RL
                                   <ul>
                                     <li><div class="node"><span class="who"><a href="#paul-huault">Huault</a> · réunion 1924</span></div>
                                       <ul>
-                                        <li><div class="node"><span class="who">Lot maison → AB 236/237</span><span class="how"><a href="#charles-schwab">Schwab</a> ← … ← <a href="#bodin-louis-veuve">veuve Bodin</a></span></div></li>
+                                        <li><div class="node"><span class="who">Villa, A 286</span><span class="how"><a href="#charles-schwab">Schwab</a> ← … ← <a href="#rodolphe-bachellier">Rodolphe</a> ← <a href="#jean-babin">Babin</a></span></div></li>
                                         <li><div class="node"><span class="who">Lot surplus</span><span class="how"><a href="#raymond-bertin">Bertin</a> ← … ← <a href="#pierre-blot">Blot</a></span></div></li>
                                       </ul>
                                     </li>
@@ -421,14 +427,14 @@ flowchart RL
     <section class="fiche" id="louis-pouyaume">
       <h3>Louis Pouyaume</h3>
       <p>Comptable, célibataire majeur. L’acte de 1951 : Paris, 10, boulevard Bonne-Nouvelle. La case 383 : boulevard Saint-Denis 16. Les deux adresses sont lues ; elles ne coïncident pas. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Vend à Lagrange le 29 mars 1903. Case 383 : entrée 1900 du n° 285 (tiré de la case 21), « Démolie » sortie 1911 → case 298, puis n° 286. Tient le n° 285 de <a href="#bachelier-benjamin-robin">Bachelier Benjamin Robin</a>. <strong>Aucun Salis</strong> sur cette chaîne ni sur ce compte. Absent du 4 Q 44 (vues 47–60) ; Pouyanne Louis, étudiant, est un autre homme. Paris-Hachette 1903 : un Pouyaume vins, Belleville 36 seulement — pas au 10, Bonne-Nouvelle. <span class="tag tag-f">[F]</span></p>
+      <p><strong>Relation à la maison.</strong> Vend à Lagrange le 29 mars 1903. En 1900, sa case 383 reçoit trois articles. Le n°&nbsp;285 à 45&nbsp;francs vient de la case 21, celle du serrurier. Un petit bâtiment du 285, à 60&nbsp;francs, plus tard «&nbsp;Démolie&nbsp;», et la maison du <strong>286</strong>, 375&nbsp;francs, une porte cochère et vingt ouvertures, viennent de la <strong>case 298</strong> — c’est la colonne «&nbsp;tiré de&nbsp;», pas une destination. La villa est ce 286. <span class="tag tag-f">[F]</span> <strong>Aucun Salis</strong> sur ce compte. Absent du 4&nbsp;Q&nbsp;44 (vues 47–60). Pouyanne Louis, étudiant, est un autre homme. Paris-Hachette 1903 : un Pouyaume vins, Belleville 36 seulement. <span class="tag tag-f">[F]</span></p>
     <figure class="preuve">
       <a href="docs/sources/extraits/4P2785-vue17_pouyaume-louis.jpg"><img src="docs/sources/extraits/4P2785-vue17_pouyaume-louis.jpg" alt="Table 4 P 2785 : Pouyaume Louis, case 383"></a>
       <figcaption><q>Pouyaume Louis</q>, case 383, ligne barrée. 4 P 2785, vue 17. <span class="tag tag-f">[F]</span></figcaption>
     </figure>
     <figure class="preuve">
       <a href="docs/sources/extraits/4P2785-vue118_case383.jpg"><img src="docs/sources/extraits/4P2785-vue118_case383.jpg" alt="Case 383 : Pouyaume Louis, A 285 et 286"></a>
-      <figcaption>Case 383. Pouyaume Louis, bd Saint-Denis 16 ; A 285 entrée 1900. 4 P 2785, vue 118. <span class="tag tag-f">[F]</span></figcaption>
+      <figcaption>Case 383. Pouyaume. Le 286 à 375&nbsp;F est tiré de la case 298. Le 285 à 45&nbsp;F est tiré de la case 21. 4&nbsp;P&nbsp;2785, vue 118. <span class="tag tag-f">[F]</span></figcaption>
     </figure>
     <figure class="preuve">
       <a href="docs/sources/extraits/paris-hachette-1903_pouyaume-belleville.png"><img src="docs/sources/extraits/paris-hachette-1903_pouyaume-belleville.png" alt="Paris-Hachette 1903 : Pouyaume vins Belleville"></a>
@@ -440,10 +446,10 @@ flowchart RL
     <section class="fiche" id="bachelier-benjamin-robin">
       <h3>Bachelier Benjamin Robin</h3>
       <p>Serrurier, aux Ormes. Le cadastre écrit « Bachelier Benjamin Robin ». La <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta420f0e051dc56dab/daogrp/0/19">table alphabétique des hypothèques, 4 Q 3, vue 19</a>, donne la même forme sous « Bachellier (Robin) Antoine-Benjamin, serrurier, les Ormes », renvoyé au répertoire volume 16, case 352. <span class="tag tag-f">[F]</span> La case 352 écrit « Bachelier, Antoine-Benjamin, serrurier aux Ormes », « époux de Pauline Robin ». <span class="tag tag-f">[F]</span> L’état civil des Ormes l’appelle le plus souvent Alexandre-Benjamin Bachellier (deux « l ») : né le 17 février 1812, fils de Deny Bachellier, coutelier ; marié le 22 août 1836 à Pauline Adrienne Robin ; encore déclaré serrurier aux Ormes le 11 février 1870. <span class="tag tag-f">[F]</span> Les tables (décennale, hypothèques) disent parfois Antoine là où l’acte dit Alexandre : on garde les deux graphies, pièce par pièce. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Case 21 de la matrice bâtie (4 P 2785, vue 26) : A 285, maison, tiré du folio 1134 non bâti, porté à la case 383 en 1900 — vendeur cadastral immédiat de Pouyaume. Sur le folio 1134, la foncière écrit d’abord Bachelier, puis Benjamin … aux Ormes ; Aubin/Robin y reste ouvert, la case 21 tranche Robin. Entrée après Bodin Joseph en 1869 ; sortie 1900. Pas de Salis. <span class="tag tag-f">[F]</span> La case 352 porte une vente transcrite le 19 mai 18[68?] (vol. 1[46?] n° 11 — lecture du volume encore serrée) et d’autres formalités : l’acte qui ferait l’acquisition auprès de Bodin n’est pas encore lu. <span class="tag tag-av">[ÀV]</span> <a href="archives.html#bachellier-352">Archives</a>.</p>
+      <p><strong>Relation à la maison.</strong> Il n’est pas le bâtisseur de la villa. Sa case 21 (4&nbsp;P&nbsp;2785, vue 26) ne porte que le n°&nbsp;<strong>A&nbsp;285</strong>, maison, revenu 45&nbsp;francs, une à trois ouvertures, porté à la case 383 en 1900. <strong>Pas de n°&nbsp;286.</strong> <span class="tag tag-f">[F]</span> C’est la petite maison voisine, venue des Bodin. La villa est le 286, au compte de son fils. <a href="#rodolphe-bachellier">La fiche</a>. L’acte par lequel il a pris le 285 à Bodin n’est pas lu : la case 352 porte une vente du 19 mai 18[68?], volume encore serré. <span class="tag tag-av">[ÀV]</span> <a href="archives.html#bachellier-352">Archives</a>.</p>
       <p>La belle-mère, Marguerite Bodin, fille de Louis Bodin, épouse Joseph Robin, jardinier, le 25 novembre 1809. <span class="tag tag-f">[F]</span> Que le Joseph Bodin jardinier du n° 285 soit de la même souche reste une hypothèse : aucun acte lu ne le dit. <span class="tag tag-h">[H]</span></p>
-      <p>Flohic, en 2002, écrit autre chose, et ce n’est pas lui. La villa « a été construite pour Rodolphe Bachelier, négociant à Paris, qui ne serait autre que Rodolphe Salis », et la maîtresse s’y appelle « Marie-Louise Bachelier », morte « peu après la construction ». <span class="tag tag-s">[S]</span> <a href="salis.html#flohic">La notice, p. 282</a>. Les matrices, la table des hypothèques et le mariage de 1836 donnent un serrurier aux Ormes, né en 1812, époux de Pauline Adrienne Robin, contribuable du n° 285 jusqu’en 1900. <span class="tag tag-f">[F]</span> Le livre ne cite pas cet homme. « Qui ne serait autre que » est déjà une réserve dans le texte imprimé. L’identification avec Salis est contredite par l’état civil, et par l’inventaire de 1897. <span class="tag tag-f">[F]</span> Le Rodolphe du livre a un homonyme dans la maison : le fils du serrurier, caissier, pas négociant à Paris en 1869. <a href="#rodolphe-bachellier">Sa fiche</a>. Marie-Louise Bachelier n’est pas Pauline Robin. La seule Marie-Louise Bachellier datée n’est pas leur fille. <a href="#marie-louise-bachellier">La sienne</a>.</p>
-      <p>Il meurt aux Ormes le 3 février 1898, veuf, rentier, quatre-vingt-cinq ans. Georges Lagrange, trente-sept ans, arbitre expert, boulevard Saint-Denis à Paris, déclare le décès avec Alexandre Boutier, propriétaire aux Ormes. L’acte les dit neveux : « le premier est le neveu, le second neveu du défunt ». <span class="tag tag-f">[F]</span> <a href="salis.html#bachelier-registres">L’acte</a>. Le n° 285 ne passe pas à Lagrange cette année-là : il sort du compte en 1900, vers Pouyaume. <span class="tag tag-f">[F]</span></p>
+      <p>Flohic, en 2002, ne parle pas de lui. La villa « a été construite pour Rodolphe Bachelier, négociant à Paris, qui ne serait autre que Rodolphe Salis ». <span class="tag tag-s">[S]</span> <a href="salis.html#flohic">La notice</a>. Le Rodolphe de la case 298 est son fils, comptable à Paris, pas un alias de Salis. <span class="tag tag-f">[F]</span> pour la case et pour l’état civil ; <span class="tag tag-s">[S]</span> pour dire que les deux Rodolphe n’en font qu’un. Marie-Louise Bachelier n’est pas Pauline Robin. <a href="#marie-louise-bachellier">L’autre Marie-Louise</a>.</p>
+      <p>Il meurt aux Ormes le 3 février 1898, veuf, rentier, quatre-vingt-cinq ans. Georges Lagrange, son neveu, trente-sept ans, arbitre expert, boulevard Saint-Denis à Paris, déclare le décès avec Alexandre Boutier. <span class="tag tag-f">[F]</span> <a href="salis.html#bachelier-registres">L’acte</a>. Le n°&nbsp;285 ne passe pas à Lagrange cette année-là : il sort en 1900, vers Pouyaume, en même temps que la villa du 286, venue du compte du fils. <span class="tag tag-f">[F]</span></p>
     <figure class="preuve">
       <a href="docs/sources/extraits/4P2785-vue26_case21-A285.jpg"><img src="docs/sources/extraits/4P2785-vue26_case21-A285.jpg" alt="Case 21 : Bachelier Benjamin Robin, A 285 porté à 383"></a>
       <figcaption>Case 21. « Bachelier Benjamin Robin aux Ormes ». A 285 → 383 en 1900. 4 P 2785, vue 26. <span class="tag tag-f">[F]</span></figcaption>
@@ -478,8 +484,12 @@ flowchart RL
     <section class="fiche" id="rodolphe-bachellier">
       <h3>Rodolphe Bachellier</h3>
       <p>Fils d’<a href="#bachelier-benjamin-robin">Alexandre-Benjamin</a> et de Pauline Adrienne Robin. Né aux Ormes le 14 mars 1847, déclaré le lendemain. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta08b4085b5a60ed5a/daogrp/0/143">Acte 9, vue 143</a>. Épouse le 27 janvier 1869, aux Ormes, Antoinette-Élisabeth Renault, née aux Ormes le 25 octobre 1848, fille de Michel Renault, entrepreneur de bâtiments, et de feue Victoire-Clémentine Rabeau. Il est alors « caissier de commerce ». <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeee8c69aae9c638e/daogrp/0/19">Mariage, vues 19-20</a>. Ce n’est pas <a href="#rodolphe-salis">Rodolphe Salis</a>, né à Châtellerault en 1851. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Aucune matrice ne le nomme sur le n° 285. Le contribuable reste son père jusqu’en 1900. <span class="tag tag-f">[F]</span> En janvier 1870 il habite Châtellerault, impasse des Cordeliers, toujours caissier. Leur fille Andrée Clémence Antoinette y naît le 27 janvier et meurt aux Ormes le 10 février, chez le grand-père. <span class="tag tag-f">[F]</span> Il déclare aussi la mort de sa mère, le 3 avril 1870. <span class="tag tag-f">[F]</span> Le recensement des Ormes de 1891 ne le contient pas. <span class="tag tag-f">[F]</span> Le feuillet de la classe 1867, n° 740, le dit « employé de commerce ». <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta2ccec54beb5b09e3/daogrp/0/12">9 R 1 1 5, vue 12</a>.</p>
-      <p>Flohic en fait un « négociant à Paris » identifié à Salis. En 1869 et en 1870 les actes disent caissier, à Châtellerault, pas négociant à Paris. <span class="tag tag-f">[F]</span> Le négociant de la famille, à cette date, est son cousin Victor Bachellier, témoin de la naissance d’Andrée, mort à Châtellerault le 20 janvier 1893, « ancien négociant, président du tribunal de commerce ». <span class="tag tag-f">[F]</span> Un bulletin parisien du 1<sup>er</sup> janvier 1896, page 230, porte « M. Rodolphe Bachellier, négociant » parmi les membres perdus, sans commune. L’identifier au caissier est une hypothèse. <span class="tag tag-h">[H]</span> <a href="salis.html#bachelier-registres">La comparaison</a>.</p>
+      <p><strong>Relation à la maison.</strong> La case 298 de la matrice bâtie le nomme, barré, sous Élisabeth Babin : «&nbsp;Bachelier Rodolphe, comptable à Paris&nbsp;», 1885-86. Le n°&nbsp;286, une maison neuve marquée «&nbsp;C.N.&nbsp;», 375&nbsp;francs, y est porté à la case 383 en 1895. <span class="tag tag-f">[F]</span> Ce n’est pas le n°&nbsp;285 de son père. L’hypothèse, dite comme telle : l’ancienne maison Babin est démolie vers 1891, et la villa est bâtie pour lui. <span class="tag tag-h">[H]</span> <a href="pieces.html#case-298">La case</a>. En 1869 et en 1870 les actes disent encore caissier, à Châtellerault. <span class="tag tag-f">[F]</span> «&nbsp;Comptable à Paris&nbsp;» est le mot de la matrice, vingt ans plus tard. «&nbsp;Négociant&nbsp;», le mot de Flohic, est celui d’un bulletin du 1<sup>er</sup>&nbsp;janvier 1896, «&nbsp;M.&nbsp;Rodolphe Bachellier, négociant&nbsp;», parmi les membres perdus, sans commune. L’identifier au comptable est une hypothèse. <span class="tag tag-h">[H]</span> Il n’est pas Salis. <span class="tag tag-f">[F]</span></p>
+      <p>En janvier 1870 il habite Châtellerault, impasse des Cordeliers. Leur fille Andrée y naît le 27 janvier et meurt aux Ormes le 10 février, chez le grand-père. <span class="tag tag-f">[F]</span> Il déclare la mort de sa mère le 3 avril 1870. <span class="tag tag-f">[F]</span> Le recensement des Ormes de 1891 ne le contient pas : son père y est seul. <span class="tag tag-f">[F]</span> Le feuillet de la classe 1867, n°&nbsp;740, le dit «&nbsp;employé de commerce&nbsp;». <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta2ccec54beb5b09e3/daogrp/0/12">9&nbsp;R&nbsp;1&nbsp;1&nbsp;5, vue 12</a>. Son cousin Victor, témoin en 1870, est l’«&nbsp;ancien négociant&nbsp;» mort à Châtellerault le 20 janvier 1893. Ce n’est pas lui. <span class="tag tag-f">[F]</span></p>
+    <figure class="preuve">
+      <a href="docs/sources/extraits/2026-12-10/view-96-case298-top.png"><img src="docs/sources/extraits/2026-12-10/view-96-case298-top.png" alt="Case 298 : Bachelier Rodolphe, comptable à Paris"></a>
+      <figcaption>Case 298. «&nbsp;Bachelier Rodolphe, comptable à Paris&nbsp;», 1885-86, sous le nom barré de la femme née Babin. <span class="tag tag-f">[F]</span></figcaption>
+    </figure>
     <figure class="preuve">
       <a href="docs/sources/extraits/9E-1869-01-27_mariage_renault-antoinette.jpg"><img src="docs/sources/extraits/9E-1869-01-27_mariage_renault-antoinette.jpg" alt="Mariage de 1869 : Antoinette-Élisabeth Renault"></a>
       <figcaption><q>Renault (Antoinette-Élisabeth) […] née aux Ormes le vingt cinq Octobre mil huit cent quarante huit</q>. <span class="tag tag-f">[F]</span></figcaption>
@@ -503,9 +513,25 @@ flowchart RL
       <p class="person-links"><a href="salis.html#bachelier-registres">Pourquoi ce n’est pas la maîtresse de la notice</a> · <a href="salis.html#legende">Boulanger, 2025</a></p>
     </section>
 
+    <section class="fiche" id="jean-babin">
+      <h3>Jean Babin</h3>
+      <p>Aux Ormes, en 1831. L’état de sections, 4&nbsp;P&nbsp;2781, vue 12, lui donne le n°&nbsp;<strong>A&nbsp;286</strong> : une maison, sept ouvertures, et le jardin du 287. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">La vue</a>. C’est la racine de la villa. Le compte de ses successeurs dans les matrices foncières 4&nbsp;P&nbsp;2782 et 2783 n’a pas été refeuilleté. <span class="tag tag-av">[ÀV]</span></p>
+      <p class="person-links"><a href="histoire.html#a286">Le récit</a> · <a href="parcelles.html#a286">La parcelle</a> · <a href="#elisabeth-babin">Élisabeth, sur la case 298</a></p>
+    </section>
+
+    <section class="fiche" id="elisabeth-babin">
+      <h3>Élisabeth Babin, femme Rey ou Roy</h3>
+      <p>En tête de la case 298, barrée : «&nbsp;Rey [ou Roy] femme née Babin Élisabeth aux Ormes&nbsp;». La table alphabétique, vue 18, range le même nom à cette case. <span class="tag tag-f">[F]</span> pour Babin, pour Élisabeth et pour la case ; <span class="tag tag-av">[ÀV]</span> sur Rey ou Roy. Elle précède Rodolphe Bachellier, 1885-86. On la lit comme l’héritière de Jean Babin. La case ne dit pas «&nbsp;fille de&nbsp;». <span class="tag tag-s">[S]</span> <a href="pieces.html#case-298">La page</a>.</p>
+    <figure class="preuve">
+      <a href="docs/sources/extraits/2026-12-10/view-18-index-crop.png"><img src="docs/sources/extraits/2026-12-10/view-18-index-crop.png" alt="Table : femme née Babin, case 298"></a>
+      <figcaption>Table des propriétaires, vue 18. Femme née Babin, case 298. <span class="tag tag-f">[F]</span></figcaption>
+    </figure>
+      <p class="person-links"><a href="#jean-babin">Jean Babin</a> · <a href="#rodolphe-bachellier">Rodolphe, qui lui succède</a></p>
+    </section>
+
     <section class="fiche" id="bodin-joseph">
       <h3>Bodin Joseph</h3>
-      <p>Jardinier, aux Ormes. <strong>Parcelles.</strong> Folio 535 (4 P 2782, vue 318) : A 285, 286, 288 entrent en 1838 (tirés du f° 93), sortent en 1869 → f° 1134. Maillon de la chaîne de la maison, sans Salis. <span class="tag tag-f">[F]</span> Un éventuel lien de parenté avec Marguerite Bodin, belle-mère de <a href="#bachelier-benjamin-robin">Bachelier</a>, n’est pas établi. <span class="tag tag-h">[H]</span></p>
+      <p>Jardinier, aux Ormes. <strong>Parcelles.</strong> Il tient la petite maison du n°&nbsp;285, pas la villa. Le folio 535 a été lu comme portant aussi le 286 : l’état de 1831 donne ce numéro à <a href="#jean-babin">Jean Babin</a>, et l’on ne le lui reprend pas sans relecture. <span class="tag tag-f">[F]</span> pour le 285 ; <span class="tag tag-av">[ÀV]</span> pour une ligne 286 sur son folio. Un lien avec Marguerite Bodin, belle-mère du serrurier, n’est pas établi. <span class="tag tag-h">[H]</span></p>
     <figure class="preuve">
       <a href="docs/sources/extraits/4P2782-vue318_bodin-joseph.jpg"><img src="docs/sources/extraits/4P2782-vue318_bodin-joseph.jpg" alt="Folio 535 : Bodin Joseph, jardinier aux Ormes"></a>
       <figcaption>Folio 535. « Bodin Joseph, jardinier, aux Ormes ». Sortie 1869. 4 P 2782, vue 318. <span class="tag tag-f">[F]</span></figcaption>
@@ -515,7 +541,7 @@ flowchart RL
 
     <section class="fiche" id="bodin-louis-veuve">
       <h3>Veuve de Louis Bodin</h3>
-      <p><strong>Parcelles (1832).</strong> Tableau 4 P 2781, vue 12 : A 285 maison et cour ; A 286 sol ; A 288 jardin. Folio 93 de la matrice foncière : sortie 1838 → 535. Plus ancien contribuable lu sur le n° 285. Pas de Salis. <span class="tag tag-f">[F]</span></p>
+      <p><strong>Parcelles (1831).</strong> Tableau 4&nbsp;P&nbsp;2781, vue 12 : A&nbsp;285, maison et cour. Le n°&nbsp;286, sur la même page, est la maison de Jean Babin, pas un sol à son nom. <span class="tag tag-f">[F]</span> Folio 93 : sortie 1838 vers 535. Plus ancienne contribuable lue sur le n°&nbsp;285. Pas de Salis, et pas la villa. <span class="tag tag-f">[F]</span></p>
     <figure class="preuve">
       <a href="docs/sources/extraits/4P2781-vue12_A285-bodin.jpg"><img src="docs/sources/extraits/4P2781-vue12_A285-bodin.jpg" alt="Tableau 1832 : A 285 veuve Bodin"></a>
       <figcaption>Section A, n° 285, maison et cour, veuve de Louis Bodin. 4 P 2781, vue 12. <span class="tag tag-f">[F]</span></figcaption>
@@ -573,7 +599,7 @@ flowchart RL
 
     <section class="fiche" id="anne-rimodeau">
       <h3>Anne Rimodeau, veuve de Jules Carry</h3>
-      <p>Achète à Pierre Blot et Caroline Mauny le 19 mars 1875, Me Alexis-Valentin Bailly. Prix payé le 25 juillet 1878. Transcription volume 570, n° 64. Transmet à sa fille Marie Rose. Lot surplus, pas le n° 285 de Pouyaume. <span class="tag tag-f">[F]</span></p>
+      <p>Achète à Pierre Blot et Caroline Mauny le 19 mars 1875, Me Alexis-Valentin Bailly. Prix payé le 25 juillet 1878. Transcription volume 570, n° 64. Transmet à sa fille Marie Rose. C’est le lot surplus, à 5&nbsp;000&nbsp;francs. Ce n’est pas la villa : elle est le lot à 40&nbsp;000&nbsp;francs, le n°&nbsp;A&nbsp;286. <span class="tag tag-f">[F]</span> pour l’acte ; <span class="tag tag-s">[S]</span> pour dire que ce 286 est la maison d’aujourd’hui.</p>
     <figure class="preuve">
       <a href="docs/sources/extraits/1951-vente-leniaud-audy_p8_veuve-carry-achat-blot-mauny-1875.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p8_veuve-carry-achat-blot-mauny-1875.png" alt="Acte de 1951 : veuve Carry achète à Blot et Mauny, 1875"></a>
       <figcaption>Veuve Carry ← Blot et Mauny, 19 mars 1875, vol. 570 n° 64. Acte de 1951, page 8. <span class="tag tag-f">[F]</span></figcaption>
@@ -625,7 +651,7 @@ flowchart RL
     </section>
 
     <h2 id="salis-fiches">La famille Salis</h2>
-    <p>Ces personnes ont un compte au bureau des hypothèques de Châtellerault — le même bureau que celui de la villa. <strong>Aucune pièce lue de la maison ne les nomme.</strong> La chaîne cadastrale du n° 285 (Bodin → … → Pouyaume) non plus. On les fiche pour le bord de l’enquête : Tour et vigne de Naintré (1890), vente familiale de 1898. Le détail est dans <a href="salis.html">la question Salis</a>.</p>
+    <p>Ces personnes ont un compte au bureau des hypothèques de Châtellerault. <strong>Aucune pièce lue de la maison ne les nomme.</strong> Ni le n°&nbsp;286, de Babin à Rodolphe Bachellier puis à Pouyaume, ni le n°&nbsp;285 du serrurier. On les fiche pour le bord de l’enquête : Tour et vigne de Naintré, vente familiale de 1898. Le détail est dans <a href="salis.html">la question Salis</a>.</p>
 
     <section class="fiche" id="julie-contreau">
       <h3>Julie Contreau</h3>
@@ -647,7 +673,7 @@ flowchart RL
       <h3>Rodolphe Maximin Constant Salis</h3>
       <p>Né Châtellerault 29 mai 1851, mort Tour de Naintré 20 mars 1897. Fondateur du Chat Noir. Épouse <a href="#gabrielle-thiennet">Marie-Gabrielle Thiennet</a> le 27 septembre 1881, Paris 18<sup>e</sup>. <span class="tag tag-f">[F]</span> <a href="https://latourdenaintre.fr/le-chateau/rodolphe-salis/">Tour de Naintré</a> ; <span class="tag tag-s">[S]</span> pour le mariage. Table : « directeur du Chat Noir », volume 97, case 148 ; autre ligne « homme de lettres, époux Thiennet ». <span class="tag tag-f">[F]</span></p>
       <p><strong>Biens lus.</strong> Trois acquisitions transcrites en 1890 sur la case 148. La 3<sup>e</sup> (14 novembre, 3 300 F) = vigne au lieu-dit « les Ormes », <em>commune de Naintré</em>, 7 novembre 1890, Me Lasserré. Les deux autres (20 600 F et 19 007 F) : commune non lue — seules pièces qui pourraient encore toucher Les Ormes. Tour de Naintré achetée 1892. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la villa.</strong> Aucun acte lu de la maison ne le cite. La chaîne du n° 285 non plus. Les pages reproduites de l’inventaire MC/RS//1248 ne portent pas la commune des Ormes : les 20 600 et 19 007 F de 1890 sont la Tour et ses terres à Naintré, la vigne est aussi à Naintré. Les pièces 3 à 8 de la cote 17 ne sont pas dans les clichés. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> La tradition orale (Fabrice Audy / office de tourisme) lui attribue encore la construction vers 1890 ; une notice Deglane place « une villa aux Ormes » en 1890 sans le nommer (Léonore ne porte pas cette phrase). <span class="tag tag-s">[S]</span> <span class="tag tag-h">[H]</span> pour une construction sans titre. Flohic, en 2002, le nomme quand même : le commanditaire serait « Rodolphe Bachelier, négociant à Paris, qui ne serait autre que Rodolphe Salis ». Cette phrase ne pèse pas contre l’inventaire. L’homonyme est <a href="#rodolphe-bachellier">le fils du serrurier</a>, né en 1847, caissier, pas lui. <span class="tag tag-s">[S]</span> <span class="tag tag-f">[F]</span> <a href="salis.html#bachelier-registres">La notice</a>.</p>
+      <p><strong>Relation à la villa.</strong> Aucun acte lu de la maison ne le cite. Ni le n°&nbsp;286, où la case 298 nomme <a href="#rodolphe-bachellier">Rodolphe Bachellier</a>, comptable à Paris, ni le n°&nbsp;285 du serrurier. <span class="tag tag-f">[F]</span> Les pages reproduites de l’inventaire MC/RS//1248 ne portent pas la commune des Ormes : les 20&nbsp;600 et 19&nbsp;007&nbsp;francs de 1890 sont la Tour et ses terres à Naintré, et la vigne est «&nbsp;les Viornes&nbsp;», à Naintré. Les pièces 3 à 8 de la cote 17 ne sont pas dans les clichés. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> La tradition orale (Fabrice Audy, 2020 ; France&nbsp;3, 2018) et Flohic, au conditionnel, lui attribuent encore la construction. <span class="tag tag-s">[S]</span> L’identité avec le comptable n’est pas prouvée. <span class="tag tag-f">[F]</span> <a href="salis.html">L’enquête</a>.</p>
     <figure class="preuve">
       <a href="docs/sources/extraits/4Q153-vue53_case148_salis-rodolphe_trois-acquisitions-1890.png"><img src="docs/sources/extraits/4Q153-vue53_case148_salis-rodolphe_trois-acquisitions-1890.png" alt="Case 148 : trois acquisitions de Rodolphe en 1890"></a>
       <figcaption>Case 148. Trois acquisitions transcrites en 1890. 4 Q 153, vue 53. <span class="tag tag-f">[F]</span></figcaption>
@@ -748,7 +774,7 @@ flowchart RL
   </aside>
 </div>
 <footer class="site-foot">
-  <p>Réécrit le 2 décembre 2026, complété le 4 décembre 2026 (Rodolphe Bachellier, fils du serrurier). <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
+  <p>Réécrit le 10 décembre 2026. La villa est le n°&nbsp;A&nbsp;286 ; le serrurier ne tient que le 285. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
@@ -922,8 +948,8 @@ flowchart RL
       ["AB237", "AB236", "AB87", "AB73", "AB8990", "AB88", "Herit"],
       ["Scis", "AB86", "Reno", "Aubron", "Garcia", "Cron"],
       ["Audy", "Len", "Cher", "Huault", "Merge"],
-      ["Schwab", "Lag", "Pouv", "Bach", "BodinJ", "Bodin"],
-      ["Bertin", "Carry", "Blot", "QLot", "Salis"]
+      ["Schwab", "Lag", "Pouv", "Gap", "Rodo", "Rey", "Babin"],
+      ["Bach", "BodinJ", "Bodin", "Bertin", "Carry", "Blot", "Salis"]
     ];
     const colGap = 100; // clear air between column bounding boxes
     const rowGap = 78;
@@ -968,6 +994,10 @@ flowchart RL
     if (labelRoot) labelRoot.replaceChildren();
 
     const EDGES = [
+      ["Babin", "Rey"],
+      ["Rey", "Rodo"],
+      ["Rodo", "Gap", { dashed: true }],
+      ["Gap", "Pouv", { dashed: true }],
       ["Bodin", "BodinJ"],
       ["BodinJ", "Bach"],
       ["Bach", "Pouv"],
@@ -975,7 +1005,6 @@ flowchart RL
       ["Lag", "Schwab"],
       ["Blot", "Carry"],
       ["Carry", "Bertin"],
-      ["Bertin", "QLot", { dashed: true }],
       ["Schwab", "Merge"],
       ["Bertin", "Merge"],
       ["Merge", "Huault"],
@@ -1377,10 +1406,49 @@ flowchart RL
 
   /* --- Hover cross-references --- */
   const NODE = {
+    Babin: {
+      title: "Babin Jean · 1831",
+      blurb: "Maison A 286. Racine de la villa, pas du serrurier.",
+      related: ["Rey", "Rodo", "Pouv"],
+      links: [
+        { href: "#jean-babin", label: "Fiche" },
+        { href: "histoire.html#a286", label: "Récit — A 286" },
+        { href: "parcelles.html#a286", label: "Le sol" }
+      ]
+    },
+    Rey: {
+      title: "Rey, ou Roy, née Babin",
+      blurb: "Case 298, barrée. Élisabeth Babin, aux Ormes. Rey/Roy encore incertain.",
+      related: ["Babin", "Rodo", "Gap"],
+      links: [
+        { href: "#elisabeth-babin", label: "Fiche" },
+        { href: "pieces.html#case-298", label: "Case 298" },
+        { href: "histoire.html#la-maison", label: "Récit" }
+      ]
+    },
+    Rodo: {
+      title: "Rodolphe Bachellier · 1885-86",
+      blurb: "Comptable à Paris. Fils du serrurier. Maison neuve sur A 286, pas Salis.",
+      related: ["Rey", "Gap", "Bach", "Salis"],
+      links: [
+        { href: "#rodolphe-bachellier", label: "Fiche" },
+        { href: "salis.html#reponse", label: "Pourquoi pas Salis" },
+        { href: "pieces.html#case-298", label: "Case 298" }
+      ]
+    },
+    Gap: {
+      title: "Trou 1897–1900",
+      blurb: "Entre la sortie du compte de Rodolphe et l’entrée chez Pouyaume. Acte non lu.",
+      related: ["Rodo", "Pouv"],
+      links: [
+        { href: "archives.html#ouvertures-10-decembre", label: "Ce qu’il faut ouvrir" },
+        { href: "histoire.html#la-maison", label: "Récit" }
+      ]
+    },
     Bodin: {
-      title: "Veuve Bodin · 1832",
-      blurb: "Maison + cour A 285. Racine de la branche « lot maison ».",
-      related: ["BodinJ", "Bach", "Schwab", "Merge"],
+      title: "Veuve Bodin · 1831",
+      blurb: "Petite maison A 285. Ce n’est pas la villa.",
+      related: ["BodinJ", "Bach", "Babin"],
       links: [
         { href: "#bodin-louis-veuve", label: "Fiche" },
         { href: "histoire.html#la-maison", label: "Récit — lot maison" },
@@ -1389,7 +1457,7 @@ flowchart RL
     },
     BodinJ: {
       title: "Bodin Joseph · 1838–1869",
-      blurb: "A 285, 286, 288. Transmet à Bachelier (matrice).",
+      blurb: "Le n° 285, la petite maison. Le 286 de 1831 est à Babin.",
       related: ["Bodin", "Bach", "Pouv"],
       links: [
         { href: "#bodin-joseph", label: "Fiche" },
@@ -1398,8 +1466,8 @@ flowchart RL
       ]
     },
     Bach: {
-      title: "Bachelier · case 21 / A 285",
-      blurb: "Serrurier aux Ormes — pas le Rodolphe de Flohic. Case ≠ parcelle.",
+      title: "Benjamin · case 21 / A 285",
+      blurb: "Serrurier. Petite maison à 45 F. Il ne bâtit pas la villa.",
       related: ["BodinJ", "Pouv", "Salis"],
       links: [
         { href: "#bachelier-benjamin-robin", label: "Fiche" },
@@ -1410,8 +1478,8 @@ flowchart RL
     },
     Pouv: {
       title: "Pouyaume · case 383 · 1900–1903",
-      blurb: "Achète A 285 ; fenêtre ouverte sur la transcription 1903.",
-      related: ["Bach", "Lag", "Schwab"],
+      blurb: "Reçoit le 286 de la case 298 et le 285 de la case 21. Vend en 1903.",
+      related: ["Gap", "Rodo", "Bach", "Lag"],
       links: [
         { href: "#louis-pouyaume", label: "Fiche" },
         { href: "histoire.html#la-maison", label: "Récit" },
@@ -1455,7 +1523,7 @@ flowchart RL
     Carry: {
       title: "Carry → Marie Rose → Naturel / Rimodeau",
       blurb: "Transmission du surplus jusqu’à Bertin.",
-      related: ["Blot", "Bertin", "QLot"],
+      related: ["Blot", "Bertin"],
       links: [
         { href: "#anne-rimodeau", label: "Veuve Carry" },
         { href: "#marie-rose-carry", label: "Marie Rose" },
@@ -1465,23 +1533,12 @@ flowchart RL
     },
     Bertin: {
       title: "Bertin · 1922 · lot surplus",
-      blurb: "5 000 F aux Huault. L’acte ne dit pas clairement quel polygone = villa.",
-      related: ["Carry", "Merge", "Schwab", "QLot"],
+      blurb: "Surplus, 5 000 F. Ce n’est pas la villa : elle est le lot à 40 000 F, A 286.",
+      related: ["Carry", "Merge", "Schwab"],
       links: [
         { href: "#raymond-bertin", label: "Fiche" },
         { href: "histoire.html#surplus", label: "Récit — surplus" },
         { href: "histoire.html#reunion", label: "Réunion 1924" }
-      ]
-    },
-    QLot: {
-      title: "Quel lot = villa ? · ÀV",
-      blurb: "Trou : surplus et maison se rejoignent en 1924 ; le sol antérieur reste à caler.",
-      related: ["Bertin", "Schwab", "Merge", "AB236", "AB237"],
-      links: [
-        { href: "#raymond-bertin", label: "Fiche Bertin" },
-        { href: "histoire.html#deux-lots", label: "Deux lots" },
-        { href: "parcelles.html#arbre-lots", label: "Lots → parcelles" },
-        { href: "a-verifier.html", label: "À vérifier" }
       ]
     },
     Merge: {
@@ -1589,7 +1646,7 @@ flowchart RL
     },
     AB237: {
       title: "AB 237 · 162 m²",
-      blurb: "Maison ? [S]. Pendant de AB 236 après scission.",
+      blurb: "Corps de la villa, au n° 13. Ancien A 286, à caler sur le plan de 1831.",
       related: ["Scis", "AB236", "AB86", "V2026"],
       links: [
         { href: "parcelles.html#surfaces", label: "Surfaces" },

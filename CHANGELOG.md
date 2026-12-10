@@ -1,6 +1,8 @@
 # Conventions du dossier
 
-Réécriture du 2 décembre 2026. Le site est un seul récit, en onze onglets. La chaîne des propriétaires n’est écrite en entier que dans `histoire.html`. Les autres pages renvoient à ce récit, aux fiches et aux pièces.
+Réécriture du 10 décembre 2026. La villa est le n° A 286 du cadastre ancien, pas le n° A 285. A 285 est la petite maison de Benjamin Bachelier, serrurier. La case 298 de la matrice 4 P 2785 est le compte d’où le 286 est tiré (Rey ou Roy née Élisabeth Babin, puis Rodolphe Bachellier, comptable à Paris, 1885-86), pas une destination. La construction nouvelle, imposée en 1895, est lue comme la villa [H]. L’identité avec Rodolphe Salis n’est pas prouvée. L’acquéreur de mars 2026 n’est pas nommé par les demandes de valeurs foncières. Le site reste un seul récit, en onze onglets. La chaîne n’est écrite en entier que dans `histoire.html`.
+
+Réécriture du 2 décembre 2026, corrigée ci-dessus.
 
 ## Onglets
 
@@ -31,13 +33,13 @@ Urbanisme, Risques et Travaux s’ouvrent par un encadré « ce que l’histoire
 
 Une graphie douteuse reste douteuse. On n’invente pas un volume, une case, une distance, une URL ou une citation. La mutation de mars 2026 se traite comme un fait de sol (date, parcelles, surfaces), sans fiche de personne. On ne publie pas de coordonnées privées. On ne contacte personne.
 
-La maison sur AB 237 est une déduction [S] : les demandes de valeurs foncières attachent les bâtiments à AB 236. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré. « Art déco » ne vient pas du plan local d’urbanisme.
+Le corps de la villa est sur AB 237, au n° 13 : la base adresse nationale et le plan cadastral le disent [F]. Les demandes de valeurs foncières attachent les locaux à AB 236 à cause de l’invariant fiscal de l’ancien AB 86 [F] ; le partage porte / cèdre / annexes est [S]. L’unité de 2026 est AB 73, 87, 88, 89, 90, 236 et 237 (2 685 m²). AB 73 fait sept ares soixante-dix centiares (770 m²). L’acte Aubron est du 13 décembre 1958. Le volume de Rodolphe Salis est 97. Les dates du répertoire sont des dates de transcription. 7bre est septembre, 9bre est novembre. La troisième ligne de la case 148, 3 300 francs, transcrite le 14 novembre 1890, est la vigne de Naintré, au lieu-dit les Viornes. « Art déco » ne vient pas du plan local d’urbanisme. Le « Rodolphe Bachelier » de Flohic n’est pas le serrurier : c’est son fils, le comptable de la case 298. « Qui ne serait autre que Salis » reste la réserve du livre.
 
 ## Sources
 
 Les pièces lues sont dans `docs/sources/`. Les extraits montrés à côté des phrases sont dans `docs/sources/extraits/`. Une affirmation qui repose sur une pièce montre l’extrait, la phrase recopiée et la page. On clique l’image pour l’agrandir. Une affirmation qui repose sur une page du web donne l’adresse précise et la phrase citée.
 
-Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne*, ISBN 2-84234-128-7, tome I, p. 276-283, notice « Villa Caroline » p. 282. Inventaire publié, donc [S], sauf citation d’une pièce — il n’y en a pas. Extraits : `docs/sources/extraits/flohic-2002_*`. Le « Rodolphe Bachelier, négociant à Paris » de la notice n’est pas Bachelier Benjamin Robin.
+Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne*, ISBN 2-84234-128-7, tome I, p. 276-283, notice « Villa Caroline » p. 282. Inventaire publié, donc [S]. Extraits : `docs/sources/extraits/flohic-2002_*`. Le « Rodolphe Bachelier, négociant à Paris » de la notice n’est pas Bachelier Benjamin Robin. La case 298, lue le 10 décembre 2026, nomme « Bachelier Rodolphe, comptable à Paris ». Les cultures sont dans `docs/sources/extraits/2026-12-10/`.
 
 L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes, lettres types et tableau des volumes : `archives.html#methodes`. La minute Percevault de 1951 est communicable depuis le 29 juillet 2026.
 
