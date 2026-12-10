@@ -8,7 +8,7 @@ Pièces lues le 2 décembre 2026, page par page, sur les images. Les couches tex
 - *italique* : ajout manuscrit.
 - Les dates et noms sont recopiés tels qu'écrits, avec leurs incohérences.
 
-Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), pages extraites `1951_p02_designation.jpg` et `1951_p08_origine.jpg`, `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), page extraite `1958_p02_designation.jpg`, `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`, `4Q48_vue9.jpg`, `4Q48_vue10.jpg`, `4Q48_vue11.jpg`, `4Q47_vue172.jpg`, `4Q47_vue175.jpg`, `4Q153_vue53.jpg`, `4Q169_vue100.jpg`, `4Q169_vue101.jpg`, `REC1906_vue24.jpg`, `4P2781_vue12.jpg`.
+Fichiers publiés : `1951-07-29_Vente_LENIAUD_a_AUDY.pdf` (15 p.), pages extraites `1951_p02_designation.jpg` et `1951_p08_origine.jpg`, `Vente_CTS_AUBRON_a_AUDY.pdf` (8 p.), page extraite `1958_p02_designation.jpg`, `ANF_2025_04756194.pdf` (3 p.), `Note_servitudes_titres_anterieurs.pdf` (1 p.), `Hypotheque_Salis_1.jpg`, `Hypotheque_Salis_2.png`, `Hypotheque_Salis_table_volumes_cases.png`, `4Q48_vue9.jpg`, `4Q48_vue10.jpg`, `4Q48_vue11.jpg`, `4Q47_vue172.jpg`, `4Q47_vue175.jpg`, `4Q153_vue53.jpg`, `4Q169_vue100.jpg`, `4Q169_vue101.jpg`, `REC1906_vue24.jpg`, `4P2781_vue12.jpg`, `4E46_417_1890-11-07_vente_Beaupoil_Salis_p1.jpg` (+ p2, p3).
 
 ---
 
@@ -167,7 +167,7 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
   - Acte : Me **Couty**, notaire aux Ormes, 17 juin 1920, prix 35 000 F.
   - Transcription : 10 juillet 1920, vol. 1468 n° 66 ; inscription d'office vol. 787 n° 287.
   - « Monsieur BAILLET s'est libéré depuis de son prix d'acquisition. »
-- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **Pouyanne**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». La matrice bâtie des Ormes, 4 P 2785, case 383, porte ce nom.
+- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **Fauyaume**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». C'est la graphie dactylographiée de 1951. La matrice bâtie des Ormes, 4 P 2785, table alphabétique vue 17, écrit **Pouyanne Louis**, case 383 — graphie retenue. Table des hypothèques 4 Q 44, vue 54 : sous le nom Pouyanne, Louis, étudiant, Paris, volume 115, case lue **226** (une première lecture donnait 286). Case non ouverte.
   - Acte : Me Couty, « le vingt neuf mars mil neuf cent trois ». Prix payé comptant.
   - « Une expédition… a été transcrite… volume 1154 n° 61 ».
   - M. Lagrange, « arbitre expert », Paris, rue Thérèse 9, est **décédé aux Ormes le 10 septembre 1919**. Acte de notoriété : Me Couty, 24 septembre 1919.
@@ -269,7 +269,7 @@ Me René **PERCEVAULT**. Timbres « HN 22078 » et « CM 86430 ».
 
 Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives : 12 feuillets. Les clichés ne forment pas une copie continue.
 
-**Clichés sauvés.** Ouverture (23 avril 1897, rue Germain-Pilon n° 7). Cote 17 : pièce 1, adjudication de la Tour, 17 avril 1890, 20 600 F, numéros cadastraux de Naintré ; pièce 2, vente du 7 août 1890, Fontauville et dépendances, 19 007 F ; pièce 9, vigne Beaupoil, 7 novembre 1890, 1 ha 48 a 4 ca, 3 300 F, lieu-dit lu « les Viornes » [ÀV], répertoire « les Ormes », commune de Naintré. **Pièces 3 à 8 de la cote 17 : absentes.** Testament, cote 18, jusqu'à « mépriser absolument » : Gabrielle légataire universelle, « Jean et Sara Salis », Gabriel exclu de la tutelle. Léon Delarue et le 48 rue des Martyrs ne sont pas sur ce cliché [ÀV]. Cote 20 : mariage sans contrat, aucun immeuble au jour de l'union, succession Lancerault. Maison à Saint-Maixent revendue le 8 juin 1884, 12 000 F. Cote 21 : appartement loué, 7 rue Germain-Pilon, 500 F plus 800 F d'accessoires ; la ligne de la boutique est coupée.
+**Clichés sauvés.** Ouverture (23 avril 1897, rue Germain-Pilon n° 7). Cote 17 : pièce 1, adjudication de la Tour, 17 avril 1890, 20 600 F, numéros cadastraux de Naintré ; pièce 2, vente du 7 août 1890, Fontauville et dépendances, 19 007 F ; pièce 9, vigne Beaupoil, 7 novembre 1890, 3 300 F, commune de Naintré. Le cliché de l’inventaire abrège la contenance (lu 1 ha 48 a 4 ca). La minute 4 E 46/417 écrit 1 ha 48 a **34** ca, lieu-dit **les Viornes**. Une lecture du répertoire « les Ormes » était fausse : le n° 676 écrit Viornes. **Pièces 3 à 8 de la cote 17 : absentes.** Testament, cote 18, jusqu'à « mépriser absolument » : Gabrielle légataire universelle, « Jean et Sara Salis », Gabriel exclu de la tutelle. Léon Delarue et le 48 rue des Martyrs ne sont pas sur ce cliché [ÀV]. Cote 20 : mariage sans contrat, aucun immeuble au jour de l'union, succession Lancerault. Maison à Saint-Maixent revendue le 8 juin 1884, 12 000 F. Cote 21 : appartement loué, 7 rue Germain-Pilon, 500 F plus 800 F d'accessoires ; la ligne de la boutique est coupée.
 
 **Pages reproduites.** Elles nomment la Tour, Fontanville, la vigne, Gabrielle, Jean et Sara. Les feuillets 3 à 8 de la cote 17 ne sont pas sur ces clichés.
 
@@ -278,3 +278,20 @@ Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice Fra
 Recoupement hypothèques case 148 : 895/44 = 20 600 F ; 903/49 = 19 007 F ; 906 = 3 300 F.
 
 Extraits publiés : `docs/sources/extraits/salis/1897_inventaire_*.jpg`.
+
+---
+
+## 8. Minute Lasserré — vente Beaupoil → Salis, 7 novembre 1890 (4 E 46/417)
+
+Archives de la Vienne, étude Lasserré (Châtellerault). Trois vues reçues le 4 décembre 2026 : `docs/sources/4E46_417_1890-11-07_vente_Beaupoil_Salis_p{1,2,3}.jpg`. Lecture sur les images.
+
+- Notaire : Me Georges-Victor Lasserré, Châtellerault. Cachet « Me LASSERRE, NOTAIRE / CHATELLERAULT (Vienne) ».
+- Comparant : Alexandre Varoux, propriétaire, à Châtellerault, mandataire des vendeurs (procuration du 1er juillet 1887, minute Lasserré).
+- Vendeurs : Fernand Beaupoil, propriétaire, et Marie-Alexandrine-Laure Pingault, son épouse, demeurant ensemble à Châtellerault.
+- Acquéreur : Rodolphe-Maximin-Constant Salis, « directeur du Chat Noir », Paris, rue Victor-Massé, n° 12, présent et acceptant.
+- Désignation : « Une pièce de terre en vigne sise au lieu dit les Viornes, commune de Naintré ».
+- Contenance : « un hectare quarante huit ares trente quatre centiares ».
+- Prix : « Trois mille Trois Cents francs », dont « Mille Cinq Cents francs » payables en cinq ans, à cinq pour cent l’an, à l’étude Lasserré.
+- Ce n’est pas la villa, ni la commune des Ormes. Le répertoire n° 676 (4 E 46/485, vue 37) écrit déjà « les Viornes ».
+
+Extraits : `docs/sources/extraits/salis/1890-11-07_minute_4E46-417_*.jpg`.

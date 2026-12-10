@@ -1,6 +1,6 @@
 # Correction du 10 décembre 2026
 
-La chaîne du n° 285 n’est pas celle de la villa. A 285 est la petite maison du serrurier. La villa est A 286 : Babin (1831), Rey ou Roy née Élisabeth Babin, Rodolphe Bachellier comptable à Paris (case 298, 1885-86), trou 1897-1900, Pouyaume (1900). La case 298 est une origine, pas une destination. Le plan ci-dessous reste celui du 2 décembre pour l’ordre des onglets ; toute phrase qui fait du 285 la maison, ou de Salis le bâtisseur prouvé, est retirée.
+La chaîne du n° 285 n’est pas celle de la villa. A 285 est la petite maison du serrurier. La villa est A 286 : Babin (1831), Rey ou Roy née Élisabeth Babin, Rodolphe Bachellier comptable à Paris (case 298, 1885-86), trou 1897-1900, Pouyanne (1900). La case 298 est une origine, pas une destination. Le plan ci-dessous reste celui du 2 décembre pour l’ordre des onglets ; toute phrase qui fait du 285 la maison, ou de Salis le bâtisseur prouvé, est retirée.
 
 # Plan de réécriture — 2 décembre 2026
 
