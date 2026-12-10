@@ -1,0 +1,372 @@
+/* Graphe des personnes, des lieux et des goûts. Page Propriétaires. */
+(function () {
+  var NW = 172;
+  var NH = 62;
+  var W = 980;
+  var H = 920;
+
+  var CLUSTER = {
+    famille: "La famille",
+    lieu: "Châtellerault",
+    paris: "Paris",
+    art: "Le décor",
+    cercle: "Le cercle",
+  };
+
+  var NODES = [
+    { id: "ormes", label: "Les Ormes", sub: "14 mars 1847", cluster: "lieu", x: 8, y: 26, href: "#rodolphe-bachellier", blurb: "Rodolphe naît ici, dans la maison de son père. La villa s’élèvera sur le n° A 286, le bien des Babin." },
+    { id: "mineur", label: "Châtellerault", sub: "mineur en 1861", cluster: "lieu", x: 200, y: 26, href: "#rodolphe-bachellier", blurb: "À quatorze ans, Rodolphe est mineur à Châtellerault. C’est la ville de Salis, et celle où Lagrange épousera Juliette Milord." },
+    { id: "territoriale", label: "69e territorial", sub: "1877 · 1878", cluster: "lieu", x: 392, y: 26, href: "#rodolphe-bachellier", blurb: "Sous-lieutenant, puis révoqué au printemps 1878 avec les officiers républicains de Châtellerault." },
+    { id: "confiserie", label: "Confiserie Salis", sub: "rue du Cheval-Blanc", cluster: "lieu", x: 584, y: 26, href: "salis.html", blurb: "Louis Salis, confiseur et limonadier, tient boutique rue du Cheval-Blanc." },
+    { id: "boucher", label: "Bachelier-Rouet", sub: "boucher, voisin", cluster: "lieu", x: 776, y: 26, href: "#rodolphe-bachellier", blurb: "En 1886 la boucherie Bachelier-Rouet s’installe entre la charcuterie Frappier et la confiserie Salis." },
+    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le lien avec la villa est celui du goût, et du pays." },
+    { id: "etienne", label: "Étienne-Marcel", sub: "n° 33, en 1885", cluster: "paris", x: 8, y: 206, href: "#rodolphe-bachellier", blurb: "Le jour du mariage, Rodolphe est négociant, 33, rue Étienne-Marcel." },
+    { id: "qsept", label: "Quatre-Septembre", sub: "n° 17, en 1885", cluster: "paris", x: 200, y: 206, href: "#marie-louise-pouyanne", blurb: "Marie-Louise est négociante, 17, rue du Quatre-Septembre, quand elle épouse Rodolphe." },
+    { id: "paix", label: "Rue de la Paix", sub: "n° 4, les modes", cluster: "paris", x: 392, y: 206, href: "#marie-louise-pouyanne", blurb: "« Pouyanne (Mme), modes », au n° 4, à deux portes de Worth. Elle y meurt. Il y meurt cinq ans plus tard." },
+    { id: "stdenis", label: "Bd Saint-Denis", sub: "n° 16, liquidateur", cluster: "paris", x: 584, y: 206, href: "#georges-lagrange", blurb: "L’étude de Georges Lagrange, liquidateur. Louis Pouyanne y est clerc. C’est de là que la maison revient dans la famille." },
+    { id: "therese", label: "Rue Thérèse", sub: "n° 9, arbitre", cluster: "paris", x: 776, y: 206, href: "#georges-lagrange", blurb: "Arbitre expert, 9, rue Thérèse : c’est l’adresse du propriétaire de 1903 à 1919." },
+    { id: "rabelais", label: "Les vitraux", sub: "Rabelais", cluster: "art", x: 8, y: 306, href: "#marie-louise-pouyanne", blurb: "« Tenez-vous joyeulx », « Beuvez du meilleur » : la Pantagruéline Prognostication, dans la salle à manger." },
+    { id: "voltaire", label: "Le plafond", sub: "Voltaire, l’Amour", cluster: "art", x: 200, y: 306, href: "#marie-louise-pouyanne", blurb: "« Qui que tu sois, voici ton maître. Il l’est, le fut, ou le doit être. »" },
+    { id: "mono", label: "Monogramme B", sub: "la façade", cluster: "art", x: 392, y: 306, href: "#rodolphe-bachellier", blurb: "Un grand B carrelé sur la façade : Bachellier, et la maison qu’il offre." },
+    { id: "pigeon", label: "Le pigeonnier", sub: "T’ang Haywen", cluster: "art", x: 584, y: 306, href: "#raymond-audy", blurb: "T’ang peint ici une femme brune à sa table. Le tableau reste plus de quarante ans dans la salle à manger." },
+    { id: "scene", label: "La scène", sub: "1959 · 1960", cluster: "art", x: 776, y: 306, href: "#caroline-walde", blurb: "Caroline Waldé joue à l’Œuvre en 1959 et au Poche-Montparnasse en 1960. Raymond la rencontre au théâtre." },
+    { id: "babin", label: "Jean Babin", sub: "A 286, en 1831", cluster: "famille", x: 8, y: 406, href: "#jean-babin", blurb: "En 1831 il tient la maison du n° A 286, sept ouvertures, et le jardin du 287." },
+    { id: "elisabeth", label: "Anne-Élisabeth", sub: "née Babin, 1816", cluster: "famille", x: 200, y: 406, href: "#elisabeth-babin", blurb: "Fille de Jean Babin et d’Anne Goujon, née aux Ormes le 24 mai 1816. La case 298 est à son nom avant Rodolphe." },
+    { id: "roy", label: "Charles-Adolphe Roy", sub: "marié en 1837", cluster: "famille", x: 392, y: 406, href: "#elisabeth-babin", blurb: "Il épouse Anne-Élisabeth Babin aux Ormes, le 14 août 1837. La maison reste dans la famille jusqu’en 1885." },
+    { id: "pierre", label: "Pierre Pouyanne", sub: "serrurier, Niort", cluster: "famille", x: 584, y: 406, href: "#marie-louise-pouyanne", blurb: "Père de Marie-Louise, serrurier puis entrepreneur de serrurerie, demeurant à Niort." },
+    { id: "mainson", label: "Jeanne Élisa Mainson", sub: "le Vésinet", cluster: "famille", x: 776, y: 406, href: "#marie-louise-pouyanne", blurb: "Mère de Marie-Louise. En 1885 elle demeure au Vésinet. En 1891 elle est rue de la Paix, auprès de sa fille." },
+    { id: "benjamin", label: "Benjamin Bachellier", sub: "serrurier, 1812", cluster: "famille", x: 8, y: 486, href: "#rodolphe-bachellier", blurb: "Alexandre-Benjamin, serrurier aux Ormes, né le 17 février 1812. Il tient la petite maison du n° A 285, pas la villa." },
+    { id: "pauline", label: "Pauline Robin", sub: "morte en 1870", cluster: "famille", x: 200, y: 486, href: "#rodolphe-bachellier", blurb: "Pauline Adrienne Robin, épouse du serrurier. Rodolphe déclare sa mort le 3 avril 1870." },
+    { id: "rodolphe", label: "Rodolphe Bachellier", sub: "1847 · 1896", cluster: "famille", x: 392, y: 486, href: "#rodolphe-bachellier", blurb: "Le fils du serrurier. Il achète le n° A 286 en 1885 et le bâtit pour Marie-Louise." },
+    { id: "ml", label: "Marie-Louise Pouyanne", sub: "1852 · 1891", cluster: "famille", x: 584, y: 486, href: "#marie-louise-pouyanne", blurb: "Modiste de la rue de la Paix. La villa porte son prénom. Elle meurt le 29 juillet 1891, à l’achèvement." },
+    { id: "louis", label: "Louis Pouyanne", sub: "le fils, 1900", cluster: "famille", x: 776, y: 486, href: "#louis-pouyanne", blurb: "Fils de Marie-Louise, né en 1876. En 1900 la villa est à lui. En 1903 il la vend à son cousin Lagrange." },
+    { id: "lagrange", label: "Georges Lagrange", sub: "cousin, 1903", cluster: "famille", x: 8, y: 566, href: "#georges-lagrange", blurb: "Cousin de Marie-Louise. Il déclare sa mort, puis celle de Rodolphe, et garde la maison dans la famille de 1903 à 1919." },
+    { id: "milord", label: "Juliette Milord", sub: "épouse, 1888", cluster: "famille", x: 200, y: 566, href: "#juliette-milord", blurb: "Juliette Aline Léa Milord, mariée à Châtellerault le 9 janvier 1888. Veuve, elle vend en 1920 avec leur fille." },
+    { id: "baillet", label: "Baillet", sub: "1920 · Bertin", cluster: "cercle", x: 8, y: 668, href: "#baillet", blurb: "Alphonse Georges Baillet, dit Baillet-Bertin, achète le 17 juin 1920. Il meurt à Paris le 4 décembre. Sa veuve, née Bertin, reçoit la maison." },
+    { id: "schwab", label: "Schwab frères", sub: "1923, Messine", cluster: "cercle", x: 200, y: 668, href: "#schwab", blurb: "Marchands de biens. En août 1923 ils offrent « une belle villa aux Ormes, avec petit parc, près la Vienne »." },
+    { id: "ruault", label: "Dr Paul-Édouard Ruault", sub: "thèse 1907", cluster: "cercle", x: 392, y: 668, href: "#paul-ruault", blurb: "Médecin, thèse de Paris en 1907. Il réunit la maison et le surplus en mars 1924, et les tient jusqu’en 1928." },
+    { id: "cherigny", label: "Octave Cherigny", sub: "né aux Ormes, 1876", cluster: "cercle", x: 584, y: 668, href: "#octave-cherigny", blurb: "Octave Ambroise Cherigny, né aux Ormes en 1876, et Dalila Éléonore Boucq. Propriétaires de 1928 à 1941." },
+    { id: "leniaud", label: "Louis Leniaud", sub: "1895 · 1978", cluster: "cercle", x: 776, y: 668, href: "#louis-leniaud", blurb: "Professeur, normalien, cinq citations, la Légion d’honneur. La villa est à lui de 1941 à 1951. Grand-père de Jean-Michel Leniaud." },
+    { id: "jm", label: "Jean-Michel Leniaud", sub: "le petit-fils", cluster: "cercle", x: 8, y: 748, href: "#louis-leniaud", blurb: "Historien de l’architecture, directeur de l’École des chartes de 2011 à 2016. Petit-fils de Louis." },
+    { id: "audy", label: "Armand et Yvette", sub: "1951 · 1991", cluster: "cercle", x: 200, y: 748, href: "#armand-audy", blurb: "Armand Audy et Yvette Lepage achètent le 29 juillet 1951. Elle meurt à Châtellerault le 22 juin 1991." },
+    { id: "raymond", label: "Raymond Audy", sub: "publiciste, 1932", cluster: "cercle", x: 392, y: 748, href: "#raymond-audy", blurb: "Fils d’Armand et d’Yvette. Publiciste, ami de T’ang Haywen, époux de Caroline Waldé." },
+    { id: "caroline", label: "Caroline Waldé", sub: "comédienne", cluster: "cercle", x: 584, y: 748, href: "#caroline-walde", blurb: "Comédienne. La maison prend son prénom : Villa Caroline." },
+    { id: "tang", label: "T’ang Haywen", sub: "1927 · 1991", cluster: "cercle", x: 776, y: 748, href: "#raymond-audy", blurb: "Peintre. L’ami le plus proche de Raymond. La famille Audy-Waldé le soigne jusqu’à sa mort, le 9 septembre 1991." },
+    { id: "fabrice", label: "Fabrice Audy", sub: "le nom, 2020", cluster: "cercle", x: 8, y: 828, href: "#fabrice-audy", blurb: "Il raconte en 2020 une maison dans la famille depuis soixante-dix ans, baptisée pour sa mère, et qui s’appelait Villa Marie-Louise." },
+    { id: "vente", label: "Vente de 2026", sub: "17 mars · 345 000 €", cluster: "cercle", x: 200, y: 828, href: "#vente-2026", blurb: "Sept parcelles, 345 000 €. La maison quitte les Audy. L’acquéreur n’est pas nommé au fichier public." },
+  ];
+
+  var EDGES = [
+    { a: "babin", b: "elisabeth", kind: "famille", label: "Père et fille", source: "Anne-Élisabeth Babin, née aux Ormes le 24 mai 1816, fille de Jean Babin et d’Anne Goujon. Index des naissances de la Vienne. [S]" },
+    { a: "elisabeth", b: "roy", kind: "famille", label: "Mariage, 1837", source: "Mariage aux Ormes, le 14 août 1837, avec Charles-Adolphe Roy. Index de l’Entraide généalogique de la Vienne. [S]" },
+    { a: "benjamin", b: "pauline", kind: "famille", label: "Mariage, 1836", source: "22 août 1836, aux Ormes. Pauline Adrienne Robin, fille de Joseph Robin, jardinier, et de Marguerite Bodin. [F]" },
+    { a: "benjamin", b: "rodolphe", kind: "famille", label: "Père et fils", source: "Naissance aux Ormes le 14 mars 1847, déclaré le lendemain. Fils d’Alexandre-Benjamin Bachellier et de Pauline Robin. [F]" },
+    { a: "pauline", b: "rodolphe", kind: "famille", label: "Mère et fils", source: "Rodolphe déclare la mort de Pauline Adrienne Robin, le 3 avril 1870. [F]" },
+    { a: "pierre", b: "ml", kind: "famille", label: "Père et fille", source: "Acte de mariage 535, 26 septembre 1885 : fille de Pierre Pouyanne, serrurier, demeurant à Niort. [F]" },
+    { a: "mainson", b: "ml", kind: "famille", label: "Mère et fille", source: "Même acte : fille de Jeanne Élisa Mainson, demeurant au Vésinet. En 1891 la mère est au 4, rue de la Paix. Acte 626. [F]" },
+    { a: "rodolphe", b: "ml", kind: "famille", label: "Mariage, 1885", source: "Paris 2e, 26 septembre 1885, dix heures, acte 535, cote V4E 5464. Sans contrat. Le consentement du père est reçu le 13 août par Me Couty, notaire aux Ormes. [F]" },
+    { a: "ml", b: "louis", kind: "famille", label: "Mère et fils", source: "Louis Pouyanne, né le 7 octobre 1876, 16, place du Marché-Saint-Honoré, fils reconnu de Marie-Louise. Arbre Geneanet poeymarc. [S]" },
+    { a: "ml", b: "lagrange", kind: "famille", label: "Cousins", source: "Acte de décès 626, 30 juillet 1891 : Georges Lagrange, trente ans, 6, cour des Miracles, « cousin de la défunte ». [F]" },
+    { a: "rodolphe", b: "lagrange", kind: "famille", label: "Cousin par alliance", source: "Acte 147, 27 février 1896 : Georges Lagrange, trente-six ans, arbitre expert, 16, boulevard Saint-Denis, « cousin par alliance », déclare le décès avec Victor Guérin, chef de comptabilité. [F]" },
+    { a: "benjamin", b: "lagrange", kind: "famille", label: "Oncle et neveu", source: "Alexandre-Benjamin meurt aux Ormes le 3 février 1898. Georges Lagrange, son neveu, arbitre expert, déclare le décès. [F]" },
+    { a: "lagrange", b: "milord", kind: "famille", label: "Époux, 1888", source: "Mariage à Châtellerault, le 9 janvier 1888. Juliette Aline Léa Milord. Arbres Geneanet thauront et famillesdupoitou. [S]" },
+    { a: "elisabeth", b: "rodolphe", kind: "chaine", label: "La maison, 1885-86", source: "Case 298 de la matrice 4 P 2785 : Anne-Élisabeth, puis Rodolphe Bachellier, 1885-86, sur le n° A 286. [F]" },
+    { a: "rodolphe", b: "louis", kind: "chaine", label: "La villa, 1900", source: "En 1900 la case 383 reçoit le n° A 286, tiré de la case 298 : maison neuve, porte cochère, vingt ouvertures, 375 F. Louis Pouyanne en est le titulaire. [F]" },
+    { a: "louis", b: "lagrange", kind: "chaine", label: "Vente, 1903", source: "29 mars 1903, Me Couty, prix payé comptant. Transcription, volume 1154, n° 61. Acte de vente de 1951. [F]" },
+    { a: "lagrange", b: "baillet", kind: "chaine", label: "Vente, 1920", source: "17 juin 1920, 35 000 F, Me Couty. Juliette Milord, veuve, et leur fille Eugénie Yvonne vendent à Baillet. Volume 1468, n° 66. [F]" },
+    { a: "baillet", b: "schwab", kind: "chaine", label: "Vente, 1923", source: "17 avril 1923. La veuve Baillet, née Bertin, vend à Charles Schwab « avec d’autres immeubles ». Me Chillocq, Parthenay. Volume 1574, n° 16. [F]" },
+    { a: "schwab", b: "ruault", kind: "chaine", label: "Mars 1924", source: "10 et 11 mars 1924, Me Pichon. La maison, 40 000 F, et le surplus, 5 000 F. Transcription volume 1605, n° 5. [F]" },
+    { a: "ruault", b: "cherigny", kind: "chaine", label: "Février 1928", source: "23 février 1928, 100 000 F, Me Caillault. Volume 1710, n° 56. [F]" },
+    { a: "cherigny", b: "leniaud", kind: "chaine", label: "Avril 1941", source: "16 avril 1941. Me Planchon, notaire à Châtellerault, substituant Me Percevault, alors mobilisé. Volume 1993, n° 21. [F]" },
+    { a: "leniaud", b: "audy", kind: "chaine", label: "Juillet 1951", source: "29 juillet 1951, un million de francs, Me René Percevault, aux Ormes. [F]" },
+    { a: "audy", b: "raymond", kind: "chaine", label: "Le fils", source: "Raymond Jean Audy, né à Tours le 23 mai 1932. Nue-propriété en 1977, pleine propriété en 1991, à la mort d’Yvette. Fiches de publicité foncière. [F]" },
+    { a: "raymond", b: "fabrice", kind: "chaine", label: "La famille", source: "Fabrice Audy, leur fils, à l’office de tourisme le 8 septembre 2020 : la maison est dans la famille depuis soixante-dix ans. [S]" },
+    { a: "fabrice", b: "vente", kind: "chaine", label: "17 mars 2026", source: "Demande de valeurs foncières : 345 000 €, sept parcelles, AB 73, 87, 88, 89, 90, 236 et 237, au 13, rue Pierre-d’Argenson. [F]" },
+    { a: "rodolphe", b: "ormes", kind: "lieu", label: "Naissance", source: "Né aux Ormes le 14 mars 1847. Acte de naissance, et l’acte de mariage de 1885 qui le redit. [F]" },
+    { a: "rodolphe", b: "mineur", kind: "lieu", label: "Mineur à 14 ans", source: "Écho de Châtellerault, 24 juin 1893 : « Bachellier Rodolphe, du 10 mars 1861, âgé à cette époque de 14 ans, né aux Ormes, le 14 mars 1847, mineur à Châtellerault. » [F]" },
+    { a: "rodolphe", b: "territoriale", kind: "lieu", label: "L’officier", source: "Annuaire de l’Armée française, 1882 : sous-lieutenant au 69e régiment territorial depuis le 21 août 1877. Le XIXe siècle, 23 avril 1878 : révoqué parmi les officiers républicains de Châtellerault. [F]" },
+    { a: "boucher", b: "confiserie", kind: "lieu", label: "Boutiques voisines", source: "Écho de Châtellerault, 23 octobre 1886 : M. Bachelier-Rouet transfère sa boucherie rue du Cheval-Blanc, entre la charcuterie de M. Frappier et la confiserie de M. Salis. [F]" },
+    { a: "rsalis", b: "confiserie", kind: "lieu", label: "La maison du père", source: "Louis Salis, confiseur et limonadier, rue du Cheval-Blanc. L’Écho du 13 novembre 1897 annonce sa mort, à soixante-dix-neuf ans. [F]" },
+    { a: "rodolphe", b: "rsalis", kind: "lieu", label: "Le lien que tout suggère", source: "Deux Rodolphe, nés à quatre ans d’écart, grandis à Châtellerault, puis à Paris dans les années 1880. Les devises de la villa parlent la langue du Chat Noir. [S]" },
+    { a: "milord", b: "mineur", kind: "lieu", label: "Mariés là", source: "Georges Lagrange épouse Juliette Aline Léa Milord à Châtellerault, le 9 janvier 1888. [S]" },
+    { a: "lagrange", b: "ormes", kind: "lieu", label: "Mort aux Ormes", source: "Frédéric Georges Lagrange meurt aux Ormes le 10 septembre 1919. Acte de notoriété, Me Couty, le 24 septembre. [F]" },
+    { a: "cherigny", b: "ormes", kind: "lieu", label: "Né aux Ormes", source: "Arbre Geneanet de luly1 : Octave Ambroise Cherigny, né en 1876 aux Ormes, marié en 1903 à Dalila Boucq, d’Antogny-le-Tillac. [S]" },
+    { a: "rodolphe", b: "etienne", kind: "paris", label: "Le négociant", source: "Acte 535 : Rodolphe Bachellier, négociant, demeurant 33, rue Étienne-Marcel. [F]" },
+    { a: "ml", b: "qsept", kind: "paris", label: "La fiancée", source: "Acte 535 : Marie-Louise Pouyanne, négociante, 17, rue du Quatre-Septembre. [F]" },
+    { a: "ml", b: "paix", kind: "paris", label: "La modiste", source: "Didot-Bottin 1888 : « Pouyanne (Mme), modes », rue de la Paix, n° 4. Worth est au n° 7. Evening Star, Washington, 30 septembre 1890 : ses chapeaux parmi ceux des « prominent French makers », à côté de Caroline Reboux. [F]" },
+    { a: "rodolphe", b: "paix", kind: "paris", label: "La même adresse", source: "Elle meurt au 4, rue de la Paix le 29 juillet 1891, acte 626. Il y meurt le 26 février 1896, à cinq heures du soir, acte 147. [F]" },
+    { a: "lagrange", b: "stdenis", kind: "paris", label: "Liquidateur", source: "Annuaire général des sociétés françaises par actions, 1897-1898 : « Liquidateur. — M. Lagrange, 16, boulevard Saint-Denis ». [F]" },
+    { a: "louis", b: "stdenis", kind: "paris", label: "Le clerc", source: "En 1903, Louis est clerc de liquidateur. La case 383 le dit boulevard Saint-Denis, 16, l’adresse de Lagrange, avant le 10, boulevard Bonne-Nouvelle. [S]" },
+    { a: "lagrange", b: "therese", kind: "paris", label: "Arbitre expert", source: "Acte de 1951 : Frédéric Georges Lagrange, arbitre expert, Paris, 9, rue Thérèse. [F]" },
+    { a: "ml", b: "rabelais", kind: "art", label: "Les devises", source: "Vitraux de la salle à manger : « Tenez-vous joyeulx » et « Beuvez du meilleur », tirés de Rabelais, Pantagruéline Prognostication, chapitres de l’été et de l’hiver. [F]" },
+    { a: "ml", b: "voltaire", kind: "art", label: "L’Amour", source: "Plafond : « Qui que tu sois, voici ton maître. Il l’est, le fut, ou le doit être. » Voltaire, Inscription pour une statue de l’Amour. [F]" },
+    { a: "rodolphe", b: "mono", kind: "art", label: "Le B", source: "Monogramme carrelé de la façade : un grand B. La maison est celle des Bachellier. [F]" },
+    { a: "rabelais", b: "rsalis", kind: "art", label: "Le même goût", source: "Le vieux français des devises est celui que Montmartre remet à la mode au Chat Noir, dans les années où la villa se bâtit. [S]" },
+    { a: "voltaire", b: "ormes", kind: "art", label: "Le château", source: "Voltaire a séjourné au château des Ormes, chez les d’Argenson. Le quatrain du plafond répond au pays. [S]" },
+    { a: "raymond", b: "tang", kind: "cercle", label: "Les langues orientales", source: "T’ang Haywen Archives : Raymond Audy, publiciste, l’un des amis les plus proches de T’ang. Rencontre à Paris, en 1951 ou 1952, à l’École des langues orientales. [S]" },
+    { a: "tang", b: "pigeon", kind: "art", label: "Le tableau", source: "T’ang peint dans le pigeonnier une femme brune, assise à une table, un livre ouvert, des fruits et des fleurs. Le tableau orne la salle à manger plus de quarante ans. L’acte de 1951 décrit déjà le pigeonnier. [S] [F]" },
+    { a: "caroline", b: "pigeon", kind: "art", label: "Son arrivée", source: "Les archives T’ang voient dans ce tableau l’arrivée de Caroline Waldé, l’actrice que Raymond épouse. [S]" },
+    { a: "caroline", b: "scene", kind: "art", label: "Les rôles", source: "BnF, programmes : Les Petits Bourgeois, Gorki, Théâtre de l’Œuvre, 7 octobre 1959. Les Radis creux, Jean Meckert, Poche-Montparnasse, 21 mars 1960. [F]" },
+    { a: "raymond", b: "caroline", kind: "cercle", label: "Le mariage", source: "Il la rencontre au théâtre. La fiche de publicité foncière nomme Caroline Waldé, épouse, séparation de biens. [F]" },
+    { a: "fabrice", b: "caroline", kind: "cercle", label: "Villa Caroline", source: "Office de tourisme du Grand Châtellerault, H. Dallez, 8 septembre 2020 : « C’est en hommage à sa maman que M. Audy l’a baptisée Villa Caroline. » [S]" },
+    { a: "fabrice", b: "ml", kind: "cercle", label: "Villa Marie-Louise", source: "Le même récit : à l’origine, la maison s’appelait Villa Marie-Louise. C’est elle, la modiste morte en 1891. [S]" },
+    { a: "leniaud", b: "jm", kind: "cercle", label: "Trois générations", source: "Louis est le père de Jacques Louis Leniaud, médecin de la marine (1925-2013), et le grand-père de Jean-Michel Leniaud, directeur de l’École des chartes (2011-2016). [S]" },
+    { a: "audy", b: "raymond", kind: "cercle", label: "Parents et fils", source: "Armand Audy, né à Puyguilhem le 5 août 1901, et Yvette Hélène Janny Lepage, née à Blois le 23 août 1907, mariés à Malakoff le 7 juin 1930. Raymond est leur fils. [F]" },
+    { a: "tang", b: "caroline", kind: "cercle", label: "Jusqu’en 1991", source: "Philippe Koutouzis nomme « Raymond, Caroline, Janine Waldé (la sœur de Caroline) et Fabrice Audy ». La famille le soigne jusqu’au 9 septembre 1991. [S]" },
+  ];
+
+  var byId = {};
+  NODES.forEach(function (n) { byId[n.id] = n; });
+
+  var root = document.getElementById("rel-tree");
+  if (!root) return;
+  var zoomEl = document.getElementById("rel-zoom");
+  var svg = document.getElementById("rel-svg");
+  var nodesEl = document.getElementById("rel-nodes");
+  var detail = document.getElementById("rel-detail");
+  var stage = document.getElementById("rel-stage");
+  var kicker = detail.querySelector(".rel-kicker");
+  var title = detail.querySelector("h3");
+  var blurb = detail.querySelector(".rel-blurb");
+  var ties = detail.querySelector(".rel-ties");
+  var fiche = detail.querySelector(".rel-fiche");
+
+  var scale = 1;
+  var pinned = null;
+  var current = null;
+  var filter = null;
+  var currentEdge = null;
+
+  function incident(id) {
+    return EDGES.filter(function (e) { return e.a === id || e.b === id; });
+  }
+
+  function other(e, id) {
+    return e.a === id ? e.b : e.a;
+  }
+
+  function center(n) {
+    return { x: n.x + NW / 2, y: n.y + NH / 2 };
+  }
+
+  function pairKey(a, b) {
+    return a < b ? a + "|" + b : b + "|" + a;
+  }
+  var pairSlot = {};
+  EDGES.forEach(function (e) {
+    var key = pairKey(e.a, e.b);
+    e.slot = pairSlot[key] || 0;
+    pairSlot[key] = e.slot + 1;
+  });
+
+  function curve(a, b, slot) {
+    var A = center(byId[a]);
+    var B = center(byId[b]);
+    var mx = (A.x + B.x) / 2;
+    var my = (A.y + B.y) / 2;
+    var dx = B.x - A.x;
+    var dy = B.y - A.y;
+    var len = Math.hypot(dx, dy) || 1;
+    var sign = slot % 2 === 0 ? 1 : -1;
+    var bow = (Math.min(36, len * 0.07) + (slot ? 22 : 0)) * sign;
+    return "M " + A.x + " " + A.y + " Q " + (mx - (dy / len) * bow) + " " + (my + (dx / len) * bow) + " " + B.x + " " + B.y;
+  }
+
+  NODES.forEach(function (n) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "rel-node c-" + n.cluster;
+    btn.id = "rel-" + n.id;
+    btn.style.left = n.x + "px";
+    btn.style.top = n.y + "px";
+    btn.dataset.id = n.id;
+    var strong = document.createElement("strong");
+    strong.textContent = n.label;
+    var span = document.createElement("span");
+    span.textContent = n.sub;
+    btn.appendChild(strong);
+    btn.appendChild(span);
+    btn.addEventListener("mouseenter", function () { if (!pinned) show(n.id, null); });
+    btn.addEventListener("focus", function () { if (!pinned) show(n.id, null); });
+    btn.addEventListener("click", function () {
+      pinned = pinned === n.id ? null : n.id;
+      show(n.id, null);
+    });
+    nodesEl.appendChild(btn);
+    n.el = btn;
+  });
+
+  EDGES.forEach(function (e, i) {
+    var d = curve(e.a, e.b, e.slot || 0);
+    var hit = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    hit.setAttribute("d", d);
+    hit.setAttribute("class", "rel-edge-hit");
+    hit.dataset.i = String(i);
+    var vis = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    vis.setAttribute("d", d);
+    vis.setAttribute("class", "rel-edge k-" + e.kind);
+    var titleEl = document.createElementNS("http://www.w3.org/2000/svg", "title");
+    titleEl.textContent = e.label + ". " + e.source;
+    vis.appendChild(titleEl);
+    svg.appendChild(vis);
+    svg.appendChild(hit);
+    e.vis = vis;
+    e.hit = hit;
+    hit.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      pinned = e.a;
+      show(e.a, i);
+    });
+    hit.addEventListener("mouseenter", function () {
+      if (!pinned) show(e.a, i);
+    });
+  });
+
+  function allowed(kind) {
+    if (!filter) return true;
+    return kind === filter;
+  }
+
+  function inFilter(id) {
+    if (!filter) return true;
+    var n = byId[id];
+    if (n.cluster === filter) return true;
+    return EDGES.some(function (e) {
+      return e.kind === filter && (e.a === id || e.b === id);
+    });
+  }
+
+  function paint() {
+    var hotNodes = {};
+    if (current) {
+      hotNodes[current] = true;
+      incident(current).forEach(function (e) {
+        if (allowed(e.kind)) hotNodes[other(e, current)] = true;
+      });
+    }
+    NODES.forEach(function (n) {
+      var hot = !!(current && hotNodes[n.id]);
+      n.el.classList.toggle("is-hot", hot);
+      n.el.classList.toggle("is-dim", (!!current && !hot) || (!!filter && !inFilter(n.id) && !hot));
+      n.el.classList.toggle("is-pin", pinned === n.id);
+      n.el.setAttribute("aria-pressed", pinned === n.id ? "true" : "false");
+    });
+    EDGES.forEach(function (e, i) {
+      var touch = current && (e.a === current || e.b === current) && allowed(e.kind);
+      var inFilter = !filter || e.kind === filter;
+      e.vis.classList.toggle("is-hot", !!touch || (currentEdge === i));
+      e.vis.classList.toggle("is-dim", filter ? !inFilter && !touch : (!!current && !touch));
+    });
+  }
+
+  function show(id, edgeIndex) {
+    var n = byId[id];
+    if (!n) return;
+    current = id;
+    currentEdge = edgeIndex;
+    kicker.textContent = CLUSTER[n.cluster] || "Lien";
+    title.textContent = n.label;
+    blurb.textContent = n.blurb;
+    ties.replaceChildren();
+    incident(id).forEach(function (e) {
+      var i = EDGES.indexOf(e);
+      var li = document.createElement("li");
+      if (edgeIndex === i) li.className = "is-current";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = e.label + " — " + byId[other(e, id)].label;
+      btn.addEventListener("click", function () {
+        pinned = other(e, id);
+        show(other(e, id), null);
+      });
+      var p = document.createElement("p");
+      p.textContent = e.source;
+      li.appendChild(btn);
+      li.appendChild(p);
+      ties.appendChild(li);
+    });
+    if (n.href) {
+      fiche.hidden = false;
+      fiche.href = n.href;
+      fiche.textContent = n.href.charAt(0) === "#" ? "Ouvrir la fiche" : "Ouvrir la page";
+    } else {
+      fiche.hidden = true;
+    }
+    paint();
+    var marked = ties.querySelector(".is-current");
+    if (marked) marked.scrollIntoView({ block: "nearest" });
+  }
+
+  function clearDetail() {
+    current = null;
+    currentEdge = null;
+    kicker.textContent = "Les liens";
+    title.textContent = "Choisissez un nom";
+    blurb.textContent = "Le survol, le clic ou la tabulation ouvre la source de chaque lien. Échap retire l’épingle.";
+    ties.replaceChildren();
+    fiche.hidden = true;
+    paint();
+  }
+
+  document.querySelectorAll("[data-rel-filter]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var key = btn.getAttribute("data-rel-filter");
+      filter = key === "tout" ? null : key;
+      document.querySelectorAll("[data-rel-filter]").forEach(function (b) {
+        b.setAttribute("aria-pressed", (b === btn) ? "true" : "false");
+      });
+      var url = new URL(location.href);
+      if (filter) url.searchParams.set("fil", filter);
+      else url.searchParams.delete("fil");
+      history.replaceState(null, "", url);
+      pinned = null;
+      clearDetail();
+      paint();
+    });
+  });
+
+  function applyScale() {
+    zoomEl.style.transform = "scale(" + scale + ")";
+    zoomEl.parentElement.style.width = (W * scale) + "px";
+    zoomEl.parentElement.style.height = (H * scale) + "px";
+  }
+  var avail = stage.clientWidth - 2;
+  if (avail > 80 && avail < W) {
+    scale = Math.max(0.62, Math.round((avail / W) * 100) / 100);
+  }
+  var sizer = document.createElement("div");
+  sizer.className = "rel-sizer";
+  zoomEl.parentNode.insertBefore(sizer, zoomEl);
+  sizer.appendChild(zoomEl);
+  sizer.style.position = "relative";
+  applyScale();
+
+  document.querySelectorAll("[data-rel-zoom]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var z = btn.getAttribute("data-rel-zoom");
+      if (z === "in") scale = Math.min(1.8, Math.round((scale + 0.15) * 100) / 100);
+      else if (z === "out") scale = Math.max(0.55, Math.round((scale - 0.15) * 100) / 100);
+      else scale = 1;
+      applyScale();
+    });
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      pinned = null;
+      clearDetail();
+    }
+  });
+  stage.addEventListener("keydown", function (e) {
+    if (e.key === "+" || e.key === "=") { scale = Math.min(1.8, scale + 0.15); applyScale(); }
+    if (e.key === "-" || e.key === "_") { scale = Math.max(0.55, scale - 0.15); applyScale(); }
+  });
+
+  var params = new URLSearchParams(location.search);
+  var initial = params.get("fil");
+  if (initial && document.querySelector('[data-rel-filter="' + initial + '"]')) {
+    document.querySelector('[data-rel-filter="' + initial + '"]').click();
+  } else {
+    clearDetail();
+  }
+})();

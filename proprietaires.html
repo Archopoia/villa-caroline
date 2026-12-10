@@ -4,14 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Villa Caroline — les propriétaires</title>
-<meta name="description" content="L’arbre des propriétaires de la Villa Caroline, et une fiche par personne, en phrases complètes.">
+<meta name="description" content="De Jean Babin à la vente de 2026 : les propriétaires de la Villa Caroline, et le réseau qui les relie — famille, Châtellerault, Paris, le décor, le cercle du XXe siècle.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/proprietaires-tree.css">
 </head>
 <body>
+<a class="rel-skip" href="#contenu">Aller au contenu</a>
 <header class="site-nav" role="navigation" aria-label="Sections du site">
   <div class="site-nav-inner">
     <a class="site-brand" href="index.html">Villa Caroline</a>
@@ -19,7 +21,7 @@
       <a href="index.html">Accueil</a>
       <a href="histoire.html">L'histoire</a>
       <a href="salis.html">La question Salis</a>
-      <a href="proprietaires.html" class="is-active">Propriétaires</a>
+      <a href="proprietaires.html" class="is-active" aria-current="page">Propriétaires</a>
       <a href="pieces.html">Les pièces</a>
       <a href="parcelles.html">Parcelles</a>
       <a href="architecture.html">Architecture</a>
@@ -36,1976 +38,338 @@
     <header class="page-head">
       <p class="kicker">Les personnes</p>
       <h1>Propriétaires</h1>
-      <p class="lede">Deux branches se rejoignent chez Pouyanne en 1900. L’une est la villa : Babin, puis sa fille, puis Rodolphe Bachellier, le fils du serrurier, négociant à Paris, époux de Marie-Louise Pouyanne, sur le n°&nbsp;A&nbsp;286. L’autre est la petite maison du père, le n°&nbsp;A&nbsp;285. Salis est hors de l’une et de l’autre. Le récit suivi est dans <a href="histoire.html">l’histoire</a>.</p>
+      <p class="lede">Une maison bâtie pour une femme, et gardée longtemps par les siens. Jean Babin tient le n°&nbsp;A&nbsp;286 en 1831. Sa fille Anne-Élisabeth, femme de Charles-Adolphe Roy, le remet en 1885 à Rodolphe Bachellier, le fils du serrurier, qui l’offre à Marie-Louise Pouyanne, modiste de la rue de la Paix. La villa porte son prénom. Son cousin Georges Lagrange la reprend en 1903 des mains de leur fils Louis. Puis viennent Baillet, les Schwab, le docteur Ruault, Cherigny, Leniaud, et les Audy, jusqu’à la vente du 17&nbsp;mars 2026.</p>
     </header>
 
-    <h2 id="arbre">Arbre du bien</h2>
-    <ul class="tree-legend" aria-label="Légende de l’arbre">
-      <li><span class="leg leg-lot">Personne / lot</span></li>
-      <li><span class="leg leg-case">Case matrice</span></li>
-      <li><span class="leg leg-parc">Parcelle AB</span></li>
-      <li><span class="leg leg-join">Réunion · scission · greffe</span></li>
-      <li><span class="leg leg-open">Ouvert / à vérifier</span></li>
-      <li><span class="leg leg-out">Hors chaîne villa</span></li>
-    </ul>
+    <p class="tag-legend"><span class="tag tag-f">[F]</span> pièce lue, acte, annuaire ou donnée publique. <span class="tag tag-s">[S]</span> source seconde, arbre ou tradition qui porte le récit. <span class="tag tag-h">[H]</span> lecture ouverte, dite comme telle. Le récit suivi est dans <a href="histoire.html">l’histoire</a>.</p>
 
-    <div class="tree-viewport" id="arbre-viewport">
-      <div class="tree-toolbar" role="group" aria-label="Navigation de l’arbre">
-        <button type="button" class="tree-btn" data-tree-zoom="in" aria-label="Zoom avant">+</button>
-        <button type="button" class="tree-btn" data-tree-zoom="out" aria-label="Zoom arrière">−</button>
-        <a class="tree-btn tree-btn-link" id="arbre-open" target="_blank" rel="noopener noreferrer">Ouvrir en grand</a>
-      </div>
-      <div class="tree-body">
-        <div class="tree-stage" id="arbre-stage" tabindex="0" aria-label="Graphe de transmission des lots et parcelles. Zoom à la molette, déplacer en glissant, survol pour les renvois.">
-        <div class="mermaid-wrap">
-<pre class="mermaid">
-%%{init: {"theme":"base","themeVariables":{"fontFamily":"Source Sans 3, Segoe UI, sans-serif","fontSize":"16px","lineColor":"#5a6560","primaryTextColor":"#1c2420"}}}%%
-flowchart RL
-  Babin["Babin Jean · 1831\nA 286 maison"]
-  Rey["Roy née Babin · S\ncase 298"]
-  Rodo["Rodolphe Bachellier\nfils du serrurier · 1885"]
-  Gap["trou 1896–1900\nÀV"]
-  Bodin["veuve Bodin · 1831\nA 285 · pas la villa"]
-  BodinJ["Bodin Joseph\nA 285"]
-  Bach["Benjamin · case 21\nA 285 · 45 F"]
-  Pouv["Pouyanne ? · case 383\nreçoit 285 et 286"]
-  Lag["Lagrange → Baillet → veuve Baillet"]
-  Schwab["Schwab frères · 1923\nmarchand de biens"]
+    <h2 id="reseau">Le réseau</h2>
+    <p>Ce n’est pas seulement une généalogie. C’est la maison prise dans ses liens&nbsp;: la famille Pouyanne, Bachellier, Robin, Mainson, Lagrange et Milord&nbsp;; Châtellerault, où Rodolphe grandit mineur et où la boucherie Bachelier-Rouet touche la confiserie Salis&nbsp;; Paris, de la rue de la Paix au boulevard Saint-Denis&nbsp;; le décor, Rabelais, Voltaire, le monogramme, puis le pigeonnier de T’ang Haywen&nbsp;; et le cercle du XX<sup>e</sup>&nbsp;siècle, Ruault, Leniaud, les Audy, Caroline Waldé. Chaque trait a sa source, au survol ou au clic.</p>
 
-  Blot["Blot et Mauny · 1875"]
-  Carry["veuve Carry → Marie Rose\n→ Naturel / Rimodeau"]
-  Bertin["Bertin · 1922\nlot surplus · 5 000 F"]
-  Merge{{Réunion\n10–11 mars 1924\nvilla = lot 40 000 F}}
-  Huault["Ruault, écrit Huault\net Verdier"]
-  Cher["Cherigny / Boucq · 1928"]
-  Len["Leniaud et Sarrazin · 1941"]
-  Audy["Armand Audy et Yvette · 1951\nA 285–295 ≈ 15 ares"]
-
-  Reno["Rénovation A → AB"]
-  AB86["AB 86"]
-  AB87["AB 87 · 1 095 m²"]
-  Scis{{Scission AB 86 · ÀV date}}
-  AB236["AB 236 · 216 m²\nlocaux DVF · F"]
-  AB237["AB 237 · 162 m²\ncorps de la villa"]
-
-  Aubron["Aubron"]
-  AB73["AB 73 · 770 m²"]
-  Garcia["Garcia"]
-  AB8990["AB 89 + 90"]
-  Cron["Cron"]
-  AB88["AB 88"]
-
-  V2026["Vente 17 mars 2026\n7 parcelles · 2 685 m²"]
-  Herit["Héritiers Audy · 1996–2026"]
-
-  Salis["Salis · Naintré\nvigne + Tour · hors villa"]
-
-  Babin --> Rey --> Rodo --> Gap --> Pouv
-  Bodin --> BodinJ --> Bach --> Pouv
-  Pouv --> Lag --> Schwab
-  Blot --> Carry --> Bertin
-  Schwab --> Merge
-  Bertin --> Merge
-  Merge --> Huault --> Cher --> Len --> Audy
-  Audy --> Reno
-  Reno --> AB86
-  Reno --> AB87
-  AB86 --> Scis
-  Scis --> AB236
-  Scis --> AB237
-  Aubron -->|1958| AB73
-  Garcia -->|1988| AB8990
-  Cron -->|1988| AB88
-  AB236 --> V2026
-  AB237 --> V2026
-  AB87 --> V2026
-  AB73 --> V2026
-  AB8990 --> V2026
-  AB88 --> V2026
-  Herit -.-> V2026
-
-  classDef person fill:#e8e4dc,stroke:#5a6560,color:#1c2420,stroke-width:1px
-  classDef case fill:#c9dbef,stroke:#1a4f6e,color:#102030,stroke-width:1px
-  classDef parc fill:#c5e0cc,stroke:#1f6b45,color:#102818,stroke-width:1px
-  classDef join fill:#efd2a8,stroke:#7a5510,color:#2a1c08,stroke-width:1px
-  classDef open fill:#efe6d4,stroke:#6b6f6c,stroke-dasharray:5 4,color:#1c2420,stroke-width:1px
-  classDef out fill:#e2e2e2,stroke:#6b6f6c,stroke-dasharray:5 4,color:#4a524e,stroke-width:1px
-
-  class Babin,Rey,Rodo,Bodin,BodinJ,Lag,Schwab,Blot,Carry,Bertin,Huault,Cher,Len,Audy,Aubron,Garcia,Cron,Herit person
-  class Bach,Pouv case
-  class AB86,AB87,AB236,AB237,AB73,AB8990,AB88,V2026 parc
-  class Merge,Scis,Reno join
-  class Gap open
-  class Salis out
-
-  click Babin "#jean-babin"
-  click Rey "#elisabeth-babin"
-  click Rodo "#rodolphe-bachellier"
-  click Gap "archives.html#ouvertures-10-decembre"
-  click Bodin "#bodin-louis-veuve"
-  click BodinJ "#bodin-joseph"
-  click Bach "#bachelier-benjamin-robin"
-  click Pouv "#louis-pouyaume"
-  click Lag "#frederic-lagrange"
-  click Schwab "#charles-schwab"
-  click Blot "#pierre-blot"
-  click Carry "#anne-rimodeau"
-  click Bertin "#raymond-bertin"
-  click Merge "histoire.html#reunion"
-  click Huault "#paul-huault"
-  click Cher "#octave-cherigny"
-  click Len "#louis-leniaud"
-  click Audy "#armand-audy"
-  click Reno "parcelles.html#concordance"
-  click AB86 "parcelles.html#surfaces"
-  click AB87 "parcelles.html#surfaces"
-  click Scis "parcelles.html#surfaces"
-  click AB236 "parcelles.html#surfaces"
-  click AB237 "parcelles.html#surfaces"
-  click Aubron "#aubron"
-  click AB73 "parcelles.html#surfaces"
-  click Garcia "#garcia"
-  click AB8990 "parcelles.html#surfaces"
-  click Cron "#cron"
-  click AB88 "parcelles.html#surfaces"
-  click V2026 "#vente-mars-2026"
-  click Herit "#fabrice-audy"
-  click Salis "salis.html#ailleurs"
-</pre>
-        </div>
-        </div>
-        <aside class="tree-xref is-empty" id="arbre-xref" aria-live="polite">
-          <p class="tree-xref-empty">Survolez un nœud</p>
-          <div class="tree-xref-body">
-            <p class="tree-xref-kicker">Renvois</p>
-            <p class="tree-xref-title"></p>
-            <p class="tree-xref-blurb"></p>
-            <div class="tree-xref-rel" hidden>
-              <span class="tree-xref-label">Dans l’arbre</span>
-              <div class="tree-xref-chips"></div>
-            </div>
-            <div class="tree-xref-links" hidden>
-              <span class="tree-xref-label">Sur le site</span>
-              <div class="tree-xref-list"></div>
-            </div>
+    <div class="rel-tree" id="rel-tree">
+      <div class="rel-stage-wrap">
+        <div class="rel-toolbar">
+          <div class="rel-filters" role="group" aria-label="Filtrer le réseau">
+            <button type="button" class="rel-btn" data-rel-filter="tout" aria-pressed="true">Tout</button>
+            <button type="button" class="rel-btn" data-rel-filter="famille" aria-pressed="false">Famille</button>
+            <button type="button" class="rel-btn" data-rel-filter="lieu" aria-pressed="false">Châtellerault</button>
+            <button type="button" class="rel-btn" data-rel-filter="paris" aria-pressed="false">Paris</button>
+            <button type="button" class="rel-btn" data-rel-filter="art" aria-pressed="false">Le décor</button>
+            <button type="button" class="rel-btn" data-rel-filter="chaine" aria-pressed="false">La chaîne</button>
+            <button type="button" class="rel-btn" data-rel-filter="cercle" aria-pressed="false">Le cercle</button>
           </div>
-        </aside>
+          <div class="rel-zoombar" role="group" aria-label="Taille du graphe">
+            <button type="button" class="rel-btn" data-rel-zoom="in" aria-label="Agrandir le graphe">+</button>
+            <button type="button" class="rel-btn" data-rel-zoom="out" aria-label="Réduire le graphe">−</button>
+            <button type="button" class="rel-btn" data-rel-zoom="reset" aria-label="Taille réelle du graphe">100&nbsp;%</button>
+          </div>
+        </div>
+        <div class="rel-stage" id="rel-stage" tabindex="0" aria-label="Graphe des liens. Tabulation d’un nom à l’autre, Entrée pour épingler, Échap pour relâcher. Les touches plus et moins règlent la taille.">
+          <div class="rel-zoom" id="rel-zoom">
+            <p class="rel-band" style="left:8px;top:4px">Châtellerault</p>
+            <p class="rel-band" style="left:8px;top:184px">Paris</p>
+            <p class="rel-band" style="left:8px;top:284px">Le décor</p>
+            <p class="rel-band" style="left:8px;top:384px">La famille</p>
+            <p class="rel-band" style="left:8px;top:646px">La chaîne et le cercle</p>
+            <svg class="rel-svg" id="rel-svg" viewBox="0 0 980 920" width="980" height="920" aria-hidden="true"></svg>
+            <div id="rel-nodes"></div>
+          </div>
+        </div>
+        <ul class="rel-legend" aria-label="Couleurs des liens">
+          <li><span class="rel-swatch k-famille"></span> Famille</li>
+          <li><span class="rel-swatch k-lieu"></span> Châtellerault</li>
+          <li><span class="rel-swatch k-paris"></span> Paris</li>
+          <li><span class="rel-swatch k-art"></span> Le décor</li>
+          <li><span class="rel-swatch k-chaine"></span> La maison</li>
+          <li><span class="rel-swatch k-cercle"></span> Le cercle</li>
+        </ul>
+        <noscript><p>Le graphe s’ouvre avec JavaScript. Les fiches, plus bas, donnent chaque lien et sa source.</p></noscript>
       </div>
+      <aside class="rel-detail" id="rel-detail" aria-live="polite">
+        <p class="rel-kicker">Les liens</p>
+        <h3>Choisissez un nom</h3>
+        <p class="rel-blurb">Le survol, le clic ou la tabulation ouvre la source de chaque lien.</p>
+        <ul class="rel-ties"></ul>
+        <a class="rel-fiche" hidden href="#rodolphe-bachellier">Ouvrir la fiche</a>
+      </aside>
     </div>
 
-    <details class="arbre-personnes" id="arbre-personnes">
-      <summary>Annexe — même chaîne en liste de personnes (titre)</summary>
-      <p>Vue généalogique inversée (récent en haut). Utile pour les fiches ; pas pour lire les scissions de sol.</p>
-      <div class="tree-scroll">
-        <div class="own">
-          <ul>
-            <li><div class="node sale"><span class="who"><a href="#vente-mars-2026">Vente du 17 mars 2026</a></span><span class="meta">7 parcelles AB</span></div>
-              <ul>
-                <li><div class="node open"><span class="who"><a href="#fabrice-audy">Héritiers de Raymond</a>, 1996-2026</span></div>
-                  <ul>
-                    <li><div class="node"><span class="who"><a href="#raymond-audy">Raymond Jean Audy</a></span><span class="how">+ AB 88, 89, 90 en 1988</span></div>
-                      <ul>
-                        <li><div class="node"><span class="who"><a href="#armand-audy">Armand Audy</a> et <a href="#yvette-lepage">Yvette Lepage</a></span><span class="how">1951 · + AB 73 en 1958</span></div>
-                          <ul>
-                            <li><div class="node"><span class="who"><a href="#louis-leniaud">Louis Leniaud</a></span></div>
-                              <ul>
-                                <li><div class="node"><span class="who"><a href="#octave-cherigny">Cherigny</a> / <a href="#dalila-boucq">Boucq</a></span></div>
-                                  <ul>
-                                    <li><div class="node"><span class="who"><a href="#paul-huault">Ruault, écrit Huault</a> · réunion 1924</span></div>
-                                      <ul>
-                                        <li><div class="node"><span class="who">Villa, A 286</span><span class="how"><a href="#charles-schwab">Schwab</a> ← … ← <a href="#rodolphe-bachellier">Rodolphe</a> ← <a href="#jean-babin">Babin</a></span></div></li>
-                                        <li><div class="node"><span class="who">Lot surplus</span><span class="how"><a href="#raymond-bertin">Bertin</a> ← … ← <a href="#pierre-blot">Blot</a></span></div></li>
-                                      </ul>
-                                    </li>
-                                  </ul>
-                                </li>
-                              </ul>
-                            </li>
-                          </ul>
-                        </li>
-                      </ul>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </details>
+    <h2 id="chaine">La chaîne de la maison</h2>
+    <p>Le corps de la villa est aujourd’hui <strong>AB&nbsp;237</strong>, autrefois le n°&nbsp;<strong>A&nbsp;286</strong>, au 13, rue Pierre-d’Argenson. La case 298 de la matrice, puis la case 383, portent cette maison&nbsp;: porte cochère, vingt ouvertures, construction neuve, 375&nbsp;francs. <span class="tag tag-f">[F]</span></p>
+    <table class="owner-table">
+      <thead>
+        <tr><th>Dates</th><th>Propriétaires</th><th>Comment</th><th>Prix</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1831</td><td><a href="#jean-babin">Jean Babin</a></td><td>Maison du n°&nbsp;A&nbsp;286</td><td>—</td></tr>
+        <tr><td>jusqu’en 1885</td><td><a href="#elisabeth-babin">Anne-Élisabeth Babin</a> et Charles-Adolphe Roy</td><td>La fille garde le bien</td><td>—</td></tr>
+        <tr><td>1885–1900</td><td><a href="#rodolphe-bachellier">Rodolphe Bachellier</a> et <a href="#marie-louise-pouyanne">Marie-Louise Pouyanne</a></td><td>Achat, puis la villa neuve</td><td>—</td></tr>
+        <tr><td>1900–1903</td><td><a href="#louis-pouyanne">Louis Pouyanne</a></td><td>Le fils reçoit la case 383</td><td>—</td></tr>
+        <tr><td>1903–1920</td><td><a href="#georges-lagrange">Georges Lagrange</a> et <a href="#juliette-milord">Juliette Milord</a></td><td>Vente du 29 mars 1903, Me&nbsp;Couty</td><td>comptant</td></tr>
+        <tr><td>1920–1923</td><td><a href="#baillet">Baillet</a>, puis la veuve née Bertin</td><td>17 juin 1920, puis le partage de 1921</td><td>35&nbsp;000&nbsp;F</td></tr>
+        <tr><td>1923–1924</td><td><a href="#schwab">Schwab frères</a></td><td>17 avril 1923, avec d’autres immeubles</td><td>—</td></tr>
+        <tr><td>1924–1928</td><td><a href="#paul-ruault">Dr Paul-Édouard Ruault</a></td><td>10–11 mars 1924, maison et surplus</td><td>40&nbsp;000 + 5&nbsp;000&nbsp;F</td></tr>
+        <tr><td>1928–1941</td><td><a href="#octave-cherigny">Octave Cherigny</a> et Dalila Boucq</td><td>23 février 1928, Me&nbsp;Caillault</td><td>100&nbsp;000&nbsp;F</td></tr>
+        <tr><td>1941–1951</td><td><a href="#louis-leniaud">Louis Leniaud</a></td><td>16 avril 1941</td><td>comptant</td></tr>
+        <tr><td>1951–1991</td><td><a href="#armand-audy">Armand Audy</a> et Yvette Lepage</td><td>29 juillet 1951, Me&nbsp;Percevault</td><td>1&nbsp;000&nbsp;000&nbsp;F</td></tr>
+        <tr><td>1977–1996</td><td><a href="#raymond-audy">Raymond Audy</a> et <a href="#caroline-walde">Caroline Waldé</a></td><td>Héritage, puis les jardins de 1988</td><td>—</td></tr>
+        <tr><td>1996–2026</td><td><a href="#fabrice-audy">Fabrice Audy</a> et les héritiers</td><td>Succession de Raymond</td><td>—</td></tr>
+        <tr><td>17 mars 2026</td><td><a href="#vente-2026">La vente</a></td><td>Sept parcelles, DVF</td><td>345&nbsp;000&nbsp;€</td></tr>
+      </tbody>
+    </table>
 
-    <h2 id="audy-fiches">La famille Audy</h2>
-
-    <section class="fiche" id="vente-mars-2026">
-      <span id="acquereurs-2026" hidden></span>
-      <h3>17 mars 2026</h3>
-      <p>Les sept parcelles actuelles — AB 73, 87, 88, 89, 90, 236 et 237 — changent de main ce jour-là, pour 2 685 m² au total. <span class="tag tag-f">[F]</span> <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">Demandes de valeurs foncières</a>.</p>
-      <p class="person-links"><a href="histoire.html#vente-2026">Dans le récit</a> · <a href="parcelles.html#surfaces">Les contenances</a></p>
+    <h2 id="babin">Babin et Roy</h2>
+    <section class="fiche" id="jean-babin">
+      <h3>Jean Babin</h3>
+      <p>En 1831, aux Ormes, Jean Babin est le maître du n°&nbsp;<strong>A&nbsp;286</strong>&nbsp;: une maison, sept ouvertures, et le jardin du 287. C’est la racine. L’état de sections, 4&nbsp;P&nbsp;2781, vue&nbsp;12, le dit sans détour. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">La vue</a>. Sa fille en héritera le nom, et le bien.</p>
+    </section>
+    <section class="fiche" id="elisabeth-babin">
+      <h3>Anne-Élisabeth Babin et Charles-Adolphe Roy</h3>
+      <p>Anne-Élisabeth naît aux Ormes le 24&nbsp;mai 1816, fille de Jean Babin et d’Anne Goujon. Le 14&nbsp;août 1837, aux Ormes, elle épouse Charles-Adolphe Roy. <span class="tag tag-s">[S]</span> Les index de la Vienne gardent la naissance et le mariage. La maison ne quitte pas la famille&nbsp;: la case&nbsp;298 de la matrice bâtie, 4&nbsp;P&nbsp;2785, est ouverte à son nom, «&nbsp;femme née Babin Élisabeth, aux Ormes&nbsp;», avant que Rodolphe Bachellier n’y succède en 1885-86. <span class="tag tag-f">[F]</span></p>
+      <p>De 1831 à 1885, le n°&nbsp;286 est donc un bien Babin. La vieille maison sort du rôle quand la construction neuve entre. C’est sur ce sol que le couple Bachellier-Pouyanne fait lever la villa. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span></p>
+      <figure class="preuve">
+        <a href="images/proprietaires/case-298.jpg"><img src="images/proprietaires/case-298.jpg" width="1600" height="893" alt="Case 298 : Anne-Élisabeth Babin, puis Rodolphe Bachellier, 1885-86, sur le numéro A 286" loading="lazy" decoding="async"></a>
+        <figcaption>Case 298. Anne-Élisabeth, née Babin, puis Rodolphe Bachellier, 1885-86. Le n°&nbsp;A&nbsp;286, aux Ormes. Matrice 4&nbsp;P&nbsp;2785. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
     </section>
 
-    <section class="fiche" id="fabrice-audy">
-      <h3>Fabrice Audy, et les héritiers de 1996</h3>
-      <p><strong>Relation à la maison.</strong> Raymond meurt le 17 février 1996. Les fiches de publicité foncière, copie 2025, ne portent aucune publication après 1991 : ni la succession, ni la vente de 2026. Qui a tenu la maison entre ces deux dates n’est pas lu sur une pièce de propriété. <span class="tag tag-av">[ÀV]</span></p>
-      <p>Fabrice Audy est vivant : on ne reprend que ce qu’il a publié, ou ce qu’une source déjà publique dit de lui. Il raconte la maison à l’office de tourisme en 2020 : elle est dans sa famille depuis soixante-dix ans, elle s’appelait d’abord Villa Marie-Louise, et il l’a rebaptisée en hommage à sa mère. Citation rapportée : « Le créateur châtelleraudais du Chat Noir […] a fait construire cette habitation en 1890 pour la danseuse dont il était follement amoureux. » <span class="tag tag-s">[S]</span> <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">Office de tourisme, 8 septembre 2020</a>. Les archives T’ang Haywen le présentent comme le fils de Raymond et de Caroline, aux côtés de Janine Waldé, et elles ajoutent une autre phrase de la même tradition : maison « construite par un propriétaire de théâtre ». <span class="tag tag-s">[S]</span> <a href="https://www.tanghaywenarchives.com/fr/friends/raymond-audy">Page Raymond Audy</a>. On ne publie ici ni adresse privée ni numéro. Aucun lien prouvé à Salis hors de ces textes.</p>
-      <p class="person-links"><a href="histoire.html#caroline">Dans le récit</a> · <a href="salis.html#legende">La légende</a></p>
-    </section>
-
-    <section class="fiche" id="raymond-audy">
-      <h3>Raymond Jean Audy</h3>
-      <p>Né à Tours le 23 mai 1932, mort à Paris, 10<sup>e</sup>, le 17 février 1996. <span class="tag tag-f">[F]</span> <a href="https://deces.matchid.io/deces/api/v1/search?q=Audy">Fichier des décès</a>. Fils unique d’Armand et d’Yvette. Nue-propriété le 25 mai 1977 (usufruit à sa mère) ; pleine propriété le 22 juin 1991. Attestations : biens de communauté évalués 177 000 F (1977), 250 000 F (1991). Marié à Caroline Walde, séparation de biens (« S de B »). <span class="tag tag-f">[F]</span> Les archives T’ang Haywen le disent publiciste, ami le plus proche du peintre, rencontré aux Langues orientales en 1951 ou 1952, et elles placent dans le pigeonnier de la villa un tableau resté plus de quarante ans dans la salle à manger. <span class="tag tag-s">[S]</span> <a href="https://www.tanghaywenarchives.com/fr/friends/raymond-audy">La page</a>. La BnF a <em>Stratégie publicitaire et marketing</em>, Dunod, 1971, au nom de Raymond Audy. <span class="tag tag-f">[F]</span> pour le livre, <span class="tag tag-s">[S]</span> pour dire que c’est lui. <a href="https://catalogue.bnf.fr/ark:/12148/cb35187165f">cb35187165f</a>.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/tang-haywen-raymond-audy.jpg"><img src="docs/sources/extraits/2026-12-10-registres/tang-haywen-raymond-audy.jpg" alt="Portrait de Raymond Audy publié par les archives T’ang Haywen"></a>
-      <figcaption>Portrait publié par les archives T’ang Haywen, page Raymond Audy. <span class="tag tag-s">[S]</span></figcaption>
-    </figure>
-      <p><strong>Parcelles.</strong> En 1988, devant Me Monjalon à Dangé-Saint-Romain : AB 89 et AB 90 aux consorts Garcia, 16 juin, 20 000 F ; AB 88 aux consorts Cron, 25 août, 8 000 F. <span class="tag tag-f">[F]</span> Une note de servitudes le dit, à tort, acquéreur en 1951 : il avait dix-neuf ans ; l’acheteur est son père. <span class="tag tag-f">[F]</span></p>
-      <p class="person-links"><a href="histoire.html#audy">Dans le récit</a> · <a href="pieces.html#anf">La fiche</a> · <a href="pieces.html#note">La note qui se trompe</a> · <a href="docs/sources/Note_servitudes_titres_anterieurs.pdf">PDF note des servitudes</a></p>
-    </section>
-
-    <section class="fiche" id="caroline-walde">
-      <h3>Caroline Walde, ou Waldé</h3>
-      <p>La fiche de Raymond la nomme « Walde Caroline », épouse séparée de biens. Les programmes et les archives T’ang écrivent Waldé. C’est elle que le récit de 2020 désigne comme la mère en hommage de qui la maison s’appelle Caroline. Le prénom et le nom sont lus sur une pièce ; le baptême de la villa, non. <span class="tag tag-f">[F]</span> pour l’épouse, <span class="tag tag-s">[S]</span> pour le nom de la maison. Flohic titre déjà la notice « Villa Caroline » en 2002, sans la nommer. <span class="tag tag-s">[S]</span> <a href="pieces.html#flohic">p. 282</a>.</p>
-      <p>Elle est comédienne. Le 7 octobre 1959, au Théâtre de l’Œuvre, elle joue dans <em>Les Petits Bourgeois</em>, de Gorki, adaptation Adamov, mise en scène Grégory Chmara, aux côtés de Pierre Valde, Étienne Bierry, Bernard Fresson et Hélène Roussel. Le 21 mars 1960, au Poche-Montparnasse, elle est dans <em>Les Radis creux</em>, de Jean Meckert, mise en scène Étienne Bierry. <span class="tag tag-f">[F]</span> BnF, Arts du spectacle, collection Jacques Lemarchand, cotes WNZ-1 (730) et WNZ-1 (1488). <a href="https://archivesetmanuscrits.bnf.fr/">archivesetmanuscrits.bnf.fr</a>. Les archives T’ang disent que Raymond la rencontra au théâtre, et que le tableau du pigeonnier évoque peut-être son arrivée. <span class="tag tag-s">[S]</span> Sa sœur Janine Waldé y est dite médecin. <span class="tag tag-s">[S]</span></p>
-      <p>Le fichier des décès connaît une Caroline Eugénie Walde, née à Aubervilliers le 20 novembre 1926, morte à Paris, 9<sup>e</sup>, le 8 juillet 2009. Rapprochement par le nom seul — non prouvé. <span class="tag tag-h">[H]</span> Une autre Caroline existe dans les titres (Mauny, 1875) : coïncidence faible. <span class="tag tag-h">[H]</span></p>
-      <p class="person-links"><a href="histoire.html#caroline">Dans le récit</a> · <a href="pieces.html#anf">La fiche</a></p>
-    </section>
-
-    <section class="fiche" id="armand-audy">
-      <h3>Armand Audy</h3>
-      <p>Né à Puyguilhem (Dordogne) le 5 août 1901, mort à Tours le 25 mai 1977. Marié à Malakoff le 7 juin 1930 à Yvette Lepage. Demeure : Tours, 5, rue René-Boylesve. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Le 29 juillet 1951, avec Yvette, il achète à Louis Leniaud la propriété de la Grande Rue, pour un million de francs, devant Me René Percevault. L’acte le dit « chef distributeur à la Société des chemins de fer français ». Le 13 décembre 1958, retraité, il achète le jardin AB 73 (7 a 70 ca) aux héritières Aubron, pour 100 000 F. <span class="tag tag-f">[F]</span> Aucun lien à Salis.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p1_acquereurs-audy.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p1_acquereurs-audy.png" alt="Acte de 1951, page 1 : acquéreurs Armand Audy et Yvette Lepage"></a>
-      <figcaption>Acquéreurs. Armand Audy et Yvette Lepage. Acte du 29 juillet 1951, page 1. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p10_prix-un-million.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p10_prix-un-million.png" alt="Acte de 1951 : prix un million de francs"></a>
-      <figcaption>Prix : un million de francs. Acte du 29 juillet 1951. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#audy">Dans le récit</a> · <a href="pieces.html#acte-1951">L’acte de 1951</a> · <a href="pieces.html#acte-1958">L’acte de 1958</a> · <a href="docs/sources/1951-07-29_Vente_LENIAUD_a_AUDY.pdf">PDF 1951</a> · <a href="docs/sources/Vente_CTS_AUBRON_a_AUDY.pdf">PDF 1958</a></p>
-    </section>
-
-    <section class="fiche" id="yvette-lepage">
-      <h3>Yvette Hélène Janny Lepage</h3>
-      <p>Née à Blois le 23 août 1907. Achète avec Armand en 1951 et 1958. Usufruit après la mort de son mari jusqu’au 22 juin 1991, mort à Châtellerault. La fiche écrit « 22-6-1991 ». MatchID la porte « Yveete Helene Janny Lepage », mêmes dates. Un en-tête dit une fois « 23 avril » : l’acte et l’attestation disent août. <span class="tag tag-f">[F]</span> <a href="https://deces.matchid.io/deces/api/v1/search?q=Lepage+Yvette">MatchID</a>.</p>
-      <p class="person-links"><a href="histoire.html#audy">Dans le récit</a> · <a href="pieces.html#anf">L’attestation de 1991</a> · <a href="docs/sources/ANF_2025_04756194.pdf">PDF fiches ANF</a></p>
-    </section>
-
-    <h2 id="chaine">De Leniaud jusqu’à Blot</h2>
-
-    <section class="fiche" id="louis-leniaud">
-      <h3>Louis Alphonse Eugène Leniaud</h3>
-      <p>Professeur. En 1951 : Paris, 16<sup>e</sup>, 27, avenue du Parc-des-Princes. Né le 12 janvier 1895 à Lussac-les-Châteaux, mort le 24 novembre 1978 à Paris, 7<sup>e</sup>. <span class="tag tag-f">[F]</span> <a href="https://deces.matchid.io/deces/api/v1/search?q=Leniaud">MatchID</a>.</p>
-      <p><strong>Relation à la maison.</strong> Achète aux époux Cherigny le 16 avril 1941 (Me Planchon pour Me Percevault mobilisé). Revend aux Audy le 29 juillet 1951, aussi pour sa femme (procuration du 18 juillet 1951). Bien : propriété Grande Rue réunie depuis 1924. <span class="tag tag-f">[F]</span></p>
-      <p>L’association des anciens du RICM et le bulletin de l’AHH (2019) racontent un Louis Leniaud né en 1895 à Lussac-les-Châteaux, normalien de Poitiers, aspirant au RICM, cinq citations, Légion d’honneur le 5 juin 1925, président d’honneur des anciens du régiment. Henri Bordeaux : « Le jeune aspirant Leniaud […] conte aussi bien qu’il se bat. » <span class="tag tag-s">[S]</span> <a href="http://www.anciens-du-ricm.org/20_cont/06-biblio/biblio.html">Anciens du RICM</a>. Le petit-fils publié est Jean-Michel Leniaud. On ne retient que cette parenté déjà imprimée. <span class="tag tag-s">[S]</span> <a href="https://fr.wikipedia.org/wiki/Jean-Michel_Leniaud">Wikipédia</a>.</p>
-      <p>La liste unique des décorés, aux archives de la Grande Chancellerie, porte Louis Alphonse Eugène Leniaud, né le 12 janvier 1895 à Lussac-les-Châteaux (Vienne), mort le 24 novembre 1978. Chevalier de la Légion d’honneur par décret du 5 juillet 1925, ministère de la Guerre, «&nbsp;lieutenant de réserve au 41e Bon de chasseurs, mitrailleurs indigènes coloniaux&nbsp;» — le registre abrège Bon, pour bataillon. Officier le 10 novembre 1948. Commandeur de l’ordre national du Mérite le 7 mai 1965, au Journal officiel le 11 mai. <span class="tag tag-f">[F]</span> <a href="https://archives.legiondhonneur.fr/rechercher/liste-unique-des-decores-publique">Liste unique des décorés</a>. Le bulletin disait le 5 juin : on garde la date du décret. <span class="tag tag-s">[S]</span> pour juin, <span class="tag tag-f">[F]</span> pour le 5 juillet.</p>
-      <p>Que ce décoré soit le propriétaire de 1941 à 1951 est solide, et ce n’est pas la vente qui l’écrit : la date et le lieu de naissance sont les mêmes que sur l’acte et au fichier des décès, et la carrière rejoint le bulletin. <span class="tag tag-s">[S]</span> Il n’est pas dans Léonore. Cette base indexe les dossiers des titulaires morts avant 1977 ; lui meurt le 24 novembre 1978. <span class="tag tag-f">[F]</span> <a href="https://www.culture.gouv.fr/rechercher-une-publication-du-ministere-de-la-culture/bases-de-donnees/leonore-l-index-des-titulaires-de-l-ordre-de-la-legion-d-honneur">Léonore, ministère de la Culture</a>.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/legion_LENIAUD_Louis_Alphonse_Eugene_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/legion_LENIAUD_Louis_Alphonse_Eugene_crop.png" alt="Liste unique des décorés : Louis Alphonse Eugène Leniaud, chevalier le 5 juillet 1925"></a>
-      <figcaption>Louis Alphonse Eugène Leniaud, 12 janvier 1895, Lussac-les-Châteaux, mort le 24 novembre 1978. Chevalier le 5 juillet 1925, officier le 10 novembre 1948, commandeur du Mérite le 7 mai 1965. <span class="tag tag-f">[F]</span> <a href="https://archives.legiondhonneur.fr/rechercher/liste-unique-des-decores-publique">Grande Chancellerie</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p1_vendeur-leniaud-professeur.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p1_vendeur-leniaud-professeur.png" alt="Acte de 1951 : vendeur Louis Leniaud, professeur"></a>
-      <figcaption>Vendeur. Louis Leniaud, professeur. Acte du 29 juillet 1951, page 1. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p3_origine-cherigny-leniaud-1941.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p3_origine-cherigny-leniaud-1941.png" alt="Acte de 1951 : origine Cherigny à Leniaud, 1941"></a>
-      <figcaption>Origine. Cherigny → Leniaud, 16 avril 1941. Acte de 1951, page 3. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#reunion">Dans le récit</a> · <a href="pieces.html#acte-1951">L’acte</a></p>
-    </section>
-
-    <section class="fiche" id="jeanne-sarrazin">
-      <h3>Jeanne Yvonne Sylvine Sarrazin</h3>
-      <p>Femme de Louis Leniaud, sans profession. Née le 18 avril 1897 à Thuré (Vienne) — la plume ressemble à « Chiré », le fichier des décès tranche — morte le 13 avril 1993 à Dreux. Contrat : communauté réduite aux acquêts, 4 août 1923 ; notaire mal lu. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p14_etat-civil-leniaud-sarrazin.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p14_etat-civil-leniaud-sarrazin.png" alt="Acte de 1951, page 14 : état civil Leniaud et Sarrazin"></a>
-      <figcaption>État civil. Leniaud et Sarrazin. Acte de 1951, page 14. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="pieces.html#acte-1951">L’état civil, page 14</a></p>
-    </section>
-
-    <section class="fiche" id="octave-cherigny">
-      <h3>Octave Ambroise Cherigny</h3>
-      <p>Propriétaire aux Ormes. Achète aux Huault le 23 février 1928, 100 000 F (moitié à terme). Revend le 16 avril 1941 à Leniaud. Graphie « Cherigny » probable (attestée autour de Châtellerault) ; « Chemigny » non trouvé. Hors fichier des décès (avant 1970). <span class="tag tag-s">[S]</span> pour le nom, <span class="tag tag-f">[F]</span> pour la vente.</p>
-      <p>Un arbre Geneanet, celui de l’utilisatrice luly1, est un candidat pour cet homme. On le cite comme arbre, pas comme acte. Il donne Octave Ambroise Cherigny, né en 1876 aux Ormes (Vienne), marié en 1903 à Dalila Julia Boucq, d’Antogny-le-Tillac (Indre-et-Loire). <span class="tag tag-s">[S]</span> La capture de la recherche «&nbsp;Cherigny Octave&nbsp;» montre la carte : «&nbsp;Family tree of luly1&nbsp;», «&nbsp;Spouse : BOUCQ Dalila Julia&nbsp;», la date 1903, Les Ormes (Vienne) et Antogny-le-Tillac. La fenêtre du site cache le début de la fiche, là où seraient le nom complet et l’année 1876 : ces deux précisions sont la lecture de l’arbre, pas une ligne encore visible sur le cliché. L’acte, lui, écrit Dalila Éléonore. Julia et Éléonore ne sont pas le même prénom. <span class="tag tag-av">[ÀV]</span> sur cet écart.</p>
-      <p>Le même écran renvoie aux recensements, sans qu’on ait ouvert les feuilles. Un Octave Cherigny, époux d’une Dalila, y est indexé aux Ormes et à Sepmes, dans les recensements d’Indre-et-Loire. La fourchette «&nbsp;entre 1850 et 1925&nbsp;» est celle du moteur, pas une année de liste. <span class="tag tag-s">[S]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/geneanet_CHERIGNY_Octave.png"><img src="docs/sources/extraits/2026-12-10-annuaires/geneanet_CHERIGNY_Octave.png" alt="Recherche Geneanet Cherigny Octave : arbre de luly1 et recensements aux Ormes et à Sepmes"></a>
-      <figcaption>Recherche Geneanet «&nbsp;Cherigny Octave&nbsp;». Arbre de luly1, épouse Boucq Dalila Julia, 1903, Les Ormes et Antogny-le-Tillac. Plus bas, les index de recensement aux Ormes et à Sepmes. <span class="tag tag-s">[S]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p3_origine-huault-cherigny-1928.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p3_origine-huault-cherigny-1928.png" alt="Acte de 1951 : origine Huault à Cherigny, 1928"></a>
-      <figcaption>Origine. Huault → Cherigny, 23 février 1928, 100 000 F. Acte de 1951, page 3. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#reunion">Dans le récit</a></p>
-    </section>
-
-    <section class="fiche" id="dalila-boucq">
-      <h3>Dalila Éléonore Boucq</h3>
-      <p>Épouse de Cherigny, sans profession, aux Ormes. Vend avec lui en 1941. Finale du nom un peu serrée. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-    </section>
-
-    <section class="fiche" id="paul-huault">
-      <h3>Paul Édouard Ruault, écrit Huault</h3>
-      <p>L’acte de 1951 écrit «&nbsp;Paul Edouard HUAULT&nbsp;», docteur en médecine aux Ormes, né à Nantes le 10 juin 1880, marié à Marie Verdier à Saint-Cloud le 8 octobre 1908. <span class="tag tag-f">[F]</span> pour ces lettres. Les tables des thèses et la thèse elle-même nomment Paul Ruault, soutenance le 11 juillet 1907, <em>Les pansements au bismuth dans les maladies de l’estomac</em>, dédicace à l’École de médecine de Nantes. <span class="tag tag-f">[F]</span></p>
-      <p>Le <em>Guide Rosenwald</em> est maintenant lu sur les images de Gallica, et non plus sur un OCR seul. En 1922, canton de Saint-Nazaire, il est «&nbsp;Ruault (Paul) 1907, à Pornichet.&nbsp;» <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k91089368/f649.item">f649, p.&nbsp;627</a>. En 1925, canton de Dangé : «&nbsp;Lafay 1914, Les Ormes. Ruault (P.-E.) 1907, id.&nbsp;» L’index du même tome répète «&nbsp;Ruault (P.-E.), Les Ormes (Vienne).&nbsp;» <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9814783z/f1544.item">f1544, p.&nbsp;1528</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9814783z/f855.item">f855</a>. En 1928 : «&nbsp;LES ORMES (Châtellerault). 1.258. Drs Lafay (Marcel) 1914. Ruault (P. E.) 1907.&nbsp;» et, à l’index, «&nbsp;Ruault (P. E.), Les Ormes (Vienne).&nbsp;» <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98145994/f1133.item">f1133, p.&nbsp;1151</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98145994/f619.item">f619</a>. Le 1907 imprimé à côté du nom est la même année que la thèse. Sur ces pages, les médecins des Ormes sont Lafay et Ruault. Huault n’y figure pas. En 1925, un pharmacien Houal est aux Ormes : autre nom, autre métier. <span class="tag tag-f">[F]</span></p>
-      <p>On le tient pour présent aux Ormes de 1925 à 1928, entre l’achat de mars 1924 et la vente de février 1928. <span class="tag tag-f">[F]</span> L’identification avec le Huault de l’acte est forte : mêmes initiales, la thèse, Nantes, les Ormes dans les années de la maison, et pas d’autre docteur Huault sur ces pages du guide. Elle reste une lecture. Aucune pièce lue n’écrit les deux graphies l’une pour l’autre. <span class="tag tag-s">[S]</span> L’acte de naissance de Nantes et le mariage de Saint-Cloud ne sont pas ouverts. <span class="tag tag-av">[ÀV]</span></p>
-      <p>En 1935, l’index imprime «&nbsp;Ruault (P.), St-Georges-s.-L. (M.-et-L.).&nbsp;» <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98216510/f677.item">f677, p.&nbsp;737</a>. Y voir le même homme, à Saint-Georges-sur-Loire au plus tard cette année-là, est une lecture : l’initiale n’est que P., et 1907 n’est pas répété. <span class="tag tag-s">[S]</span></p>
-      <p>Les bases de la Légion d’honneur ne donnent pas de docteur Paul Ruault. <span class="tag tag-f">[F négatif]</span> La liste unique a bien un «&nbsp;RUAULT PAUL&nbsp;» : né le 11 février 1914 à Paris, mort le 1<sup>er</sup> janvier 2002, chevalier le 14 janvier 1948, officier le 2 septembre 1954, «&nbsp;DEFENSE/ACTIVE/D.Terre Active&nbsp;». Ce n’est pas le médecin de Nantes. <span class="tag tag-f">[F]</span> <a href="https://archives.legiondhonneur.fr/rechercher/liste-unique-des-decores-publique">Liste unique des décorés</a>. Léonore, interrogé sur «&nbsp;Ruault&nbsp;», annonce 19 légionnaires. Le bas de la liste, seul morceau du cliché, nomme Victor Marie, Jeanne Georgette, et des Ruault du Plessis, dont Paul François, né le 21 juillet 1890 à Paris. Pas de Paul né à Nantes en 1880 sur ce bas de liste. <span class="tag tag-f">[F]</span></p>
-      <p>Un arbre Geneanet écrit «&nbsp;RUAULT Paul Edouard&nbsp;», né en 1878 à Liège, marié en 1903 à Paris avec Séraphine Françoise Rivollin. Cela ne s’accorde pas avec l’acte : Nantes, le 10 juin 1880, Marie Verdier, Saint-Cloud, le 8 octobre 1908. On ne le retient pas comme le médecin. <span class="tag tag-av">[ÀV]</span> La capture de la recherche «&nbsp;Ruault Paul&nbsp;» ne montre pas cette carte. Elle montre d’autres homonymes, dont un faire-part «&nbsp;RUAULT Paul&nbsp;», époux «&nbsp;VERDIER Jeanne&nbsp;», mariage à Saint-Cloud, sans jour lisible, <span class="tag tag-s">[S]</span>, et le Paul de 1914, qui est le légionnaire.</p>
-      <p><strong>Relation à la maison.</strong> Réunit les deux lots les 10 et 11 mars 1924, devant Me Pichon : 40 000 F pour la maison (Schwab), 5 000 F pour le surplus (Bertin). Transcription volume 1605, n° 5. Revend le 23 février 1928 (volume 1710, n° 56). Décès antérieur à 1970, hors fichier. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/ruault-these-1907-titre.jpg"><img src="docs/sources/extraits/2026-12-10-registres/ruault-these-1907-titre.jpg" alt="Thèse de Paul Ruault, Faculté de médecine de Paris, 11 juillet 1907"></a>
-      <figcaption>Paul Ruault, 11 juillet 1907. <span class="tag tag-f">[F]</span> <a href="https://archive.org/details/IA41553005_0003">Internet Archive</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/ruault-these-1907-dedicace-nantes.jpg"><img src="docs/sources/extraits/2026-12-10-registres/ruault-these-1907-dedicace-nantes.jpg" alt="Dédicace de la thèse de Ruault à l’École de médecine de Nantes"></a>
-      <figcaption>Dédicace aux professeurs de l’École de médecine de Nantes. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1922_f649_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1922_f649_crop.png" alt="Guide Rosenwald 1922 : Ruault (Paul) 1907, à Pornichet"></a>
-      <figcaption><q>Ruault (Paul) 1907, à Pornichet.</q> Guide Rosenwald, 1922, canton de Saint-Nazaire, f649, p.&nbsp;627. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k91089368/f649.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1925_f1544_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1925_f1544_crop.png" alt="Guide Rosenwald 1925, canton de Dangé : Ruault (P.-E.) 1907, Les Ormes"></a>
-      <figcaption><q>Lafay 1914, Les Ormes. Ruault (P.-E.) 1907, id.</q> Guide Rosenwald, 1925, canton de Dangé, f1544, p.&nbsp;1528. Houal, plus bas, est pharmacien. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9814783z/f1544.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1925_f855_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1925_f855_crop.png" alt="Index du Guide Rosenwald 1925 : Ruault (P.-E.), Les Ormes (Vienne)"></a>
-      <figcaption><q>Ruault (P.-E.), Les Ormes (Vienne).</q> Index du même tome, f855. Les «&nbsp;Ruais&nbsp;» au-dessus sont un autre nom. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9814783z/f855.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1928_f1133_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1928_f1133_crop.png" alt="Guide Rosenwald 1928 : Les Ormes, docteurs Lafay et Ruault (P. E.)"></a>
-      <figcaption><q>LES ORMES (Châtellerault). 1.258. Drs Lafay (Marcel) 1914. Ruault (P. E.) 1907.</q> Guide Rosenwald, 1928, f1133, p.&nbsp;1151. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98145994/f1133.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1928_f619_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1928_f619_crop.png" alt="Index du Guide Rosenwald 1928 : Ruault (P. E.), Les Ormes (Vienne)"></a>
-      <figcaption><q>Ruault (P. E.), Les Ormes (Vienne).</q> Index de 1928, f619. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98145994/f619.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/gallica_1935_f677_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/gallica_1935_f677_crop.png" alt="Guide Rosenwald 1935 : Ruault (P.), St-Georges-s.-L. (M.-et-L.)"></a>
-      <figcaption><q>Ruault (P.), St-Georges-s.-L. (M.-et-L.).</q> Guide Rosenwald, 1935, f677, p.&nbsp;737. La ligne est un fait ; l’identifier au médecin des Ormes est une lecture. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k98216510/f677.item">Gallica</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/legion_RUAULT_Paul_1914_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/legion_RUAULT_Paul_1914_crop.png" alt="Liste unique des décorés : Ruault Paul, né à Paris le 11 février 1914"></a>
-      <figcaption>Le «&nbsp;RUAULT PAUL&nbsp;» de la Grande Chancellerie est né le 11 février 1914 à Paris, mort le 1<sup>er</sup> janvier 2002. Pas le docteur de Nantes. <span class="tag tag-f">[F]</span> <span class="tag tag-f">[F négatif]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/leonore_RUAULT_search_crop.png"><img src="docs/sources/extraits/2026-12-10-annuaires/leonore_RUAULT_search_crop.png" alt="Léonore, recherche Ruault : 19 légionnaires, bas de la liste"></a>
-      <figcaption>Léonore, recherche «&nbsp;Ruault&nbsp;» : «&nbsp;19 sur 19 légionnaires trouvés&nbsp;». Le cliché montre la fin de la liste. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-annuaires/geneanet_RUAULT_Paul.png"><img src="docs/sources/extraits/2026-12-10-annuaires/geneanet_RUAULT_Paul.png" alt="Recherche Geneanet Ruault Paul : faire-part Verdier à Saint-Cloud, et un Paul né en 1914"></a>
-      <figcaption>Recherche Geneanet «&nbsp;Ruault Paul&nbsp;». On y voit le faire-part Verdier Jeanne à Saint-Cloud, et le Paul né en 1914. La carte de Liège, 1878, n’est pas sur ce cliché. <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p4_origine-schwab-bertin-huault-1924.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p4_origine-schwab-bertin-huault-1924.png" alt="Acte de 1951 : réunion Schwab et Bertin aux Huault, 1924"></a>
-      <figcaption>Réunion. Schwab (40 000 F) et Bertin (5 000 F) → Huault, mars 1924. Acte de 1951, page 4. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p5_transcription-1605-5.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p5_transcription-1605-5.png" alt="Acte de 1951 : transcription volume 1605 numéro 5"></a>
-      <figcaption>Transcription volume 1605, numéro 5. Acte de 1951. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#reunion">Dans le récit</a> · <a href="pieces.html#acte-1951">La page des deux prix</a></p>
-    </section>
-
-    <section class="fiche" id="marie-verdier">
-      <h3>Marie Verdier</h3>
-      <p>Femme du docteur Huault, née à Paris, 15<sup>e</sup>, le 15 août 1881. Achète et vend avec lui en 1924 et 1928. Même réserve sur la graphie du nom de famille. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p4_transcription-1710-56_etat-civil-huault.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p4_transcription-1710-56_etat-civil-huault.png" alt="Acte de 1951 : état civil Huault et Verdier"></a>
-      <figcaption>État civil. Huault et Verdier. Acte de 1951. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="charles-schwab">
-      <h3>Charles Schwab</h3>
-      <p>Propriétaire, 105, rue de Courcelles, Paris. Né à Wintzenheim (Haut-Rhin) le 10 mai 1867. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Achète le 17 avril 1923 à la veuve Baillet « avec d’autres immeubles » (Me Chillocq, Parthenay). Transcription volume 1574, n° 16. Revend aux Huault les 10–11 mars 1924, 40 000 F, avec sa femme. C’est le lot « maison » de la réunion. <span class="tag tag-f">[F]</span> En août 1923, les petites annonces de <em>La Petite Gironde</em> et de <em>L’Ouest-Éclair</em> offrent « une belle villa aux Ormes, avec petit parc, près la Vienne », par M. Roty, de la maison Schwab frères, immeubles, avenue de Messine. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k43682893/f6">Petite Gironde, 13 août 1923, p. 6</a>. C’est un marchand de biens, pas un habitant. Que l’annonce vise cette villa est l’hypothèse que l’achat d’avril et la revente de 1924 rendent très probable. <span class="tag tag-h">[H]</span> Rien de plus n’a été trouvé sur l’état civil de Charles, ni sur la finale du nom de son épouse. <span class="tag tag-av">[ÀV]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p5_etat-civil-schwab.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p5_etat-civil-schwab.png" alt="Acte de 1951 : état civil Charles Schwab"></a>
-      <figcaption>État civil. Charles Schwab. Acte de 1951, page 5. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p6_schwab-achat-veuve-baillet-1923.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p6_schwab-achat-veuve-baillet-1923.png" alt="Acte de 1951 : Schwab achète à la veuve Baillet, 1923"></a>
-      <figcaption>Schwab ← veuve Baillet, 17 avril 1923. Acte de 1951, page 6. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Dans le récit</a></p>
-    </section>
-
-    <section class="fiche" id="esther-isaac">
-      <h3>Esther Isaac-Bénédic</h3>
-      <p>Femme de Charles Schwab, née à La Ferté-sous-Jouarre le 16 janvier 1883. Contrat : communauté réduite aux acquêts, 29 octobre 1903. Finale du nom un peu douteuse. Vend avec lui en 1924. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-    </section>
-
-    <section class="fiche" id="veuve-baillet">
-      <h3>La veuve Baillet, née Bertin</h3>
-      <p>À Paris. Reçoit la maison au partage de la succession de son mari, 15 novembre 1921, Me Tollu. Revend le 17 avril 1923 « avec d’autres immeubles ». <span class="tag tag-f">[F]</span></p>
-      <p>Hypothèse de parenté avec Raymond Bertin (surplus voisin depuis 1922) — rend la réunion de 1924 intelligible, non démontrée. <span class="tag tag-h">[H]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p6_partage-baillet-1921.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p6_partage-baillet-1921.png" alt="Acte de 1951 : partage Baillet, 1921"></a>
-      <figcaption>Partage Baillet, 15 novembre 1921, Me Tollu. Acte de 1951, page 6. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Dans le récit</a></p>
-    </section>
-
-    <section class="fiche" id="baillet">
-      <h3>M. Baillet, dit Baillet-Bertin</h3>
-      <p>Achète le 17 juin 1920, 35 000 F, à la veuve Lagrange et à sa fille, Me Couty. Transcription volume 1468, n° 66. Meurt à Paris le 4 décembre 1920. Prénoms croisés dans l’acte (fils ? Alphonse Georges ; père Alphonse Augustin ; veuve Marie Nicole Léontine Fussy ou Bussy). Non tranchés. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> L’acte de décès parisien n’a pas été retrouvé. Les tables décennales 1913-1922 des vingt arrondissements couvrent le nom ; la lecture des actes reste à faire. <span class="tag tag-f">[F négatif]</span> <span class="tag tag-av">[ÀV]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p7_baillet-1920-35000F-vol1468-66.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p7_baillet-1920-35000F-vol1468-66.png" alt="Acte de 1951 : Baillet achète 35 000 F, volume 1468 n° 66"></a>
-      <figcaption>Baillet ← Lagrange, 17 juin 1920, 35 000 F, vol. 1468 n° 66. Acte de 1951, page 7. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p6_baillet-achat-veuve-lagrange.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p6_baillet-achat-veuve-lagrange.png" alt="Acte de 1951 : Baillet achète à la veuve Lagrange"></a>
-      <figcaption>Achat à la veuve Lagrange et à sa fille. Acte de 1951. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="frederic-lagrange">
-      <h3>Frédéric Georges Lagrange</h3>
-      <p>« Arbitre expert », Paris, 9, rue Thérèse. Marié sans contrat à Juliette Aline Léa Milord. Meurt aux Ormes le 10 septembre 1919 ; acte de notoriété 24 septembre, Me Couty. <span class="tag tag-f">[F]</span> Un arbre le fait naître à Blois le 23 août 1860 et l’épouse à Châtellerault le 9 janvier 1888. <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/thauront?lang=fr&amp;n=lagrange&amp;p=frederic+georges">Geneanet</a>.</p>
-      <p><strong>Relation à la maison.</strong> Achète à Louis Pouyaume le 29 mars 1903, prix comptant, Me Couty. Transcription volume 1154, n° 61 (cote 4 Q 1657). Sur la matrice bâtie, case 383 : « Lagrange Milord … (1904 p. 1905) », même adresse Paris que Pouyaume (bd Saint-Denis 16). Sa veuve et sa fille Eugénie Yvonne vendent le 17 juin 1920. <span class="tag tag-f">[F]</span> Le cousinage, lui, est écrit. Georges Lagrange déclare le décès de Marie-Louise Pouyanne le 30 juillet 1891, « cousin de la défunte », puis celui de Rodolphe le 27 février 1896, « cousin par alliance », arbitre-expert, 16, boulevard Saint-Denis, puis celui de Benjamin le 3 février 1898, où l’acte des Ormes le dit neveu. <span class="tag tag-f">[F]</span> L’identifier à Frédéric Georges, l’acheteur de 1903, reste la lecture naturelle : l’acte de vente n’a pas été ouvert. <span class="tag tag-h">[H]</span> En 1897-1898 il est « liquidateur » au 16, boulevard Saint-Denis. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bd6t54314995m">Annuaire des sociétés</a>. Eugénie Yvonne n’apparaît pas, sous une forme reconnaissable, au fichier des décès depuis 1970. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-p7_vente-1903.png"><img src="docs/sources/extraits/1951-vente-p7_vente-1903.png" alt="Acte de 1951, page 7 : vente Pouyaume à Lagrange, 1903"></a>
-      <figcaption>Vente du 29 mars 1903, Pouyaume → Lagrange, Me Couty, vol. 1154 n° 61. Acte de 1951, page 7. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p7_deces-lagrange-1919.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p7_deces-lagrange-1919.png" alt="Acte de 1951 : décès Lagrange 1919"></a>
-      <figcaption>Décès de Frédéric Georges Lagrange aux Ormes, 10 septembre 1919. Acte de 1951. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2785-vue118_case383.jpg"><img src="docs/sources/extraits/4P2785-vue118_case383.jpg" alt="Case 383 : Pouyaume puis Lagrange Milord"></a>
-      <figcaption>Case 383. « Lagrange Milord … (1904 p. 1905) ». 4 P 2785, vue 118. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Dans le récit</a> · <a href="pieces.html#acte-1951">La page de 1903</a> · <a href="archives.html#demande-1903">4 Q 1657</a></p>
-    </section>
-
-    <section class="fiche" id="juliette-milord">
-      <h3>Juliette Aline Léa Milord</h3>
-      <p>Femme, puis veuve, de Frédéric Georges Lagrange. Vend avec sa fille en 1920. Nom net sur l’acte. Un architecte local, Fernand Milord, a dessiné une garderie aux Ormes et achevé la Villa des Îles (Vicq-sur-Gartempe, 1906). Parenté possible, non prouvée ; on ne lui attribue pas la villa. <span class="tag tag-f">[F]</span> <span class="tag tag-h">[H]</span> <a href="architecture.html#milord">Architecture</a>.</p>
-    </section>
-
-    <section class="fiche" id="eugenie-lagrange">
-      <h3>Eugénie Yvonne Lagrange</h3>
-      <p>Fille de Frédéric Georges et de Juliette, sans profession, Paris, rue Thérèse. Vend avec sa mère le 17 juin 1920. Rien d’autre lu. <span class="tag tag-f">[F]</span></p>
-    </section>
-
-    <section class="fiche" id="louis-pouyaume">
-      <h3>Louis Pouyaume</h3>
-      <p>Comptable, célibataire majeur. L’acte de 1951 : Paris, 10, boulevard Bonne-Nouvelle. La case 383 : boulevard Saint-Denis 16. Les deux adresses sont lues ; elles ne coïncident pas. <span class="tag tag-f">[F]</span> Le nom est très probablement Pouyanne, avec deux n. Louis Pouyanne naît le 7 octobre 1876, place du Marché-Saint-Honoré, fils naturel reconnu de Marie-Louise Pouyanne, père inconnu. L’arbre le dit clerc de liquidateur en 1903, puis teinturier, marié à Vincennes le 1<sup>er</sup> mai 1903 avec Louise Alice Cuverville. <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/poeymarc?lang=fr&amp;n=pouyanne&amp;p=louis">Geneanet, poeymarc</a>. Le 16, boulevard Saint-Denis est l’adresse du liquidateur Lagrange en 1897-1898, et celle du cousin sur l’acte de 1896. <span class="tag tag-f">[F]</span> L’identification Pouyaume = Pouyanne attend la transcription de 1900 ou l’acte de 1903, qui donneraient le lieu de naissance. <span class="tag tag-h">[H]</span> Le seul autre Pouyaume trouvé à Paris en 1903 est un marchand de vins, boulevard de Belleville. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Vend à Lagrange le 29 mars 1903. En 1900, sa case 383 reçoit trois articles. Le n°&nbsp;285 à 45&nbsp;francs vient de la case 21, celle du serrurier. Un petit bâtiment du 285, à 60&nbsp;francs, plus tard «&nbsp;Démolie&nbsp;», et la maison du <strong>286</strong>, 375&nbsp;francs, une porte cochère et vingt ouvertures, viennent de la <strong>case 298</strong> — c’est la colonne «&nbsp;tiré de&nbsp;», pas une destination. La villa est ce 286. <span class="tag tag-f">[F]</span> <strong>Aucun Salis</strong> sur ce compte. Absent du 4&nbsp;Q&nbsp;44 (vues 47–60). Pouyanne Louis, étudiant, est un autre homme. Paris-Hachette 1903 : un Pouyaume vins, Belleville 36 seulement. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2785-vue17_pouyaume-louis.jpg"><img src="docs/sources/extraits/4P2785-vue17_pouyaume-louis.jpg" alt="Table 4 P 2785 : Pouyaume Louis, case 383"></a>
-      <figcaption><q>Pouyaume Louis</q>, case 383, ligne barrée. 4 P 2785, vue 17. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2785-vue118_case383.jpg"><img src="docs/sources/extraits/4P2785-vue118_case383.jpg" alt="Case 383 : Pouyaume Louis, A 285 et 286"></a>
-      <figcaption>Case 383. Pouyaume. Le 286 à 375&nbsp;F est tiré de la case 298. Le 285 à 45&nbsp;F est tiré de la case 21. 4&nbsp;P&nbsp;2785, vue 118. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/paris-hachette-1903_pouyaume-belleville.png"><img src="docs/sources/extraits/paris-hachette-1903_pouyaume-belleville.png" alt="Paris-Hachette 1903 : Pouyaume vins Belleville"></a>
-      <figcaption>Paris-Hachette 1903. Pouyaume, vins, b. Belleville 36 — pas le comptable. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Dans le récit</a> · <a href="salis.html#fenetre">La fenêtre</a> · <a href="archives.html#demande-1903">Transcription 4 Q 1657</a> · <a href="archives.html#matrice-2785">La matrice</a></p>
-    </section>
-
-    <section class="fiche" id="bachelier-benjamin-robin">
-      <h3>Bachelier Benjamin Robin</h3>
-      <p>Serrurier, aux Ormes. Le cadastre écrit « Bachelier Benjamin Robin ». La <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta420f0e051dc56dab/daogrp/0/19">table alphabétique des hypothèques, 4 Q 3, vue 19</a>, donne la même forme sous « Bachellier (Robin) Antoine-Benjamin, serrurier, les Ormes », renvoyé au répertoire volume 16, case 352. <span class="tag tag-f">[F]</span> La case 352 écrit « Bachelier, Antoine-Benjamin, serrurier aux Ormes », « époux de Pauline Robin ». <span class="tag tag-f">[F]</span> L’état civil des Ormes l’appelle le plus souvent Alexandre-Benjamin Bachellier (deux « l ») : né le 17 février 1812, fils de Deny Bachellier, coutelier ; marié le 22 août 1836 à Pauline Adrienne Robin ; encore déclaré serrurier aux Ormes le 11 février 1870. <span class="tag tag-f">[F]</span> Les tables (décennale, hypothèques) disent parfois Antoine là où l’acte dit Alexandre : on garde les deux graphies, pièce par pièce. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Il n’est pas le bâtisseur de la villa. Sa case 21 (4&nbsp;P&nbsp;2785, vue 26) ne porte que le n°&nbsp;<strong>A&nbsp;285</strong>, maison, revenu 45&nbsp;francs, une à trois ouvertures, porté à la case 383 en 1900. <strong>Pas de n°&nbsp;286.</strong> <span class="tag tag-f">[F]</span> C’est la petite maison voisine, venue des Bodin. La villa est le 286, au compte de son fils. <a href="#rodolphe-bachellier">La fiche</a>. L’acte par lequel il a pris le 285 à Bodin n’est pas lu : la case 352 porte une vente du 19 mai 18[68?], volume encore serré. <span class="tag tag-av">[ÀV]</span> <a href="archives.html#bachellier-352">Archives</a>.</p>
-      <p>La belle-mère, Marguerite Bodin, fille de Louis Bodin, épouse Joseph Robin, jardinier, le 25 novembre 1809. <span class="tag tag-f">[F]</span> Que le Joseph Bodin jardinier du n° 285 soit de la même souche reste une hypothèse : aucun acte lu ne le dit. <span class="tag tag-h">[H]</span></p>
-      <p>Flohic, en 2002, ne parle pas de lui. La villa « a été construite pour Rodolphe Bachelier, négociant à Paris, qui ne serait autre que Rodolphe Salis ». <span class="tag tag-s">[S]</span> <a href="salis.html#flohic">La notice</a>. Le Rodolphe de la case 298 est son fils, comptable à Paris, pas un alias de Salis. <span class="tag tag-f">[F]</span> pour la case et pour l’état civil ; <span class="tag tag-s">[S]</span> pour dire que les deux Rodolphe n’en font qu’un. Marie-Louise Bachelier n’est pas Pauline Robin. <a href="#marie-louise-bachellier">L’autre Marie-Louise</a>.</p>
-      <p>Il meurt aux Ormes le 3 février 1898, veuf, rentier, quatre-vingt-cinq ans. Georges Lagrange, son neveu, trente-sept ans, arbitre expert, boulevard Saint-Denis à Paris, déclare le décès avec Alexandre Boutier. <span class="tag tag-f">[F]</span> <a href="salis.html#bachelier-registres">L’acte</a>. Le n°&nbsp;285 ne passe pas à Lagrange cette année-là : il sort en 1900, vers Pouyaume, en même temps que la villa du 286, venue du compte du fils. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2785-vue26_case21-A285.jpg"><img src="docs/sources/extraits/4P2785-vue26_case21-A285.jpg" alt="Case 21 : Bachelier Benjamin Robin, A 285 porté à 383"></a>
-      <figcaption>Case 21. « Bachelier Benjamin Robin aux Ormes ». A 285 → 383 en 1900. 4 P 2785, vue 26. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2783-vue299_f1134-names.jpg"><img src="docs/sources/extraits/4P2783-vue299_f1134-names.jpg" alt="Folio 1134 : Bachelier, Benjamin aux Ormes"></a>
-      <figcaption>Folio 1134. Bachelier ; Benjamin … aux Ormes. Sortie 1900. 4 P 2783, vue 299. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q3-vue19_bachellier-robin-antoine-benjamin.jpg"><img src="docs/sources/extraits/4Q3-vue19_bachellier-robin-antoine-benjamin.jpg" alt="Table 4 Q 3 : Bachellier (Robin) Antoine-Benjamin, serrurier, les Ormes"></a>
-      <figcaption>« Bachellier (Robin) Antoine-Benjamin, serrurier, les Ormes », vol. 16, case 352. 4 Q 3, vue 19. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q72-vue90_case352_bachellier-antoine-benjamin.jpg"><img src="docs/sources/extraits/4Q72-vue90_case352_bachellier-antoine-benjamin.jpg" alt="Case 352 : Bachelier Antoine-Benjamin, serrurier"></a>
-      <figcaption>Case 352. « Bachelier, Antoine-Benjamin », serrurier. 4 Q 72, vue 90. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q72-vue90_case352_epoux-pauline-robin.jpg"><img src="docs/sources/extraits/4Q72-vue90_case352_epoux-pauline-robin.jpg" alt="Case 352 : époux de Pauline Robin"></a>
-      <figcaption>« … époux de Pauline Robin ». Même case. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/9E217-1836-08-22_mariage_bachellier-epoux.jpg"><img src="docs/sources/extraits/9E217-1836-08-22_mariage_bachellier-epoux.jpg" alt="Mariage 1836 : Alexandre Benjamin Bachellier, serrurier"></a>
-      <figcaption>Mariage du 22 août 1836. Alexandre Benjamin Bachellier, serrurier. État civil des Ormes. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/9E217-1836-08-22_mariage_robin-epouse.jpg"><img src="docs/sources/extraits/9E217-1836-08-22_mariage_robin-epouse.jpg" alt="Mariage 1836 : Pauline Adrienne Robin, fille de Joseph Robin et Marguerite Bodin"></a>
-      <figcaption>Même acte. Pauline Adrienne Robin, fille de Joseph Robin, jardinier, et de Marguerite Bodin. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Le récit</a> · <a href="archives.html#bachellier-352">Case 352 et transcriptions</a> · <a href="salis.html#bachelier-registres">Flohic et les actes</a></p>
-    </section>
-
+    <h2 id="couple">Rodolphe et Marie-Louise</h2>
     <section class="fiche" id="rodolphe-bachellier">
       <h3>Rodolphe Bachellier</h3>
-      <p>Fils d’<a href="#bachelier-benjamin-robin">Alexandre-Benjamin</a> et de Pauline Adrienne Robin. Né aux Ormes le 14 mars 1847, déclaré le lendemain. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta08b4085b5a60ed5a/daogrp/0/143">Acte 9, vue 143</a>. Épouse le 27 janvier 1869, aux Ormes, Antoinette-Élisabeth Renault. Il est alors « caissier de commerce ». <span class="tag tag-f">[F]</span> Le 26 septembre 1885, à Paris, 2<sup>e</sup>, acte 535, cote V4E 5464, il épouse <a href="#marie-louise-pouyanne">Marie-Louise Pouyanne</a>. L’acte le dit négociant, 33, rue Étienne-Marcel, fils de Benjamin Bachellier, soixante-treize ans, propriétaire aux Ormes, consentement reçu le 13 août par Me Couty, et de Pauline Robin, décédée. Pas de contrat. Aucun témoin ne s’appelle Salis : Mauvet [?], Dériges [?], Adolphe Caudron, Célestin Boucher. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> sur les deux premiers noms. Ce n’est pas <a href="#rodolphe-salis">Rodolphe Salis</a>. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/383816/image/260937/13/full/max/0/default.jpg">L’image de l’acte</a>.</p>
-      <p>Il meurt le 26 février 1896, à cinq heures du soir, au 4, rue de la Paix, où sa femme était morte le 29 juillet 1891. L’acte 147, du 27 février, cote V4E 8107, le dit négociant, quarante-neuf ans, veuf de Marie-Louise Pouyanne, fils de Benjamin, quatre-vingt-quatre ans, aux Ormes. Georges Lagrange, trente-six ans, arbitre-expert, 16, boulevard Saint-Denis, « cousin par alliance », déclare le décès avec Victor Guérin, chef de comptabilité. <span class="tag tag-f">[F]</span> L’acte de 1891 lui donnait quarante-quatre ans, juste pour cette année-là ; quarante-neuf en février 1896 est d’un an trop haut. <span class="tag tag-av">[ÀV]</span> Les tables D1M9 904 et la table du registre confirment le 27 février 1896, acte 147. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> La case 298 le nomme, barré, sous Élisabeth Babin : « Bachelier Rodolphe, comptable à Paris », 1885-86. Le mot du fisc n’efface pas le mot de l’acte, qui dit négociant. Le n° 286, maison neuve marquée « C.N. », 375 francs, est porté à la case 383 en 1895. <span class="tag tag-f">[F]</span> Ce n’est pas le n° 285 de son père, le serrurier. L’hypothèse : l’ancienne maison Babin est démolie vers 1891, et la villa est bâtie par le fils, avec l’argent du couple — la maison de modes du 4, rue de la Paix est au nom de sa femme. <span class="tag tag-h">[H]</span> <a href="pieces.html#case-298">La case</a>. Avant Paris : mineur à Châtellerault en 1861, sous-lieutenant au 69<sup>e</sup> territorial depuis le 21 août 1877, révoqué au printemps 1878 parmi les officiers républicains de Châtellerault. <span class="tag tag-f">[F]</span> <a href="histoire.html#la-maison">Les citations</a>. Il n’est pas Salis. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/mariage-1885-acte-haut.jpg"><img src="docs/sources/extraits/2026-12-10-registres/mariage-1885-acte-haut.jpg" alt="Mariage de Rodolphe Bachellier et Marie-Louise Pouyanne, 26 septembre 1885"></a>
-      <figcaption>Acte 535. Fils de Benjamin, propriétaire aux Ormes. Négociant. V4E 5464. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/mariage-1885-acte-bas.jpg"><img src="docs/sources/extraits/2026-12-10-registres/mariage-1885-acte-bas.jpg" alt="Bas de l’acte de 1885 : pas de contrat, témoins, aucun Salis"></a>
-      <figcaption>Pas de contrat de mariage. Les témoins ne sont pas des Salis. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> sur Mauvet et Dériges.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/deces-bachellier-1896-acte.jpg"><img src="docs/sources/extraits/2026-12-10-registres/deces-bachellier-1896-acte.jpg" alt="Décès de Rodolphe Bachellier, 26 février 1896, 4 rue de la Paix"></a>
-      <figcaption>Acte 147. Mort la veille, négociant, veuf, fils de Benjamin. V4E 8107. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/398198/image/275319/18/full/max/0/default.jpg">L’image</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/table-annuelle-1896-acte-147.jpg"><img src="docs/sources/extraits/2026-12-10-registres/table-annuelle-1896-acte-147.jpg" alt="Table annuelle du registre V4E 8107 : Bachellier Rodolphe, acte 147"></a>
-      <figcaption>Table du registre de 1896. « Bachellier Rodolphe », acte 147. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p>En janvier 1870 il habite Châtellerault, impasse des Cordeliers. Leur fille Andrée y naît le 27 janvier et meurt aux Ormes le 10 février, chez le grand-père. <span class="tag tag-f">[F]</span> Il déclare la mort de sa mère le 3 avril 1870. <span class="tag tag-f">[F]</span> Le recensement des Ormes de 1891 ne le contient pas : son père y est seul. <span class="tag tag-f">[F]</span> Le feuillet de la classe 1867, n°&nbsp;740, le dit «&nbsp;employé de commerce&nbsp;». <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta2ccec54beb5b09e3/daogrp/0/12">9&nbsp;R&nbsp;1&nbsp;1&nbsp;5, vue 12</a>. Son cousin Victor, témoin en 1870, est l’«&nbsp;ancien négociant&nbsp;» mort à Châtellerault le 20 janvier 1893. Ce n’est pas lui. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/view-96-case298-top.png"><img src="docs/sources/extraits/2026-12-10/view-96-case298-top.png" alt="Case 298 : Bachelier Rodolphe, comptable à Paris"></a>
-      <figcaption>Case 298. «&nbsp;Bachelier Rodolphe, comptable à Paris&nbsp;», 1885-86, sous le nom barré de la femme née Babin. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/9E-1869-01-27_mariage_renault-antoinette.jpg"><img src="docs/sources/extraits/9E-1869-01-27_mariage_renault-antoinette.jpg" alt="Mariage de 1869 : Antoinette-Élisabeth Renault"></a>
-      <figcaption><q>Renault (Antoinette-Élisabeth) […] née aux Ormes le vingt cinq Octobre mil huit cent quarante huit</q>. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/9R115_vue12_matricule740_rodolphe-bachellier.jpg"><img src="docs/sources/extraits/9R115_vue12_matricule740_rodolphe-bachellier.jpg" alt="Feuillet matricule 740, Rodolphe Bachellier, classe 1867"></a>
-      <figcaption>Classe 1867, n° 740. Fils de Benjamin et de Robin Pauline, né le 14 mars 1847, employé de commerce. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="salis.html#flohic">La notice Flohic</a> · <a href="archives.html#bachelier-recherches">Ce qui reste à ouvrir</a></p>
+      <p>Il naît aux Ormes le 14&nbsp;mars 1847, déclaré le lendemain, fils d’Alexandre-Benjamin Bachellier, serrurier, et de Pauline Adrienne Robin. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta08b4085b5a60ed5a/daogrp/0/143">Acte&nbsp;9</a>. Benjamin, né le 17&nbsp;février 1812, fils de Deny, coutelier, a épousé Pauline le 22&nbsp;août 1836. Il tient la petite maison voisine, le n°&nbsp;A&nbsp;285, revenu de 45&nbsp;francs. La villa n’est pas chez le serrurier. Elle est chez le fils. <span class="tag tag-f">[F]</span></p>
+      <p>L’enfance est à Châtellerault. Le 10&nbsp;mars 1861, la caisse d’épargne l’inscrit&nbsp;: «&nbsp;Bachellier Rodolphe, âgé à cette époque de 14&nbsp;ans, né aux Ormes, le 14&nbsp;mars 1847, mineur à Châtellerault.&nbsp;» <span class="tag tag-f">[F]</span> <em>L’Écho de Châtellerault</em>, 24&nbsp;juin 1893. Le feuillet de la classe 1867, n°&nbsp;740, le dit employé de commerce. Le 27&nbsp;janvier 1869, aux Ormes, il épouse Antoinette-Élisabeth Renault&nbsp;: il est caissier de commerce. Leur fille Andrée naît à Châtellerault le 27&nbsp;janvier 1870, impasse des Cordeliers, et meurt aux Ormes le 10&nbsp;février, chez le grand-père. Le 3&nbsp;avril 1870, Rodolphe déclare la mort de sa mère. <span class="tag tag-f">[F]</span></p>
+      <p>Le 21&nbsp;août 1877 il est sous-lieutenant au 69<sup>e</sup> régiment territorial, le régiment de Châtellerault. Au printemps 1878, <em>Le XIX<sup>e</sup>&nbsp;siècle</em> le nomme parmi les lieutenants révoqués, «&nbsp;les seuls officiers républicains de la territoriale de Châtellerault&nbsp;». <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k75590884/f2">23&nbsp;avril 1878</a>. Rue du Cheval-Blanc, dans la même ville, la boucherie Bachelier-Rouet s’installe en 1886 entre la charcuterie Frappier et la confiserie de M.&nbsp;Salis. <span class="tag tag-f">[F]</span> <em>L’Écho</em>, 23&nbsp;octobre 1886. Rodolphe Salis a quatre ans de moins que lui. Le lien, que tout suggère, est celui du pays, du prénom, et du goût. <span class="tag tag-s">[S]</span> <a href="salis.html">La question Salis</a>.</p>
+      <p>À Paris, il est négociant. Le 26&nbsp;septembre 1885, à dix heures, au 2<sup>e</sup>&nbsp;arrondissement, acte&nbsp;535, cote V4E&nbsp;5464, il épouse Marie-Louise Pouyanne. Il demeure 33, rue Étienne-Marcel. Son père, soixante-treize ans, propriétaire aux Ormes, a donné son consentement le 13&nbsp;août devant Me&nbsp;Couty, le notaire du bourg. Il n’y a pas de contrat. Pauline Robin est morte. <span class="tag tag-f">[F]</span> La même année, 1885-86, la case&nbsp;298 passe à son nom. Il achète le n°&nbsp;286 des Babin, et il le fait rebâtir. La matrice marque la construction neuve. En 1895 la maison, 375&nbsp;francs, une porte cochère et vingt ouvertures, est portée à la case&nbsp;383. Les notices donnent Henri Deglane, 1890-1891. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> <a href="architecture.html">L’architecture</a>.</p>
+      <p>Le décor dit le couple. Un grand B sur la façade. Dans la salle à manger, Rabelais&nbsp;: «&nbsp;Tenez-vous joyeulx&nbsp;», «&nbsp;Beuvez du meilleur&nbsp;», la <em>Pantagruéline Prognostication</em>. Au plafond, Voltaire, l’inscription pour une statue de l’Amour&nbsp;: «&nbsp;Qui que tu sois, voici ton maître. Il l’est, le fut, ou le doit être.&nbsp;» Voltaire a séjourné au château des Ormes. La villa répond au pays, et à Paris. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span></p>
+      <p>Marie-Louise meurt au 4, rue de la Paix le 29&nbsp;juillet 1891. Rodolphe meurt au même numéro le 26&nbsp;février 1896, à cinq heures du soir. L’acte&nbsp;147, du lendemain, cote V4E&nbsp;8107, le dit négociant, veuf de Marie-Louise Pouyanne, fils de Benjamin, quatre-vingt-quatre ans, aux Ormes. Georges Lagrange, trente-six ans, arbitre expert, 16, boulevard Saint-Denis, «&nbsp;cousin par alliance&nbsp;», déclare le décès avec Victor Guérin, chef de comptabilité. <span class="tag tag-f">[F]</span> Au début de 1896, le <em>Bulletin de la Société de géographie commerciale de Paris</em> le pleure&nbsp;: «&nbsp;M.&nbsp;Rodolphe Bachellier, négociant&nbsp;». <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k1057827/f231">Tome&nbsp;18</a>.</p>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/9E-1847-03-15_naissance_rodolphe-bachellier.jpg"><img src="docs/sources/extraits/9E-1847-03-15_naissance_rodolphe-bachellier.jpg" width="1630" height="780" alt="Acte de naissance de Rodolphe Bachellier, Les Ormes, 14 mars 1847" loading="lazy" decoding="async"></a>
+        <figcaption>Naissance. Les Ormes, 14&nbsp;mars 1847. Fils de Benjamin et de Pauline Robin. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/mariage-1885-haut.jpg"><img src="images/proprietaires/mariage-1885-haut.jpg" width="1572" height="1175" alt="Acte de mariage 535, Rodolphe Bachellier et Marie-Louise Pouyanne, 26 septembre 1885" loading="lazy" decoding="async"></a>
+        <figcaption>Acte 535, le 26&nbsp;septembre 1885. Négociant, 33, rue Étienne-Marcel. Fils de Benjamin, propriétaire aux Ormes. V4E&nbsp;5464. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/383816/image/260937/13/full/max/0/default.jpg">Archives de Paris</a>.</figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/mariage-1885-bas.jpg"><img src="images/proprietaires/mariage-1885-bas.jpg" width="1572" height="1388" alt="Bas de l’acte de mariage de 1885, sans contrat, consentement reçu par Me Couty" loading="lazy" decoding="async"></a>
+        <figcaption>Sans contrat de mariage. Le consentement du père a été reçu le 13&nbsp;août par Me&nbsp;Couty. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/deces-bachellier-1896.jpg"><img src="images/proprietaires/deces-bachellier-1896.jpg" width="1686" height="683" alt="Acte de décès 147 de Rodolphe Bachellier, 26 février 1896, 4 rue de la Paix" loading="lazy" decoding="async"></a>
+        <figcaption>Acte 147. Mort la veille, 26&nbsp;février 1896, négociant, veuf, au 4, rue de la Paix. V4E&nbsp;8107. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/398198/image/275319/18/full/max/0/default.jpg">L’image</a>.</figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/table-1896-acte-147.jpg"><img src="images/proprietaires/table-1896-acte-147.jpg" width="1476" height="398" alt="Table du registre de 1896 : Bachellier Rodolphe, acte 147" loading="lazy" decoding="async"></a>
+        <figcaption>Table du registre. «&nbsp;Bachellier Rodolphe&nbsp;», acte&nbsp;147. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
     </section>
 
     <section class="fiche" id="marie-louise-pouyanne">
       <h3>Marie-Louise Pouyanne</h3>
-      <p>Née à Niort le 29 octobre 1852, fille de Pierre Pouyanne, serrurier à Niort, et de Jeanne Élisa Mainson, du Vésinet. Négociante, 17, rue du Quatre-Septembre. Elle épouse Rodolphe le 26 septembre 1885, sans contrat. <span class="tag tag-f">[F]</span> Au Didot-Bottin de 1888 elle est « Pouyanne (Mme), modes », rue de la Paix, n° 4. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9763471j/f2454">Gallica</a>. L’<em>Evening Star</em> du 30 septembre 1890 la range parmi les « prominent French makers ». <span class="tag tag-f">[F]</span> <a href="https://www.historyworm.com/gazete/evening_star/1890-09-30/4">p. 4</a>.</p>
-      <p>Elle meurt le 29 juillet 1891, à quatre heures du matin, au domicile conjugal, 4, rue de la Paix. L’acte 626, du lendemain, cote V4E 5498, la dit modiste, trente-neuf ans. La naissance de 1852 en fait trente-huit ans et neuf mois. <span class="tag tag-f">[F]</span> Georges Lagrange, trente ans, 6, cour des Miracles, est « cousin de la défunte ». Le second déclarant, statuaire et chevalier de la Légion d’honneur, a un nom illisible. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> La table décennale D1M9 848 la range « Bachellier Marie Louise », 30 juillet 1891. <span class="tag tag-f">[F]</span> La maison de modes continue sous son nom au moins jusqu’en 1899, « Pouyanne (maison), modes, r. de la Paix, 4 ». Le repreneur n’est pas nommé. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k32100040/f826">Didot-Bottin 1899</a>.</p>
-      <p><strong>Relation à la maison.</strong> Flohic appelle « Marie-Louise Bachelier » la femme morte peu après la construction. Le prénom, l’année 1891 et le nom marital vont à elle. Que la villa ait porté son prénom — la carte postale et le récit de Fabrice Audy disent « Villa Marie-Louise » — est une hypothèse. <span class="tag tag-s">[S]</span> <span class="tag tag-h">[H]</span> Son fils naturel Louis, né le 7 octobre 1876, est le meilleur candidat au « Pouyaume » de 1900. <span class="tag tag-h">[H]</span> <a href="#louis-pouyaume">La fiche</a>. Elle n’est pas la fille du boucher, ci-dessous, et elle n’est pas une artiste du Chat Noir : le journal ne la nomme pas. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/deces-pouyanne-1891-acte.jpg"><img src="docs/sources/extraits/2026-12-10-registres/deces-pouyanne-1891-acte.jpg" alt="Décès de Marie-Louise Pouyanne, modiste, 29 juillet 1891"></a>
-      <figcaption>Acte 626. Modiste, morte au 4, rue de la Paix. V4E 5498. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/384005/image/261126/18/full/max/0/default.jpg">L’image</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10-registres/table-decennale-1883-1892-bachellier-marie-louise.jpg"><img src="docs/sources/extraits/2026-12-10-registres/table-decennale-1883-1892-bachellier-marie-louise.jpg" alt="Table décennale 1883-1892 : Bachellier Marie Louise, 30 juillet 1891"></a>
-      <figcaption>D1M9 848. « Bachellier Marie Louise », 30 juillet 1891. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="#rodolphe-bachellier">Rodolphe</a> · <a href="histoire.html#marie-louise">La carte postale</a> · <a href="salis.html#bachelier-registres">Pourquoi ce n’est pas la danseuse de la légende, ni la fille du boucher</a></p>
+      <p>Elle est la Marie-Louise de la villa. Née à Niort le 29&nbsp;octobre 1852, fille de Pierre Pouyanne, serrurier à Niort, et de Jeanne Élisa Mainson, du Vésinet. Le jour du mariage elle est négociante, 17, rue du Quatre-Septembre. <span class="tag tag-f">[F]</span> L’arbre de Marc Le&nbsp;Chanony la dit «&nbsp;négociante, modiste célèbre des années 1880&nbsp;». <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/poeymarc?lang=fr&amp;n=pouyanne&amp;p=marie+louise&amp;oc=1">Geneanet</a>.</p>
+      <p>La rue de la Paix le confirme. Au Didot-Bottin de 1888, «&nbsp;Pouyanne (Mme), modes&nbsp;», n°&nbsp;4, dans la page où Worth occupe le n°&nbsp;7. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k9763471j/f2454">Gallica</a>. Le 30&nbsp;septembre 1890, l’<em>Evening Star</em> de Washington place ses chapeaux parmi ceux des «&nbsp;prominent French makers&nbsp;», à côté de Caroline Reboux. <span class="tag tag-f">[F]</span> <a href="https://www.historyworm.com/gazete/evening_star/1890-09-30/4">p.&nbsp;4</a>. L’argent de la villa est celui de cette maison de modes, et du négociant qu’elle a épousé l’année de l’achat.</p>
+      <p>Elle meurt à l’aube du 29&nbsp;juillet 1891, à trente-huit ans, au domicile, 4, rue de la Paix. L’acte&nbsp;626, du lendemain à dix heures et quart, cote V4E&nbsp;5498, la dit modiste, fille de Pierre Pouyanne, entrepreneur de serrurerie, et de Jeanne Élisa Mainson, femme de Rodolphe Bachellier. Georges Lagrange, trente ans, 6, cour des Miracles, «&nbsp;cousin de la défunte&nbsp;», déclare le décès. <span class="tag tag-f">[F]</span> La table décennale la range «&nbsp;Bachellier Marie Louise&nbsp;», 30&nbsp;juillet 1891. <span class="tag tag-f">[F]</span> La maison de modes lui survit&nbsp;: «&nbsp;Pouyanne (maison), modes, r. de la Paix, 4. Téléph.&nbsp;229.76&nbsp;» au Bottin de 1899, et encore <em>Les Modes</em> en 1906. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k32100040/f826">Bottin 1899</a>.</p>
+      <p>Flohic, en 2002, parle d’une Marie-Louise Bachelier, morte peu après la construction. C’est elle. Le prénom de la villa, que Fabrice Audy dit encore «&nbsp;Villa Marie-Louise&nbsp;», est le sien. Rodolphe l’a bâtie pour elle. Elle meurt l’année de l’achèvement. <span class="tag tag-s">[S]</span> <span class="tag tag-f">[F]</span></p>
+      <figure class="preuve">
+        <a href="images/proprietaires/deces-pouyanne-1891.jpg"><img src="images/proprietaires/deces-pouyanne-1891.jpg" width="1800" height="476" alt="Acte de décès 626 de Marie-Louise Pouyanne, modiste, 29 juillet 1891" loading="lazy" decoding="async"></a>
+        <figcaption>Acte 626. Modiste, morte au 4, rue de la Paix. V4E&nbsp;5498. <span class="tag tag-f">[F]</span> <a href="https://archives.paris.fr/_recherche-images/show/384005/image/261126/18/full/max/0/default.jpg">Archives de Paris</a>.</figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/deces-pouyanne-1891-declarants.jpg"><img src="images/proprietaires/deces-pouyanne-1891-declarants.jpg" width="1800" height="435" alt="Déclarants du décès de 1891 : Georges Lagrange, cousin de la défunte" loading="lazy" decoding="async"></a>
+        <figcaption>Georges Lagrange, cousin de la défunte, déclare le décès. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/table-1891-marie-louise.jpg"><img src="images/proprietaires/table-1891-marie-louise.jpg" width="1403" height="448" alt="Table décennale : Bachellier Marie Louise, 30 juillet 1891" loading="lazy" decoding="async"></a>
+        <figcaption>Table décennale D1M9&nbsp;848. «&nbsp;Bachellier Marie Louise&nbsp;», 30&nbsp;juillet 1891. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
     </section>
 
-    <section class="fiche" id="marie-louise-bachellier">
-      <h3>Marie-Louise Bachellier, la fille du boucher</h3>
-      <p>Flohic donne le nom « Marie-Louise Bachelier » à la maîtresse de Salis, morte « peu après la construction ». <span class="tag tag-s">[S]</span> La femme de Rodolphe s’appelait Pouyanne, et la table de Paris la range sous Bachellier : c’est <a href="#marie-louise-pouyanne">elle</a>, pas une maîtresse. <span class="tag tag-f">[F]</span> <span class="tag tag-h">[H]</span> pour le rôle que Flohic lui prête. Aucun acte des Ormes lu entre 1833 et 1902 ne fait une Marie-Louise fille, petite-fille ou bru d’Alexandre-Benjamin et de Pauline Robin. <span class="tag tag-f">[F]</span> Les tables de décès des Ormes, 1883-1902, lettre B, n’ont pas ce prénom composé. <span class="tag tag-f">[F]</span></p>
-      <p>La Marie Louise Bachellier de Châtellerault est une autre personne. Née le 5 décembre 1871, rue Châteauneuf, fille de Georges Benjamin Bachellier, boucher, et de Marie Adrienne Bachellier. L’acte du 2 octobre 1886 la dit morte la veille, à minuit, quatorze ans, au 117, rue Châteauneuf — cinq ans avant la date que Flohic donne à la villa. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf0814e81694d95fc/daogrp/0/133">Naissance, acte 333</a>, <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta366b9a4861e55abe/daogrp/0/75">décès, acte 289</a>. Elle n’est pas la fille du caissier.</p>
-      <p>Trois homonymes partiels, aux Ormes, pour ne pas les confondre avec elle. Marie Antoinette, veuve Ménault, meurt le 4 avril 1886, née à La Haye-Descartes, fille d’André Bachellier. Pierre Baptiste, boucher, meurt le 16 mai 1887, né à Châtellerault, fils de Pierre. Henriette Marie, un an, meurt le 1<sup>er</sup> juin 1892, fille d’Henri Louis Bachellier, l’autre serrurier. <span class="tag tag-f">[F]</span> Aucune n’est Marie-Louise, aucune n’est fille de Benjamin.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/EC-chatellerault-1871-12-06_naissance_marie-louise-bachellier.jpg"><img src="docs/sources/extraits/EC-chatellerault-1871-12-06_naissance_marie-louise-bachellier.jpg" alt="Naissance de Marie Louise Bachellier, Châtellerault, 5 décembre 1871"></a>
-      <figcaption>Acte 333. Georges Benjamin Bachellier, boucher, et Marie Adrienne Bachellier. 6 décembre 1871. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="salis.html#bachelier-registres">Pourquoi ce n’est pas la maîtresse de la notice</a> · <a href="salis.html#legende">Boulanger, 2025</a></p>
+    <section class="fiche" id="louis-pouyanne">
+      <h3>Louis Pouyanne</h3>
+      <p>Il est le fils. Né le 7&nbsp;octobre 1876 au 16, place du Marché-Saint-Honoré, enfant reconnu de Marie-Louise, il grandit dans l’ombre de la rue de la Paix. L’arbre le dit clerc de liquidateur en 1903, puis teinturier, marié à Vincennes le 1<sup>er</sup>&nbsp;mai 1903 avec Louise Alice Cuverville, mort à Paris, 8<sup>e</sup>, en 1953. <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/poeymarc?lang=fr&amp;n=pouyanne&amp;p=louis">Geneanet</a>. Les <em>Archives commerciales de la France</em> du 25&nbsp;juillet 1903 annoncent «&nbsp;Pouyanne, teinture et nettoyage&nbsp;». <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k55953112">Gallica</a>.</p>
+      <p>En 1900, la case&nbsp;383 reçoit la villa. Le n°&nbsp;A&nbsp;286, 375&nbsp;francs, vient de la case&nbsp;298, celle de Rodolphe. Louis demeure 16, boulevard Saint-Denis&nbsp;: c’est l’adresse de Lagrange, liquidateur, chez qui il est clerc. L’acte de 1951 le retrouve célibataire majeur, comptable, au 10, boulevard Bonne-Nouvelle, vendeur le 29&nbsp;mars 1903. <span class="tag tag-f">[F]</span> Le 29&nbsp;mars, il a vingt-six ans. Le 1<sup>er</sup>&nbsp;mai, il se marie. Entre les deux, il remet la maison à son cousin. Ce n’est pas une vente à un étranger. C’est la famille qui se règle, et qui garde. <span class="tag tag-s">[S]</span></p>
     </section>
 
-    <section class="fiche" id="jean-babin">
-      <h3>Jean Babin</h3>
-      <p>Aux Ormes, en 1831. L’état de sections, 4&nbsp;P&nbsp;2781, vue 12, lui donne le n°&nbsp;<strong>A&nbsp;286</strong> : une maison, sept ouvertures, et le jardin du 287. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">La vue</a>. C’est la racine de la villa. Le compte de ses successeurs dans les matrices foncières 4&nbsp;P&nbsp;2782 et 2783 n’a pas été refeuilleté. <span class="tag tag-av">[ÀV]</span></p>
-      <p class="person-links"><a href="histoire.html#a286">Le récit</a> · <a href="parcelles.html#a286">La parcelle</a> · <a href="#elisabeth-babin">Élisabeth, sur la case 298</a></p>
+    <h2 id="lagrange">Lagrange et Milord</h2>
+    <section class="fiche" id="georges-lagrange">
+      <h3>Georges Lagrange</h3>
+      <p>Frédéric Georges Lagrange naît à Blois le 23&nbsp;août 1860, fils de Georges Eugène Lagrange et d’Anne Pinault. <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/thauront?lang=fr&amp;n=lagrange&amp;p=frederic+georges">Geneanet</a>. On le voit d’abord cousin&nbsp;: le 30&nbsp;juillet 1891, à trente ans, 6, cour des Miracles, il déclare la mort de Marie-Louise. Le 27&nbsp;février 1896, à trente-six ans, il est arbitre expert, 16, boulevard Saint-Denis, et il déclare celle de Rodolphe, «&nbsp;cousin par alliance&nbsp;». Le 3&nbsp;février 1898, aux Ormes, il déclare celle de Benjamin, et l’acte le dit neveu. <span class="tag tag-f">[F]</span></p>
+      <p>L’annuaire des sociétés de 1897-1898 le publie en toutes lettres&nbsp;: «&nbsp;Liquidateur. — M.&nbsp;Lagrange, 16, boulevard Saint-Denis.&nbsp;» <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bd6t54314995m">Gallica</a>. Le 9&nbsp;janvier 1888, à Châtellerault, il a épousé Juliette Aline Léa Milord. <span class="tag tag-s">[S]</span> Le 29&nbsp;mars 1903, sans contrat, donc en communauté, il achète la villa à Louis, prix comptant, devant Me&nbsp;Couty. Transcription, volume&nbsp;1154, n°&nbsp;61. Il demeure alors 9, rue Thérèse. <span class="tag tag-f">[F]</span> Il meurt aux Ormes le 10&nbsp;septembre 1919. L’acte de notoriété est du 24&nbsp;septembre, encore Me&nbsp;Couty. <span class="tag tag-f">[F]</span> Seize ans dans la maison de sa cousine.</p>
+    </section>
+    <section class="fiche" id="juliette-milord">
+      <h3>Juliette Milord</h3>
+      <p>Juliette Aline Léa Milord, née en 1864, épouse Lagrange à Châtellerault. <span class="tag tag-s">[S]</span> Veuve, propriétaire, elle vend le 17&nbsp;juin 1920 avec leur fille Eugénie Yvonne, sans profession, demeurant rue Thérèse. Le prix est de 35&nbsp;000&nbsp;francs, Me&nbsp;Couty, volume&nbsp;1468, n°&nbsp;66. <span class="tag tag-f">[F]</span> Juliette meurt le 24&nbsp;février 1945. Elle repose au cimetière parisien de Pantin. <span class="tag tag-s">[S]</span> Le nom Milord est celui d’un architecte du pays, Fernand Milord, qui dessine à Châtellerault et aux Ormes. La parenté est le fil le plus doux. <span class="tag tag-h">[H]</span> <a href="architecture.html">L’architecture</a>.</p>
     </section>
 
-    <section class="fiche" id="elisabeth-babin">
-      <h3>Élisabeth Babin, femme Rey ou Roy</h3>
-      <p>En tête de la case 298, barrée : «&nbsp;Rey [ou Roy] femme née Babin Élisabeth aux Ormes&nbsp;». La table alphabétique, vue 18, range le même nom à cette case. <span class="tag tag-f">[F]</span> pour Babin, pour Élisabeth et pour la case ; <span class="tag tag-av">[ÀV]</span> sur la voyelle de la matrice. Les index de la Vienne donnent Anne-Élisabeth Babin, née aux Ormes le 24 mai 1816, fille de Jean Babin et d’Anne Goujon, mariée le 14 août 1837 à Charles-Adolphe Roy. On lit Roy. L’acte n’a pas été rouvert. <span class="tag tag-s">[S]</span> Elle précède Rodolphe, 1885-86. Le décès des époux Roy, avant cette date ou non, n’est pas lu. <span class="tag tag-av">[ÀV]</span> <a href="pieces.html#case-298">La page</a>.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/view-18-index-crop.png"><img src="docs/sources/extraits/2026-12-10/view-18-index-crop.png" alt="Table : femme née Babin, case 298"></a>
-      <figcaption>Table des propriétaires, vue 18. Femme née Babin, case 298. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="#jean-babin">Jean Babin</a> · <a href="#rodolphe-bachellier">Rodolphe, qui lui succède</a></p>
+    <h2 id="marche">Baillet, les Schwab, le médecin</h2>
+    <section class="fiche" id="baillet">
+      <h3>Baillet et la veuve, née Bertin</h3>
+      <p>Le 17&nbsp;juin 1920, Alphonse Georges Baillet, dit Baillet-Bertin, achète à la veuve Lagrange et à Eugénie Yvonne. Il meurt à Paris le 4&nbsp;décembre 1920. Sa mère, Marie Nicole Léontine, veuve d’Alphonse Augustin Baillet, est héritière à réserve. L’inventaire est du 11&nbsp;janvier 1921, Me&nbsp;Tollu. Le 15&nbsp;novembre 1921, le partage attribue la maison à la veuve, née Bertin. <span class="tag tag-f">[F]</span> Elle la garde peu. Le 17&nbsp;avril 1923, devant Me&nbsp;Chillocq, notaire à Parthenay, elle vend à Charles Schwab, «&nbsp;avec d’autres immeubles&nbsp;». Volume&nbsp;1574, n°&nbsp;16. <span class="tag tag-f">[F]</span> Raymond Bertin, qui a emporté le surplus aux enchères en 1922, est né à Châtillon-sur-Thouet, à trois kilomètres de Parthenay. Le nom Bertin relie les deux lots que le médecin va réunir. <span class="tag tag-s">[S]</span></p>
+    </section>
+    <section class="fiche" id="schwab">
+      <h3>Schwab frères</h3>
+      <p>Charles Schwab naît à Wintzenheim le 10&nbsp;mai 1867. Son épouse, Esther, naît à La Ferté-sous-Jouarre le 16&nbsp;janvier 1883. Ils demeurent 105, rue de Courcelles. Communauté réduite aux acquêts, contrat du 29&nbsp;octobre 1903. <span class="tag tag-f">[F]</span> Ils n’habitent pas la villa. Ils la font circuler. La maison «&nbsp;Schwab frères, Immeubles&nbsp;», avenue de Messine, a pour représentant à Poitiers M.&nbsp;Roty.</p>
+      <p>Le 13&nbsp;août 1923, <em>La Petite Gironde</em> imprime&nbsp;: «&nbsp;À vendre belle villa aux Ormes, avec petit parc, près la Vienne. Jouissance de suite.&nbsp;» On s’adresse à M.&nbsp;Roty, de la maison Schwab frères, 1, avenue de Messine. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bpt6k43682893/f6">p.&nbsp;6</a>. La même annonce paraît le 15&nbsp;août dans <em>L’Ouest-Éclair</em>. C’est notre maison, quatre mois après l’achat, un an avant la revente au médecin. <span class="tag tag-s">[S]</span> Le 10&nbsp;mars 1924, les Schwab la cèdent 40&nbsp;000&nbsp;francs. <span class="tag tag-f">[F]</span></p>
+    </section>
+    <section class="fiche" id="paul-ruault">
+      <h3>Le docteur Paul-Édouard Ruault</h3>
+      <p>Il naît à Nantes le 10&nbsp;juin 1880. Le 8&nbsp;octobre 1908, à Saint-Cloud, il épouse Marie Verdier, née à Paris, 15<sup>e</sup>, le 15&nbsp;août 1881. <span class="tag tag-f">[F]</span> Le jeudi 11&nbsp;juillet 1907, à une heure, il soutient à Paris sa thèse, n°&nbsp;362&nbsp;: <em>Les pansements au bismuth dans les maladies de l’estomac</em>. Le jury est présidé par le professeur Gilbert. La dédicace salue les professeurs de l’École de médecine de Nantes, et les médecins des hôpitaux de la ville. <span class="tag tag-f">[F]</span> La table des thèses de 1906-1907 le range à la lettre R. La BnF le catalogue, notice cb36928665b.</p>
+      <p>Le <em>Guide Rosenwald</em> suit sa carrière. En 1922, «&nbsp;Ruault (Paul) 1907, à Pornichet&nbsp;». En 1925, «&nbsp;Ruault (P.-E.), Les Ormes (Vienne)&nbsp;», et dans la liste du canton&nbsp;: «&nbsp;Ruault (P.-E.) 1907&nbsp;». En 1928, «&nbsp;Ruault (P.&nbsp;E.) 1907&nbsp;», aux Ormes, entre le docteur Lafay et le pharmacien Bosc. En 1935, «&nbsp;Ruault (P.), St-Georges-s.-L.&nbsp;» — Saint-Georges-sur-Loire. <span class="tag tag-f">[F]</span> C’est le médecin des Ormes entre l’achat et la revente.</p>
+      <p>Les 10 et 11&nbsp;mars 1924, devant Me&nbsp;Pichon, il réunit les deux lots. Des Schwab, la maison, 40&nbsp;000&nbsp;francs. De Raymond Bertin et de Renée Marie Loreau, le surplus, 5&nbsp;000&nbsp;francs. Transcription le 26&nbsp;mars, volume&nbsp;1605, n°&nbsp;5. <span class="tag tag-f">[F]</span> Le 23&nbsp;février 1928, il vend le tout à Octave Cherigny, 100&nbsp;000&nbsp;francs, Me&nbsp;Caillault. Moitié comptant, le reste en 1928 et 1929, à cinq pour cent. Volume&nbsp;1710, n°&nbsp;56. <span class="tag tag-f">[F]</span> Quatre ans de médecine de bourg, dans la villa de la modiste.</p>
+      <figure class="preuve">
+        <a href="images/proprietaires/ruault-these-1907.jpg"><img src="images/proprietaires/ruault-these-1907.jpg" width="1030" height="1604" alt="Page de titre de la thèse de Paul Ruault, 11 juillet 1907" loading="lazy" decoding="async"></a>
+        <figcaption>Thèse n°&nbsp;362, soutenue le 11&nbsp;juillet 1907. Paul Ruault. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/ruault-these-dedicace.jpg"><img src="images/proprietaires/ruault-these-dedicace.jpg" width="966" height="1574" alt="Dédicace de la thèse à l’École de médecine de Nantes" loading="lazy" decoding="async"></a>
+        <figcaption>À l’École de médecine de Nantes, et aux médecins des hôpitaux. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/theses-paris-ruault.png"><img src="images/proprietaires/theses-paris-ruault.png" width="1400" height="180" alt="Table des thèses de Paris, 1906-1907 : Ruault Paul, pansements au bismuth" loading="lazy" decoding="async"></a>
+        <figcaption>Table des thèses, 1906-1907. «&nbsp;Ruault (Paul). Les pansements au bismuth…&nbsp;» 362. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/rosenwald-1922-pornichet.png"><img src="images/proprietaires/rosenwald-1922-pornichet.png" width="570" height="420" alt="Guide Rosenwald 1922 : Ruault Paul 1907 à Pornichet" loading="lazy" decoding="async"></a>
+        <figcaption>Rosenwald 1922. «&nbsp;Ruault (Paul) 1907, à Pornichet.&nbsp;» <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/rosenwald-1925-ormes.png"><img src="images/proprietaires/rosenwald-1925-ormes.png" width="820" height="380" alt="Guide Rosenwald 1925 : Ruault P.-E. 1907 aux Ormes" loading="lazy" decoding="async"></a>
+        <figcaption>Rosenwald 1925. «&nbsp;Ruault (P.-E.) 1907&nbsp;», aux Ormes. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/rosenwald-1925-ormes-alpha.png"><img src="images/proprietaires/rosenwald-1925-ormes-alpha.png" width="1140" height="230" alt="Guide Rosenwald 1925, index : Ruault P.-E., Les Ormes, Vienne" loading="lazy" decoding="async"></a>
+        <figcaption>Même année, l’index. «&nbsp;Ruault (P.-E.), Les Ormes (Vienne).&nbsp;» <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/rosenwald-1928-ormes.png"><img src="images/proprietaires/rosenwald-1928-ormes.png" width="970" height="400" alt="Guide Rosenwald 1928 : Ruault P. E. 1907 aux Ormes" loading="lazy" decoding="async"></a>
+        <figcaption>Rosenwald 1928. Les Ormes. «&nbsp;Ruault (P.&nbsp;E.) 1907.&nbsp;» <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="images/proprietaires/rosenwald-1935-st-georges.png"><img src="images/proprietaires/rosenwald-1935-st-georges.png" width="1118" height="180" alt="Guide Rosenwald 1935 : Ruault P., Saint-Georges-sur-Loire" loading="lazy" decoding="async"></a>
+        <figcaption>Rosenwald 1935. «&nbsp;Ruault (P.), St-Georges-s.-L. (M.-et-L.).&nbsp;» <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
     </section>
 
-    <section class="fiche" id="bodin-joseph">
-      <h3>Bodin Joseph</h3>
-      <p>Jardinier, aux Ormes. <strong>Parcelles.</strong> Il tient la petite maison du n°&nbsp;285, pas la villa. Le folio 535 a été lu comme portant aussi le 286 : l’état de 1831 donne ce numéro à <a href="#jean-babin">Jean Babin</a>, et l’on ne le lui reprend pas sans relecture. <span class="tag tag-f">[F]</span> pour le 285 ; <span class="tag tag-av">[ÀV]</span> pour une ligne 286 sur son folio. Un lien avec Marguerite Bodin, belle-mère du serrurier, n’est pas établi. <span class="tag tag-h">[H]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2782-vue318_bodin-joseph.jpg"><img src="docs/sources/extraits/4P2782-vue318_bodin-joseph.jpg" alt="Folio 535 : Bodin Joseph, jardinier aux Ormes"></a>
-      <figcaption>Folio 535. « Bodin Joseph, jardinier, aux Ormes ». Sortie 1869. 4 P 2782, vue 318. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Le récit</a></p>
+    <h2 id="cherigny-leniaud">Cherigny, puis Leniaud</h2>
+    <section class="fiche" id="octave-cherigny">
+      <h3>Octave Ambroise Cherigny</h3>
+      <p>Il naît aux Ormes en 1876. L’arbre Geneanet de luly1 le dit Octave Ambroise Cherigny, marié en 1903 à Dalila Boucq, d’Antogny-le-Tillac. Les recensements le retrouvent aux Ormes et à Sepmes, époux d’une Dalila. <span class="tag tag-s">[S]</span> L’acte de 1951 nomme son épouse Dalila Éléonore Boucq, sans profession. Le 23&nbsp;février 1928 ils achètent au docteur Ruault, 100&nbsp;000&nbsp;francs. Le 16&nbsp;avril 1941 ils vendent à Louis Leniaud, devant Me&nbsp;Planchon, qui supplée Me&nbsp;Percevault, mobilisé. <span class="tag tag-f">[F]</span> Treize ans d’un enfant du pays dans la maison du pays.</p>
+      <figure class="preuve">
+        <a href="images/proprietaires/geneanet-cherigny.png"><img src="images/proprietaires/geneanet-cherigny.png" width="1920" height="1072" alt="Recherche Geneanet Cherigny Octave : épouse Boucq, Les Ormes, mariage 1903" loading="lazy" decoding="async"></a>
+        <figcaption>Geneanet. Octave Cherigny, épouse Boucq Dalila, 1903, Les Ormes et Antogny-le-Tillac. Arbre de luly1. <span class="tag tag-s">[S]</span></figcaption>
+      </figure>
+    </section>
+    <section class="fiche" id="louis-leniaud">
+      <h3>Louis Alphonse Eugène Leniaud</h3>
+      <p>Il naît à Lussac-les-Châteaux le 12&nbsp;janvier 1895. Il meurt à Paris, 7<sup>e</sup>, le 24&nbsp;novembre 1978. <span class="tag tag-f">[F]</span> Normalien de Poitiers, instituteur, puis professeur. En 1915 il est au 7<sup>e</sup> régiment d’infanterie coloniale, et rejoint le RICM en 1916. Verdun, Douaumont, le Chemin des Dames, Le Plessis-de-Roye. Henri Bordeaux écrit de lui&nbsp;: «&nbsp;Le jeune aspirant Leniaud conte aussi bien qu’il se bat.&nbsp;» Croix de guerre, cinq citations. Chevalier de la Légion d’honneur le 5&nbsp;juillet 1925, lieutenant de réserve au 41<sup>e</sup> bataillon de chasseurs. Officier le 10&nbsp;novembre 1948. Commandeur de l’ordre national du Mérite le 7&nbsp;mai 1965, lieutenant-colonel d’infanterie de marine de réserve. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span></p>
+      <p>Il est l’un des fondateurs, le 15&nbsp;mars 1930, de l’association des anciens du RICM, dont il devient président national d’honneur. Mobilisé en 1939-1940, il sert dans les Forces françaises combattantes et les Forces françaises de l’intérieur. <span class="tag tag-s">[S]</span> <a href="http://www.anciens-du-ricm.org/20_cont/06-biblio/biblio.html">Anciens du RICM</a>. <a href="https://www.honneurshereditaires.net/">Association des honneurs héréditaires, bulletin n°&nbsp;60</a>. Son fils aîné, Jacques Louis, né à Saint-Maurice le 23&nbsp;mai 1925, mort à Vouneuil-sur-Vienne le 29&nbsp;avril 2013, est médecin de la marine. Le petit-fils, Jean-Michel Leniaud, né à Toulon en 1951, inspecteur des monuments historiques, dirige l’École des chartes de 2011 à 2016. <span class="tag tag-s">[S]</span> La villa a donc appartenu au grand-père d’un historien du patrimoine.</p>
+      <p>Le 16&nbsp;avril 1941, professeur, 27, avenue du Parc-des-Princes, il achète pour la communauté de Jeanne Yvonne Sylvine Sarrazin, née à Thuré le 18&nbsp;avril 1897. Le prix est payé comptant. Me&nbsp;Planchon signe à la place de Me&nbsp;Percevault, «&nbsp;alors mobilisé&nbsp;». Transcription le 15&nbsp;mai, volume&nbsp;1993, n°&nbsp;21. <span class="tag tag-f">[F]</span> Le 29&nbsp;juillet 1951, avec sa femme, il vend à Armand et Yvette Audy, un million de francs. L’acte décrit une maison déjà longue&nbsp;: vestibule, salon, salle à manger, chambres, et, dans le jardin, poulailler et pigeonnier. <span class="tag tag-f">[F]</span> C’est ce pigeonnier que T’ang peindra.</p>
+      <figure class="preuve">
+        <a href="images/proprietaires/legion-leniaud.png"><img src="images/proprietaires/legion-leniaud.png" width="1920" height="660" alt="Liste des décorés : Louis Alphonse Eugène Leniaud, Légion d’honneur 1925 et 1948, Mérite 1965" loading="lazy" decoding="async"></a>
+        <figcaption>Liste unique des décorés. Chevalier, 5&nbsp;juillet 1925. Officier, 10&nbsp;novembre 1948. Commandeur du Mérite, 7&nbsp;mai 1965. Né le 12&nbsp;janvier 1895 à Lussac-les-Châteaux, mort le 24&nbsp;novembre 1978. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/1951-vente-leniaud-audy_p1_vendeur-leniaud-professeur.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p1_vendeur-leniaud-professeur.png" width="1200" height="751" alt="Acte de 1951 : Louis Leniaud, professeur" loading="lazy" decoding="async"></a>
+        <figcaption>Acte du 29&nbsp;juillet 1951. Louis Leniaud, professeur. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/1951-vente-leniaud-audy_p14_etat-civil-leniaud-sarrazin.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p14_etat-civil-leniaud-sarrazin.png" width="1200" height="436" alt="État civil de Louis Leniaud et de Jeanne Sarrazin, acte de 1951" loading="lazy" decoding="async"></a>
+        <figcaption>Né à Lussac-les-Châteaux le 12&nbsp;janvier 1895. Jeanne Sarrazin, née à Thuré le 18&nbsp;avril 1897. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
     </section>
 
-    <section class="fiche" id="bodin-louis-veuve">
-      <h3>Veuve de Louis Bodin</h3>
-      <p><strong>Parcelles (1831).</strong> Tableau 4&nbsp;P&nbsp;2781, vue 12 : A&nbsp;285, maison et cour. Le n°&nbsp;286, sur la même page, est la maison de Jean Babin, pas un sol à son nom. <span class="tag tag-f">[F]</span> Folio 93 : sortie 1838 vers 535. Plus ancienne contribuable lue sur le n°&nbsp;285. Pas de Salis, et pas la villa. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2781-vue12_A285-bodin.jpg"><img src="docs/sources/extraits/4P2781-vue12_A285-bodin.jpg" alt="Tableau 1832 : A 285 veuve Bodin"></a>
-      <figcaption>Section A, n° 285, maison et cour, veuve de Louis Bodin. 4 P 2781, vue 12. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4P2782-vue93_bodin-louis-veuve.jpg"><img src="docs/sources/extraits/4P2782-vue93_bodin-louis-veuve.jpg" alt="Folio 93 : Bodin Louis veuve"></a>
-      <figcaption>Folio 93. Bodin Louis veuve. Sortie 1838, porté à 535. 4 P 2782, vue 93. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#la-maison">Le récit</a></p>
+    <h2 id="audy">Les Audy</h2>
+    <section class="fiche" id="armand-audy">
+      <h3>Armand Audy et Yvette Lepage</h3>
+      <p>Armand naît à Puyguilhem, aujourd’hui Thénac, le 5&nbsp;août 1901. Il meurt à Tours le 25&nbsp;mai 1977. En 1951 il est chef distributeur à la Société nationale des chemins de fer. En 1958, retraité. Yvette Hélène Janny Lepage naît à Blois le 23&nbsp;août 1907. Elle meurt à Châtellerault le 22&nbsp;juin 1991, acte n°&nbsp;313. Ils se marient à Malakoff le 7&nbsp;juin 1930, et demeurent à Tours, 5, rue René-Boylesve. <span class="tag tag-f">[F]</span></p>
+      <p>Le 29&nbsp;juillet 1951, en l’étude de Me&nbsp;René Percevault, ils achètent un million de francs. Le conseil des acquéreurs est Me&nbsp;Motte. La propriété, section&nbsp;A, n°&nbsp;285 à 295, fait environ quinze ares, close de murs, avec trois puits communs. <span class="tag tag-f">[F]</span> En décembre 1958 ils ajoutent le jardin des Chennevières, AB&nbsp;73, sept ares soixante-dix, acheté 100&nbsp;000&nbsp;francs aux héritières Aubron. <span class="tag tag-f">[F]</span> À la mort d’Armand, Raymond a la nue-propriété, Yvette l’usufruit. À la mort d’Yvette, le 22&nbsp;juin 1991, le fils a la pleine propriété. Attestation de Me&nbsp;Monjalon, à Dangé, le 5&nbsp;juillet 1991. <span class="tag tag-f">[F]</span></p>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/1951-vente-leniaud-audy_p1_acquereurs-audy.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p1_acquereurs-audy.png" width="1200" height="637" alt="Acte de 1951 : Armand Audy et Yvette Lepage, acquéreurs" loading="lazy" decoding="async"></a>
+        <figcaption>Acquéreurs. Armand Audy et Yvette Lepage. 29&nbsp;juillet 1951. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/1951-vente-leniaud-audy_p10_prix-un-million.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p10_prix-un-million.png" width="1200" height="1056" alt="Acte de 1951 : prix d’un million de francs" loading="lazy" decoding="async"></a>
+        <figcaption>Un million de francs. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+    </section>
+    <section class="fiche" id="raymond-audy">
+      <h3>Raymond Audy</h3>
+      <p>Raymond Jean Audy naît à Tours le 23&nbsp;mai 1932. Il meurt à Paris, 10<sup>e</sup>, le 17&nbsp;février 1996. <span class="tag tag-f">[F]</span> Publiciste, il publie en 1971 <em>Stratégie publicitaire et marketing</em>, chez Dunod. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> En 1951 ou 1952, l’année où ses parents achètent la villa, il rencontre à l’École des langues orientales le peintre T’ang Haywen. Ils ne se quitteront plus. Raymond sert en Algérie, où il croise le poète Marc Alyn, qu’il présente à T’ang en 1960. Il présente aussi T’ang à la troupe du Théâtre antique de la Sorbonne. <span class="tag tag-s">[S]</span> <a href="https://www.tanghaywenarchives.com/fr/friends/raymond-audy">T’ang Haywen Archives</a>.</p>
+      <p>Dans le pigeonnier, T’ang peint une femme brune et élégante, assise à une table, un livre ouvert, des fruits, des fleurs. Le tableau reste plus de quarante ans dans la salle à manger, puis rejoint une collection parisienne. Les archives y voient l’arrivée de Caroline Waldé. La famille Audy-Waldé soigne T’ang jusqu’à sa mort, le 9&nbsp;septembre 1991. Philippe Koutouzis nomme le cercle&nbsp;: Raymond, Caroline, Janine Waldé, la sœur médecin, et Fabrice, leur fils. <span class="tag tag-s">[S]</span> En 1988, Raymond agrandit encore le jardin&nbsp;: AB&nbsp;89 et 90, des Garcia, 20&nbsp;000&nbsp;francs, le 16&nbsp;juin&nbsp;; AB&nbsp;88, des Cron, 8&nbsp;000&nbsp;francs, le 25&nbsp;août. Me&nbsp;Monjalon. <span class="tag tag-f">[F]</span></p>
+      <figure class="preuve">
+        <a href="images/proprietaires/raymond-audy.jpg"><img src="images/proprietaires/raymond-audy.jpg" width="1200" height="1200" alt="Portrait de Raymond Audy, archives T’ang Haywen" loading="lazy" decoding="async"></a>
+        <figcaption>Raymond Audy. Photographie des archives T’ang Haywen. <span class="tag tag-s">[S]</span></figcaption>
+      </figure>
+    </section>
+    <section class="fiche" id="caroline-walde">
+      <h3>Caroline Waldé</h3>
+      <p>Elle est la Caroline de la villa. Comédienne, elle joue le 7&nbsp;octobre 1959 dans <em>Les Petits Bourgeois</em> de Gorki, adaptation d’Adamov, mise en scène de Grégory Chmara, au Théâtre de l’Œuvre, aux côtés de Pierre Valde, Étienne Bierry, Bernard Fresson et Hélène Roussel. Le 21&nbsp;mars 1960, elle est dans <em>Les Radis creux</em> de Jean Meckert, au Poche-Montparnasse, mise en scène d’Étienne Bierry. <span class="tag tag-f">[F]</span> Programmes de la collection Jacques Lemarchand, BnF, Arts du spectacle, WNZ-1 (730) et WNZ-1 (1488). Raymond la rencontre au théâtre, et l’épouse. La fiche foncière la nomme Caroline Waldé, séparation de biens. <span class="tag tag-f">[F]</span></p>
+      <figure class="preuve">
+        <a href="docs/sources/extraits/anf-2025_p2_fiche-audy-raymond_entete-walde.png"><img src="docs/sources/extraits/anf-2025_p2_fiche-audy-raymond_entete-walde.png" width="1200" height="174" alt="Fiche de publicité foncière : Raymond Audy et Caroline Waldé" loading="lazy" decoding="async"></a>
+        <figcaption>Fiche de Raymond Audy. En-tête au nom de Caroline Waldé. <span class="tag tag-f">[F]</span></figcaption>
+      </figure>
+    </section>
+    <section class="fiche" id="fabrice-audy">
+      <h3>Fabrice Audy</h3>
+      <p>Le 8&nbsp;septembre 2020, autour d’un gâteau de la pâtisserie Raveau, il raconte à Héloïse Dallez, pour l’office de tourisme du Grand Châtellerault, une maison dans sa famille depuis soixante-dix ans. «&nbsp;C’est en hommage à sa maman que M.&nbsp;Audy l’a baptisée Villa Caroline.&nbsp;» Et, à l’origine, elle s’appelait Villa Marie-Louise. <span class="tag tag-s">[S]</span> <a href="https://www.tourisme-chatellerault.fr/2020/09/08/les-ormes-la-surprise-du-chef-1-2/">L’article</a>. Les deux prénoms sont vrais. Marie-Louise est la modiste de 1891. Caroline est la comédienne. Entre les deux, un siècle de propriétaires, et le même toit.</p>
     </section>
 
-    <section class="fiche" id="raymond-bertin">
-      <h3>Raymond Louis Jules Auguste Bertin</h3>
-      <p>Directeur d’exploitation, 55, boulevard des Batignolles, Paris. Né à Châtillon-sur-Thouet le 16 janvier 1884. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la maison.</strong> Lot « surplus » seulement. Emporte aux enchères le 26 juin 1922, Me Couty (vol. 1545 n° 46). Revend aux Huault en mars 1924, 5 000 F, avec sa femme. Hypothèse de parenté avec la veuve Baillet née Bertin — non démontrée. <span class="tag tag-f">[F]</span> <span class="tag tag-h">[H]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p7_surplus-bertin-adjudication.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p7_surplus-bertin-adjudication.png" alt="Acte de 1951 : adjudication Bertin du surplus"></a>
-      <figcaption>Adjudication Bertin, surplus. Acte de 1951, page 7. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p8_adjudication-couty-1922-vol1545-46.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p8_adjudication-couty-1922-vol1545-46.png" alt="Acte de 1951 : adjudication Couty 1922, volume 1545 n° 46"></a>
-      <figcaption>26 juin 1922, Me Couty, vol. 1545 n° 46. Acte de 1951, page 8. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p5_etat-civil-bertin.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p5_etat-civil-bertin.png" alt="Acte de 1951 : état civil Bertin"></a>
-      <figcaption>État civil. Raymond Bertin. Acte de 1951, page 5. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#surplus">Dans le récit</a></p>
+    <h2 id="vente-2026">La vente de 2026</h2>
+    <section class="fiche">
+      <h3>17 mars 2026</h3>
+      <p>Le fichier des demandes de valeurs foncières enregistre, au 13, rue Pierre-d’Argenson, une vente du 17&nbsp;mars 2026, pour 345&nbsp;000&nbsp;euros. Sept parcelles&nbsp;: AB&nbsp;73, 87, 88, 89, 90, 236 et 237, environ 2&nbsp;885&nbsp;m<sup>2</sup>. Les locaux sont une maison de 182&nbsp;m<sup>2</sup>, une maison de 28&nbsp;m<sup>2</sup>, et une dépendance. <span class="tag tag-f">[F]</span> <a href="https://app.dvf.etalab.gouv.fr/">DVF</a>. L’acquéreur n’est pas nommé dans les sources publiques. Aucune annonce retrouvée ne précède la mutation. La maison quitte les Audy, avec ses jardins réunis depuis 1924, 1958 et 1988. <span class="tag tag-f">[F]</span></p>
     </section>
 
-    <section class="fiche" id="renee-loreau">
-      <h3>Renée Marie Loreau</h3>
-      <p>Femme de Raymond Bertin, née à Creil le 21 janvier 1888. Contrat séparation de biens, 27 avril 1912, Me Tollu. Finale du nom douteuse. Vend le surplus avec lui en 1924. <span class="tag tag-av">[ÀV]</span> <span class="tag tag-f">[F]</span></p>
-    </section>
-
-    <section class="fiche" id="emile-naturel">
-      <h3>Émile Augustin Naturel</h3>
-      <p>Propriétaire aux Ormes, mari de Marie Rose Carry. Donation entre époux 22 mai 1883, Me Mahoudeau. À la mort de sa femme (11 mars 1917), part du bien propre avec les cousins Rimodeau ; adjudication du surplus en 1922. Graphie « Naturel » attestée ; « Maturel » très rare. <span class="tag tag-s">[S]</span> <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p8_carry-naturel-deces-1917-mahoudeau.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p8_carry-naturel-deces-1917-mahoudeau.png" alt="Acte de 1951 : Carry, Naturel, décès 1917"></a>
-      <figcaption>Carry / Naturel, décès 1917, donation Mahoudeau. Acte de 1951, page 8. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="rimodeau">
-      <h3>Pierre Rimodeau et Adrienne Constance Rimodeau</h3>
-      <p>Cousins germains de Marie Rose Carry, cultivateurs. Adrienne épouse d’Adrien Élie Champion. Vendent aux enchères avec Naturel le 26 juin 1922 (surplus). Nom attesté en Touraine du Sud. Domiciles « Vaigné » / « Luchés » peut-être communaux. Pierre marié à Julienne Moreau (nom serré). <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-    </section>
-
-    <section class="fiche" id="marie-rose-carry">
-      <h3>Marie Rose Carry</h3>
-      <p>Fille d’Anne Rimodeau et de Jules Carry, femme d’Émile Naturel. Bien propre (succession de sa mère). Meurt aux Ormes le 11 mars 1917 ; inventaire 6 septembre, Me Couty. Graphie « Carry » non recoupée par l’état civil. Ce n’est pas une Marie-Louise ; le surplus n’est pas, par une pièce, la villa de la légende. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-      <p class="person-links"><a href="histoire.html#surplus">Dans le récit</a></p>
-    </section>
-
-    <section class="fiche" id="anne-rimodeau">
-      <h3>Anne Rimodeau, veuve de Jules Carry</h3>
-      <p>Achète à Pierre Blot et Caroline Mauny le 19 mars 1875, Me Alexis-Valentin Bailly. Prix payé le 25 juillet 1878. Transcription volume 570, n° 64. Transmet à sa fille Marie Rose. C’est le lot surplus, à 5&nbsp;000&nbsp;francs. Ce n’est pas la villa : elle est le lot à 40&nbsp;000&nbsp;francs, le n°&nbsp;A&nbsp;286. <span class="tag tag-f">[F]</span> pour l’acte ; <span class="tag tag-s">[S]</span> pour dire que ce 286 est la maison d’aujourd’hui.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p8_veuve-carry-achat-blot-mauny-1875.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p8_veuve-carry-achat-blot-mauny-1875.png" alt="Acte de 1951 : veuve Carry achète à Blot et Mauny, 1875"></a>
-      <figcaption>Veuve Carry ← Blot et Mauny, 19 mars 1875, vol. 570 n° 64. Acte de 1951, page 8. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="pierre-blot">
-      <h3>Pierre Blot</h3>
-      <p>Propriétaire aux Ormes. Avec sa femme, plus ancien vendeur nommé par les titres du surplus, 19 mars 1875. L’acte s’arrête là à la demande des parties — on ne sait pas de qui il tenait le bien. Pas le lot de la villa Pouyaume. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span></p>
-      <p class="person-links"><a href="histoire.html#surplus">Dans le récit</a> · <a href="pieces.html#acte-1951">La page où l’origine s’arrête</a></p>
-    </section>
-
-    <section class="fiche" id="caroline-mauny">
-      <h3>Caroline Mauny</h3>
-      <p>Femme de Pierre Blot, vend avec lui en 1875. Porte le prénom que la maison prendra plus tard. On le signale ; rien ne relie cette Caroline de 1875 au nom « Villa Caroline », déjà imprimé en 2002. <span class="tag tag-h">[H]</span> <a href="pieces.html#flohic">Flohic, p. 282</a>.</p>
-    </section>
-
-    <h2 id="jardins">Ceux qui ont vendu les jardins</h2>
-
-    <section class="fiche" id="aubron">
-      <h3>La famille Aubron</h3>
-      <p><strong>Parcelle.</strong> AB 73, jardin de la ruelle des Chennevières, 7 a 70 ca. Pierre François Aubron, hôtelier aux Ormes, l’achète le 8 avril 1929 à la veuve Bessereau et aux Bessereau-Gaudichard, Me Caillault (vol. 1737 n° 19). Marié à Émilie Gabrielle Maquignon à Naintré vers le 11 octobre 1880. Mort le 23 août 1940 ; elle meurt aux Ormes, route nationale, le 9 avril 1956. <span class="tag tag-f">[F]</span></p>
-      <p>Trois filles : Jeanne Marthe Crochard (morte 30 août 1957, nièce légataire universelle) ; Émilie Éloïse veuve Cornu (morte avant sa mère) ; Fernande Alie Georgette Ridet (née Naintré 15 janvier 1899, épouse Alfred Ridet). Petite-fille : Jeanne Fernande Gabrielle Cornu, veuve Baron (née Ormes 26 janvier 1916), tutrice de Jeannine Baron (née 2 juin 1936). Vente aux Audy le 13 décembre 1958, 100 000 F. <span class="tag tag-f">[F]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1958-vente-aubron-audy_p1_designation-jardin-chennevieres.png"><img src="docs/sources/extraits/1958-vente-aubron-audy_p1_designation-jardin-chennevieres.png" alt="Acte de 1958 : jardin des Chennevières"></a>
-      <figcaption>Jardin, ruelle des Chennevières. Acte du 13 décembre 1958, page 1. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1958-vente-aubron-audy_p2_cadastre-AB73-7a70.png"><img src="docs/sources/extraits/1958-vente-aubron-audy_p2_cadastre-AB73-7a70.png" alt="Acte de 1958 : AB 73, sept ares soixante-dix"></a>
-      <figcaption>AB 73, sept ares soixante-dix centiares. Acte de 1958, page 2. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/1958-vente-aubron-audy_p1_venderesses-ridet-cornu-baron.png"><img src="docs/sources/extraits/1958-vente-aubron-audy_p1_venderesses-ridet-cornu-baron.png" alt="Acte de 1958 : venderesses Ridet, Cornu, Baron"></a>
-      <figcaption>Venderesses. Ridet, Cornu, Baron. Acte de 1958, page 1. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="histoire.html#audy">Dans le récit</a> · <a href="pieces.html#acte-1958">L’acte</a> · <a href="docs/sources/Vente_CTS_AUBRON_a_AUDY.pdf">PDF 1958</a></p>
-    </section>
-
-    <section class="fiche" id="cron">
-      <h3>Les consorts Cron</h3>
-      <p><strong>Parcelle.</strong> AB 88, vendue à Raymond Audy le 25 août 1988, 8 000 F. Fiche : nés 7 mars 1922 et 4 juin 1923. <span class="tag tag-f">[F]</span> En amont : vente 12 juin 1939, Gouron → Cron, Me Percevault, « puits commun avec Doury », vol. 1963 n° 20. Que ce soit déjà AB 88 est une déduction. <span class="tag tag-s">[S]</span> En 1951, Cron confronte la maison au couchant.</p>
-      <p class="person-links"><a href="pieces.html#note">La note des servitudes</a> · <a href="docs/sources/Note_servitudes_titres_anterieurs.pdf">PDF</a></p>
-    </section>
-
-    <section class="fiche" id="garcia">
-      <h3>Les consorts Garcia</h3>
-      <p><strong>Parcelles.</strong> AB 89 et AB 90, vendues à Raymond Audy le 16 juin 1988, 20 000 F. Fiche : nés 23 mars 1924 et 11 mars 1931. Rien d’autre lu. <span class="tag tag-f">[F]</span></p>
-      <p class="person-links"><a href="pieces.html#anf">La fiche de Raymond</a></p>
-    </section>
-
-    <h2 id="salis-fiches">La famille Salis</h2>
-    <p>Ces personnes ont un compte au bureau des hypothèques de Châtellerault. <strong>Aucune pièce lue de la maison ne les nomme.</strong> Ni le n°&nbsp;286, de Babin à Rodolphe Bachellier puis à Pouyaume, ni le n°&nbsp;285 du serrurier. On les fiche pour le bord de l’enquête : Tour et vigne de Naintré, vente familiale de 1898. Le détail est dans <a href="salis.html">la question Salis</a>.</p>
-
-    <section class="fiche" id="julie-contreau">
-      <h3>Julie Contreau</h3>
-      <p>Grand-mère paternelle de Rodolphe, née Châtellerault 1787, morte 1868, fille de Pierre Contreau et Marie Louise Beaupoil. Épouse « Salis Salis » le 3 février 1807. <span class="tag tag-s">[S]</span> <a href="https://gw.geneanet.org/gebane86?lang=fr&amp;n=contreau&amp;p=julie">Geneanet</a>. Oberthür voit dans ce Salis un fils illégitime d’un Salis des Grisons. <span class="tag tag-s">[S]</span> <a href="http://academie-de-touraine.com/Tome_22_files/138_243-275.pdf">Académie de Touraine, t.&nbsp;22</a>.</p>
-      <p><strong>Relation à la maison / au bourg.</strong> Oncle Jean Hilaire Contreau ; le notaire des Ormes 1814–1835 s’appelle Joseph-Hilaire Contreau. Parenté plausible : place la famille dans le bourg deux générations avant Rodolphe, à l’étude de la Grande Rue. Aucun droit prouvé sur la villa. <span class="tag tag-h">[H]</span></p>
-    </section>
-
-    <section class="fiche" id="louis-salis">
-      <h3>Louis Salis</h3>
-      <p>Père de Rodolphe. Né Châtellerault 19 septembre 1818, mort 4 novembre 1897. Confiseur et limonadier ; épouse Joséphine Jeanne Caussin à Poitiers en 1848. <span class="tag tag-s">[S]</span> Table : ligne barrée « Louis, confiseur, Châtellerault », marge « époux Caussin », volume 42, case 773. <span class="tag tag-f">[F]</span> Maison natale de Rodolphe : rue Gaudeau-Lerpinière. <span class="tag tag-s">[S]</span> <strong>Relation à la villa :</strong> aucune pièce lue.</p>
-    </section>
-
-    <section class="fiche" id="josephine-caussin">
-      <h3>Joséphine Jeanne Caussin</h3>
-      <p>Femme de Louis, 1818–1901. Sa succession, si déclarée, aurait la même composition que celle de son mari. Non lue. <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span> Pas de lien lu à la villa.</p>
-    </section>
-
-    <section class="fiche" id="rodolphe-salis">
-      <h3>Rodolphe Maximin Constant Salis</h3>
-      <p>Né Châtellerault 29 mai 1851, mort Tour de Naintré 20 mars 1897. Fondateur du Chat Noir. Épouse <a href="#gabrielle-thiennet">Marie-Gabrielle Thiennet</a> le 27 septembre 1881, Paris 18<sup>e</sup>. <span class="tag tag-f">[F]</span> <a href="https://latourdenaintre.fr/le-chateau/rodolphe-salis/">Tour de Naintré</a> ; <span class="tag tag-s">[S]</span> pour le mariage. Table : « directeur du Chat Noir », volume 97, case 148 ; autre ligne « homme de lettres, époux Thiennet ». <span class="tag tag-f">[F]</span></p>
-      <p><strong>Biens lus.</strong> Trois acquisitions transcrites en 1890 sur la case 148. La 3<sup>e</sup> (14 novembre, 3 300 F) = vigne au lieu-dit « les Ormes », <em>commune de Naintré</em>, 7 novembre 1890, Me Lasserré. Les deux autres (20 600 F et 19 007 F) : commune non lue — seules pièces qui pourraient encore toucher Les Ormes. Tour de Naintré achetée 1892. <span class="tag tag-f">[F]</span></p>
-      <p><strong>Relation à la villa.</strong> Aucun acte lu de la maison ne le cite. Ni le n°&nbsp;286, où la case 298 nomme <a href="#rodolphe-bachellier">Rodolphe Bachellier</a>, comptable à Paris, ni le n°&nbsp;285 du serrurier. <span class="tag tag-f">[F]</span> Les pages reproduites de l’inventaire MC/RS//1248 ne portent pas la commune des Ormes : les 20&nbsp;600 et 19&nbsp;007&nbsp;francs de 1890 sont la Tour et ses terres à Naintré, et la vigne est «&nbsp;les Viornes&nbsp;», à Naintré. Les pièces 3 à 8 de la cote 17 ne sont pas dans les clichés. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> La tradition orale (Fabrice Audy, 2020 ; France&nbsp;3, 2018) et Flohic, au conditionnel, lui attribuent encore la construction. <span class="tag tag-s">[S]</span> L’identité avec le comptable n’est pas prouvée. <span class="tag tag-f">[F]</span> <a href="salis.html">L’enquête</a>.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q153-vue53_case148_salis-rodolphe_trois-acquisitions-1890.png"><img src="docs/sources/extraits/4Q153-vue53_case148_salis-rodolphe_trois-acquisitions-1890.png" alt="Case 148 : trois acquisitions de Rodolphe en 1890"></a>
-      <figcaption>Case 148. Trois acquisitions transcrites en 1890. 4 Q 153, vue 53. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q48-vue10_zoom-volume-rodolphe-97-case148.png"><img src="docs/sources/extraits/4Q48-vue10_zoom-volume-rodolphe-97-case148.png" alt="Table : Rodolphe, volume 97, case 148"></a>
-      <figcaption>Table. Rodolphe, volume 97, case 148. 4 Q 48, vue 10. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="salis.html">L’enquête</a> · <a href="pieces.html#case-148">La case 148</a> · <a href="histoire.html#salis-en-marge">Dans le récit</a> · <a href="docs/sources/4Q153_vue53.jpg">Vue entière</a></p>
-    </section>
-
-    <section class="fiche" id="gabrielle-thiennet">
-      <h3>Marie-Gabrielle Thiennet</h3>
-      <p>Femme de Rodolphe, née 1858, dite Gabrielle. Veuve en premières noces d’Émile Pixi (lecture serrée), puis Salis ; communauté légale, 7 rue Germain-Pilon. <span class="tag tag-f">[F]</span> Inventaire 1897 : usufruit d’un quart, légataire universelle (testament 17 juillet 1895), tutrice de Sara et Jacques. <span class="tag tag-f">[F]</span> Absente des quatre vendeurs du 29 juin 1898 — ce qui écarte presque la Tour comme objet de cette vente. <span class="tag tag-s">[S]</span> Pas de lien lu à la villa.</p>
-    </section>
-
-    <section class="fiche" id="gabriel-salis">
-      <h3>Philippe Louis Gabriel Salis</h3>
-      <p>Frère de Rodolphe. Né Châtellerault 26 avril 1855. Liquoriste / distillateur. Épouse Eugénie Périgord à Niort le 20 mars 1882. <span class="tag tag-s">[S]</span> Table : volume 113, case 294, marge « (périgord) » — case au nom de sa femme. <span class="tag tag-f">[F]</span> Fonde L’Âne Rouge, rue Trudaine ; « cédera son cabaret en 1898 au fantaisiste Andhré Joyeux » — donc vivant en 1898. <span class="tag tag-s">[S]</span> <a href="http://www.neufhistoire.fr/articles.php?lng=fr&amp;pg=305&amp;prt=1">9e Histoire</a>. Pas de lien lu à la villa.</p>
-      <p class="person-links"><a href="salis.html#vente-1898">La vente de 1898</a></p>
-    </section>
-
-    <section class="fiche" id="eugenie-perigord">
-      <h3>Eugénie Céline Victoire Périgord</h3>
-      <p>Femme de Gabriel, <em>pas</em> de Rodolphe. Case 294 : « femme Salis Louis Philippe Gabriel ». Le 29 juin 1898 : vente commune, transcription 1055 n° 15, 38 100 F. <span class="tag tag-f">[F]</span> Objet de la vente non lu (copie absente). Pas de lien lu à la villa.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q169-vue100_case294_perigord-femme-salis-gabriel_vente-29-juin-1898.png"><img src="docs/sources/extraits/4Q169-vue100_case294_perigord-femme-salis-gabriel_vente-29-juin-1898.png" alt="Case 294 : Périgord, vente 29 juin 1898"></a>
-      <figcaption>Case 294. Périgord, femme Salis Gabriel. Vente 29 juin 1898. 4 Q 169, vue 100. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="salis.html#vente-1898">La vente de 1898</a> · <a href="pieces.html#vente-1898">L’extrait</a></p>
-    </section>
-
-    <section class="fiche" id="julia-salis">
-      <h3>Julia Irénée Salis</h3>
-      <p>Sœur de Rodolphe. Née Châtellerault 28 juin 1858. Épouse Adolphe Renaud le 19 juillet 1880. <span class="tag tag-s">[S]</span> Table « femme Renaud » ; case 296 « femme Renault Adolphe ». Domicile plutôt Naintré que Niort. <span class="tag tag-av">[ÀV]</span> Même vente du 29 juin 1898. <span class="tag tag-f">[F]</span> Pas de lien lu à la villa.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q169-vue100_case296_salis-julia-femme-renault_vente-29-juin-1898.png"><img src="docs/sources/extraits/4Q169-vue100_case296_salis-julia-femme-renault_vente-29-juin-1898.png" alt="Case 296 : Julia Salis, vente 1898"></a>
-      <figcaption>Case 296. Julia, femme Renault. Vente 29 juin 1898. 4 Q 169, vue 100. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="sara-salis">
-      <h3>Françoise Geneviève Sara Salis</h3>
-      <p>Fille de Rodolphe et Thiennet. Table : née Paris 27 octobre 1881, d’abord « mineure », puis « épouse Ranche », renvois vol. 113 case 297 et vol. 125 case 25. <span class="tag tag-f">[F]</span> Mariage Eugène Jean René Ranche, Châtellerault 18 novembre 1902 ; mort Saint-Germain-en-Laye 29 octobre 1939. <span class="tag tag-s">[S]</span> Case 297 : vente 29 juin 1898. Domicile Marigny-Brizay (manoir d’une tante, sources locales). <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> <a href="salis.html#marigny">Marigny-Brizay</a>. Pas de lien lu à la villa.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q169-vue100_case297_salis-sara-ep-ranche-nantes_vente-29-juin-1898.png"><img src="docs/sources/extraits/4Q169-vue100_case297_salis-sara-ep-ranche-nantes_vente-29-juin-1898.png" alt="Case 297 : Sara Salis, vente 1898"></a>
-      <figcaption>Case 297. Sara, épouse Ranche. Vente 29 juin 1898. 4 Q 169, vue 100. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="pieces.html#vente-1898">La case</a></p>
-    </section>
-
-    <section class="fiche" id="suzanne-salis">
-      <h3>Suzanne Antoinette Joséphine Salis</h3>
-      <p>Fille de Gabriel et Eugénie. Née Châtellerault 18 janvier 1883, morte Paris 17<sup>e</sup> 10 août 1909. Épouse Albert Clerte 5 avril 1902, puis divorce. Table : volume 128, case 543, « divorcée de Clerte Albert ». <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> Pas de lien lu à la villa.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q48-vue10_zoom-volume-suzanne-128-case543.png"><img src="docs/sources/extraits/4Q48-vue10_zoom-volume-suzanne-128-case543.png" alt="Table : Suzanne, volume 128, case 543"></a>
-      <figcaption>Suzanne, volume 128, case 543. 4 Q 48, vue 10. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    </section>
-
-    <section class="fiche" id="jacques-salis">
-      <h3>Jacques Louis Jean Rodolphe Salis</h3>
-      <p>Fils de Rodolphe et Thiennet. Inventaire 1897 : mineur, né Paris 9<sup>e</sup> le 24 août 1886 (ou 1887), héritier pour moitié avec Sara ; le testament l’appelle Jean. <span class="tag tag-f">[F]</span> Case 298, volume 113 : Paris et Saint-Germain-en-Laye, « époux Milsant ». Absent de l’arbre Geneanet. <span class="tag tag-s">[S]</span> Vente 29 juin 1898 ; seconde vente tardive mal lue (peut-être nov. 1955, 600 000 F). <span class="tag tag-av">[ÀV]</span> Provenance Maris : « Jean Salis, Naintré (par descendance) ». <span class="tag tag-s">[S]</span> Pas de lien lu à la villa.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/4Q169-vue101_case298_salis-jacques-louis-jean-rodolphe_vente-29-juin-1898.png"><img src="docs/sources/extraits/4Q169-vue101_case298_salis-jacques-louis-jean-rodolphe_vente-29-juin-1898.png" alt="Case 298 : Jacques Salis, vente 1898"></a>
-      <figcaption>Case 298. Jacques Louis Jean Rodolphe. Vente 29 juin 1898. 4 Q 169, vue 101. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-      <p class="person-links"><a href="salis.html#vente-1898">Dans l’enquête</a> · <a href="pieces.html#jacques">L’extrait</a></p>
-    </section>
-
-    <section class="fiche" id="marie-rosa">
-      <h3>Marie Rosa, femme Sorgen</h3>
-      <p>Née Boujouan (Suisse) 17 novembre 1879, Niort, épouse Sorgen. Classée « Salis ou Sahli » — sans doute Sahli de naissance. 1879 n’est pas une date d’achat. Aucun lien connu avec Rodolphe ni la villa. Renvoi hors photo. <span class="tag tag-f">[F]</span> <span class="tag tag-h">[H]</span> <span class="tag tag-av">[ÀV]</span></p>
-      <p class="person-links"><a href="salis.html#marie-rosa">Dans l’enquête</a> · <a href="pieces.html#marie-rosa">L’extrait</a></p>
-    </section>
+    <h2 id="en-marge">En marge</h2>
+    <div class="marge-grid">
+      <div class="callout">
+        <h3>La petite maison du serrurier</h3>
+        <p>Le n°&nbsp;A&nbsp;285 n’est pas la villa. En 1831 il appartient à la veuve de Louis Bodin, puis à Joseph Bodin, jardinier. Alexandre-Benjamin Bachellier, le père de Rodolphe, le tient ensuite&nbsp;: case&nbsp;21, 45&nbsp;francs, une à trois ouvertures. En 1900 il rejoint la case&nbsp;383, en même temps que le 286. Le fils réunit la maison du père et la villa. <span class="tag tag-f">[F]</span> <a href="parcelles.html">Les parcelles</a>.</p>
+      </div>
+      <div class="callout">
+        <h3>Le surplus, réuni en 1924</h3>
+        <p>Un second lot, à 5&nbsp;000&nbsp;francs, vient de Pierre Blot et de Caroline Mauny, vendu le 19&nbsp;mars 1875 à Anne Rimodeau, veuve de Jules Carry, Me&nbsp;Bailly. Leur fille Marie Rose Carry, femme d’Émile Augustin Naturel, meurt aux Ormes le 11&nbsp;mars 1917. Le bien, qui lui était propre, est adjugé le 26&nbsp;juin 1922 à Raymond Bertin, Me&nbsp;Couty, volume&nbsp;1545, n°&nbsp;46. Le docteur Ruault l’achète avec la maison, les 10 et 11&nbsp;mars 1924. Depuis ce printemps-là, le jardin et la villa ne font plus qu’un. <span class="tag tag-f">[F]</span> Caroline Mauny porte le prénom que la maison prendra au XX<sup>e</sup>&nbsp;siècle. Le nom, lui, est celui de Caroline Waldé.</p>
+      </div>
+      <div class="callout">
+        <h3>Les jardins plus tardifs</h3>
+        <p>AB&nbsp;73, la ruelle des Chennevières, passe des Bessereau à Pierre François Aubron, hôtelier, le 8&nbsp;avril 1929, Me&nbsp;Caillault, volume&nbsp;1737, n°&nbsp;19, puis à Armand et Yvette en décembre 1958, 100&nbsp;000&nbsp;francs. En 1988, Raymond achète AB&nbsp;88 aux Cron et AB&nbsp;89 et 90 aux Garcia. <span class="tag tag-f">[F]</span> Une vente Gouron du 12&nbsp;juin 1939, «&nbsp;puits commun avec Doury&nbsp;», volume&nbsp;1963, n°&nbsp;20, est le fil le plus vraisemblable vers le jardin des Cron. <span class="tag tag-s">[S]</span> Raymond arrondit ce que ses parents ont ouvert.</p>
+      </div>
+      <div class="callout" id="rodolphe-salis">
+        <h3>Salis, le voisinage et le goût</h3>
+        <p>Rodolphe Salis naît à Châtellerault le 29&nbsp;mai 1851, quatre ans après Bachellier. Son père, Louis, confiseur, est rue du Cheval-Blanc, porte à porte avec la boucherie Bachelier-Rouet. Le Chat Noir, à Montmartre, a le goût des devises, du vieux français, de Rabelais. La villa, bâtie dans ces années-là, parle la même langue, et elle porte un B. Le lien, que tout suggère, est celui du pays et du décor. La maison, elle, est à Rodolphe Bachellier et à Marie-Louise. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span> <a href="salis.html">Toute la question Salis</a>.</p>
+      </div>
+    </div>
   </main>
   <aside class="explore" aria-label="Sommaire">
     <nav class="toc" aria-label="Sommaire">
       <details class="toc-box">
         <summary>Sommaire</summary>
         <div class="toc-links">
-          <a href="#arbre">Arbre du bien</a>
-          <a href="#arbre-personnes">Annexe personnes</a>
-          <a href="#audy-fiches">Les Audy</a>
-          <a class="toc-child" href="#armand-audy">Armand Audy</a>
-          <a href="#chaine">De Leniaud à Blot</a>
-          <a class="toc-child" href="#louis-pouyaume">Pouyaume</a>
-          <a class="toc-child" href="#bachelier-benjamin-robin">Bachelier</a>
-          <a href="#jardins">Les jardins</a>
-          <a href="#salis-fiches">La famille Salis</a>
-          <a class="toc-child" href="#rodolphe-bachellier">Rodolphe Bachellier</a>
-          <a class="toc-child" href="#marie-louise-bachellier">Marie-Louise</a>
-          <a class="toc-child" href="#rodolphe-salis">Rodolphe Salis</a>
-          <a class="toc-child" href="histoire.html">Le récit</a>
+          <a href="#reseau">Le réseau</a>
+          <a href="#chaine">La chaîne</a>
+          <a href="#babin">Babin et Roy</a>
+          <a href="#couple">Rodolphe et Marie-Louise</a>
+          <a class="toc-child" href="#louis-pouyanne">Louis Pouyanne</a>
+          <a href="#lagrange">Lagrange et Milord</a>
+          <a href="#marche">Baillet, Schwab, Ruault</a>
+          <a href="#cherigny-leniaud">Cherigny et Leniaud</a>
+          <a href="#audy">Les Audy</a>
+          <a class="toc-child" href="#caroline-walde">Caroline Waldé</a>
+          <a href="#vente-2026">La vente de 2026</a>
+          <a href="#en-marge">En marge</a>
+          <a href="histoire.html">Le récit</a>
+          <a href="salis.html">Salis</a>
         </div>
       </details>
     </nav>
   </aside>
 </div>
 <footer class="site-foot">
-  <p>Réécrit le 10 décembre 2026. La villa est le n°&nbsp;A&nbsp;286 ; le serrurier ne tient que le 285. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
+  <p>La villa est le n°&nbsp;A&nbsp;286, aujourd’hui AB&nbsp;237, au 13, rue Pierre-d’Argenson. <span class="tag tag-f">[F]</span> pièce lue · <span class="tag tag-s">[S]</span> arbre, notice ou tradition · <span class="tag tag-h">[H]</span> lecture ouverte. Le glossaire est dans <a href="archives.html">Archives</a>. Le récit suivi est dans <a href="histoire.html">l’histoire</a>.</p>
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
 <script src="assets/site.js"></script>
-<script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-
-  mermaid.initialize({
-    startOnLoad: false,
-    theme: "base",
-    securityLevel: "loose",
-    // Pure SVG text (no foreignObject) → PNG export can rasterize labels.
-    flowchart: {
-      htmlLabels: false,
-      curve: "basis",
-      nodeSpacing: 22,
-      rankSpacing: 36,
-      padding: 8,
-      wrappingWidth: 220
-    }
-  });
-
-  const stage = document.getElementById("arbre-stage");
-  const viewport = document.getElementById("arbre-viewport");
-  if (!stage || !viewport) throw new Error("arbre viewport missing");
-
-  await mermaid.run({ nodes: stage.querySelectorAll(".mermaid") });
-
-  const wrap = stage.querySelector(".mermaid-wrap");
-  const svg = stage.querySelector("svg");
-  if (!wrap || !svg) throw new Error("mermaid svg missing");
-
-  const SVG_NS = "http://www.w3.org/2000/svg";
-
-  function foLines(fo) {
-    const lines = [];
-    const walk = (node) => {
-      if (!node) return;
-      if (node.nodeType === 3) {
-        const t = node.textContent.replace(/\s+/g, " ");
-        if (t.trim()) lines.push(t);
-        return;
-      }
-      if (node.nodeName === "BR") {
-        lines.push("\n");
-        return;
-      }
-      [...node.childNodes].forEach(walk);
-    };
-    walk(fo);
-    return lines
-      .join("")
-      .split("\n")
-      .map((s) => s.trim())
-      .filter(Boolean);
-  }
-
-  // Kill foreignObject (Mermaid clips it). Native SVG text + box sized from getBBox.
-  function materializeLabels(root) {
-    root.querySelectorAll("g.node").forEach((g) => {
-      const label = g.querySelector("g.label");
-      const fo = g.querySelector("foreignObject");
-      const shape =
-        g.querySelector("rect.label-container") ||
-        g.querySelector("polygon.label-container") ||
-        g.querySelector("rect") ||
-        g.querySelector("polygon");
-      if (!label || !fo || !shape) return;
-
-      const lines = foLines(fo);
-      if (!lines.length) return;
-
-      label.querySelectorAll("rect, foreignObject, text").forEach((el) => el.remove());
-
-      const textEl = document.createElementNS(SVG_NS, "text");
-      textEl.setAttribute("text-anchor", "middle");
-      textEl.setAttribute("fill", "#1c2420");
-      textEl.setAttribute("font-family", "Source Sans 3, Segoe UI, sans-serif");
-      textEl.setAttribute("font-size", "15");
-      const lineH = 19;
-      lines.forEach((line, i) => {
-        const tspan = document.createElementNS(SVG_NS, "tspan");
-        tspan.setAttribute("x", "0");
-        tspan.setAttribute("dy", i === 0 ? "0" : String(lineH));
-        tspan.textContent = line;
-        textEl.appendChild(tspan);
-      });
-      label.appendChild(textEl);
-      label.setAttribute("transform", "translate(0, 0)");
-
-      // Vertical-center the tspans around y=0
-      let tb;
-      try {
-        tb = textEl.getBBox();
-      } catch (_) {
-        return;
-      }
-      textEl.setAttribute("y", String(-tb.height / 2 - tb.y));
-      try {
-        tb = textEl.getBBox();
-      } catch (_) {
-        return;
-      }
-
-      const padX = 18;
-      const padY = 14;
-      const needW = Math.ceil(tb.width + padX * 2);
-      const needH = Math.ceil(tb.height + padY * 2);
-
-      if (shape.tagName === "rect") {
-        shape.setAttribute("width", String(needW));
-        shape.setAttribute("height", String(needH));
-        shape.setAttribute("x", String(-needW / 2));
-        shape.setAttribute("y", String(-needH / 2));
-      } else if (shape.tagName === "polygon") {
-        // Grow diamond/hex from center so text fits inside.
-        let pb;
-        try {
-          pb = shape.getBBox();
-        } catch (_) {
-          return;
-        }
-        const sx = Math.max(1, needW / Math.max(pb.width, 1));
-        const sy = Math.max(1, needH / Math.max(pb.height, 1));
-        const s = Math.max(sx, sy) * 1.08;
-        if (s > 1.01) {
-          const pts = (shape.getAttribute("points") || "")
-            .trim()
-            .split(/[\s]+/)
-            .filter(Boolean)
-            .map((pair) => {
-              const [x, y] = pair.split(",").map(Number);
-              return `${x * s},${y * s}`;
-            });
-          shape.setAttribute("points", pts.join(" "));
-        }
-      }
-    });
-  }
-  materializeLabels(svg);
-
-  // Mermaid lays long chains as many ranks (very wide). Re-pile into era columns.
-  function nodeKey(g) {
-    return (g.id || "").replace(/.*flowchart-/, "").replace(/-\d+$/, "");
-  }
-  // Mermaid wraps clickable nodes in <a transform=…>; that outer transform is the real position.
-  function positionEl(g) {
-    const p = g.parentElement;
-    if (p && String(p.tagName).toLowerCase() === "a") return p;
-    return g;
-  }
-  function nodeCenter(g) {
-    const el = positionEl(g);
-    const t = el.getAttribute("transform") || "";
-    const m = /translate\(([^,\s]+)[,\s]+([^)]+)\)/.exec(t);
-    return m ? { x: Number(m[1]), y: Number(m[2]) } : { x: 0, y: 0 };
-  }
-  function setNodeCenter(g, x, y) {
-    const el = positionEl(g);
-    el.setAttribute("transform", `translate(${x}, ${y})`);
-    if (el !== g) g.removeAttribute("transform");
-  }
-  function pileCompact(root) {
-    const byId = {};
-    root.querySelectorAll("g.node").forEach((g) => {
-      byId[nodeKey(g)] = g;
-    });
-    // Today (left) → past (right). Each row = vertical pile.
-    const columns = [
-      ["V2026"],
-      ["AB237", "AB236", "AB87", "AB73", "AB8990", "AB88", "Herit"],
-      ["Scis", "AB86", "Reno", "Aubron", "Garcia", "Cron"],
-      ["Audy", "Len", "Cher", "Huault", "Merge"],
-      ["Schwab", "Lag", "Pouv", "Gap", "Rodo", "Rey", "Babin"],
-      ["Bach", "BodinJ", "Bodin", "Bertin", "Carry", "Blot", "Salis"]
-    ];
-    const colGap = 100; // clear air between column bounding boxes
-    const rowGap = 78;
-    const startY = 80;
-    let nextLeft = 40;
-    columns.forEach((ids) => {
-      let maxW = 120;
-      const measured = ids.map((id) => {
-        const g = byId[id];
-        if (!g) return null;
-        let bb;
-        try {
-          bb = g.getBBox();
-        } catch (_) {
-          bb = { width: 120, height: 60 };
-        }
-        // Stroke + hex points: pad so measured width isn't optimistic.
-        const w = (bb.width || 120) + 12;
-        const h = (bb.height || 60) + 4;
-        maxW = Math.max(maxW, w);
-        return { g, h, w };
-      });
-      const x = nextLeft + maxW / 2;
-      let y = startY;
-      measured.forEach((m) => {
-        if (!m) return;
-        setNodeCenter(m.g, x, y + m.h / 2);
-        y += Math.max(m.h + 18, rowGap);
-      });
-      nextLeft = x + maxW / 2 + colGap;
-    });
-
-    // Drop Mermaid clusters/edge chrome — redraw simple connectors.
-    root.querySelectorAll("g.cluster").forEach((c) => c.remove());
-    const edgeRoot =
-      root.querySelector("g.edgePaths") ||
-      root.querySelector(".edgePaths");
-    const labelRoot =
-      root.querySelector("g.edgeLabels") ||
-      root.querySelector(".edgeLabels");
-    if (edgeRoot) edgeRoot.replaceChildren();
-    if (labelRoot) labelRoot.replaceChildren();
-
-    const EDGES = [
-      ["Babin", "Rey"],
-      ["Rey", "Rodo"],
-      ["Rodo", "Gap", { dashed: true }],
-      ["Gap", "Pouv", { dashed: true }],
-      ["Bodin", "BodinJ"],
-      ["BodinJ", "Bach"],
-      ["Bach", "Pouv"],
-      ["Pouv", "Lag"],
-      ["Lag", "Schwab"],
-      ["Blot", "Carry"],
-      ["Carry", "Bertin"],
-      ["Schwab", "Merge"],
-      ["Bertin", "Merge"],
-      ["Merge", "Huault"],
-      ["Huault", "Cher"],
-      ["Cher", "Len"],
-      ["Len", "Audy"],
-      ["Audy", "Reno"],
-      ["Reno", "AB86"],
-      ["Reno", "AB87"],
-      ["AB86", "Scis"],
-      ["Scis", "AB236"],
-      ["Scis", "AB237"],
-      ["Aubron", "AB73", { label: "1958" }],
-      ["Garcia", "AB8990", { label: "1988" }],
-      ["Cron", "AB88", { label: "1988" }],
-      ["AB236", "V2026"],
-      ["AB237", "V2026"],
-      ["AB87", "V2026"],
-      ["AB73", "V2026"],
-      ["AB8990", "V2026"],
-      ["AB88", "V2026"],
-      ["Herit", "V2026", { dashed: true }]
-    ];
-
-    function nodeSize(g) {
-      try {
-        const bb = g.getBBox();
-        return { w: bb.width || 120, h: bb.height || 60 };
-      } catch (_) {
-        return { w: 120, h: 60 };
-      }
-    }
-
-    // Attach to box edges (not centers) so same-column links stay visible.
-    function route(pa, sa, pb, sb) {
-      const dx = pb.x - pa.x;
-      const dy = pb.y - pa.y;
-      if (Math.abs(dx) < 40) {
-        const y1 = pa.y + (dy < 0 ? -sa.h / 2 : sa.h / 2);
-        const y2 = pb.y + (dy < 0 ? sb.h / 2 : -sb.h / 2);
-        return {
-          d: `M${pa.x},${y1} L${pb.x},${y2}`,
-          mx: pa.x,
-          my: (y1 + y2) / 2
-        };
-      }
-      const x1 = pa.x + (dx < 0 ? -sa.w / 2 : sa.w / 2);
-      const x2 = pb.x + (dx < 0 ? sb.w / 2 : -sb.w / 2);
-      const mx = (x1 + x2) / 2;
-      return {
-        d: `M${x1},${pa.y} C${mx},${pa.y} ${mx},${pb.y} ${x2},${pb.y}`,
-        mx,
-        my: (pa.y + pb.y) / 2
-      };
-    }
-
-    if (!edgeRoot) return;
-    EDGES.forEach(([a, b, opt]) => {
-      const ga = byId[a];
-      const gb = byId[b];
-      if (!ga || !gb) return;
-      const pa = nodeCenter(ga);
-      const pb = nodeCenter(gb);
-      const routed = route(pa, nodeSize(ga), pb, nodeSize(gb));
-      const path = document.createElementNS(SVG_NS, "path");
-      path.setAttribute("d", routed.d);
-      path.setAttribute("class", "path");
-      path.setAttribute("fill", "none");
-      path.setAttribute("stroke", "#5a6560");
-      path.setAttribute("stroke-width", "1.4");
-      if (opt && opt.dashed) path.setAttribute("stroke-dasharray", "5 4");
-      edgeRoot.appendChild(path);
-
-      if (opt && opt.label && labelRoot) {
-        const g = document.createElementNS(SVG_NS, "g");
-        g.setAttribute("class", "edgeLabel");
-        g.setAttribute(
-          "transform",
-          `translate(${routed.mx}, ${routed.my - 8})`
-        );
-        const t = document.createElementNS(SVG_NS, "text");
-        t.setAttribute("text-anchor", "middle");
-        t.setAttribute("fill", "#6b3f8f");
-        t.setAttribute("font-size", "12");
-        t.setAttribute("font-family", "Source Sans 3, Segoe UI, sans-serif");
-        t.textContent = opt.label;
-        g.appendChild(t);
-        labelRoot.appendChild(g);
-      }
-    });
-  }
-  pileCompact(svg);
-
-  // Fill the stage; pan/zoom via viewBox (keeps text sharp, hit-targets correct).
-  const bb = svg.getBBox();
-  const base = {
-    x: bb.x - 16,
-    y: bb.y - 16,
-    w: Math.max(bb.width + 32, 100),
-    h: Math.max(bb.height + 32, 100)
-  };
-  let vx = base.x;
-  let vy = base.y;
-  let vw = base.w;
-  let vh = base.h;
-
-  svg.removeAttribute("width");
-  svg.removeAttribute("height");
-  svg.setAttribute("width", "100%");
-  svg.setAttribute("height", "100%");
-  svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
-  svg.setAttribute("role", "img");
-  svg.style.maxWidth = "none";
-  svg.style.width = "100%";
-  svg.style.height = "100%";
-  svg.style.display = "block";
-
-  wrap.style.transform = "none";
-  wrap.style.width = "100%";
-  wrap.style.height = "100%";
-  wrap.style.display = "block";
-
-  const openLink = document.getElementById("arbre-open");
-  let openUrl = "";
-  let openReady = null;
-
-  // foreignObject is invisible when SVG is drawn as <img> → replace with SVG text.
-  function flattenForeignObjects(clone) {
-    clone.querySelectorAll("foreignObject").forEach((fo) => {
-      const lines = [];
-      const walk = (node) => {
-        if (!node) return;
-        if (node.nodeType === 3) {
-          const t = node.textContent.replace(/\s+/g, " ");
-          if (t.trim()) lines.push(t);
-          return;
-        }
-        if (node.nodeName === "BR") {
-          lines.push("\n");
-          return;
-        }
-        [...node.childNodes].forEach(walk);
-      };
-      walk(fo);
-      const joined = lines
-        .join("")
-        .split("\n")
-        .map((s) => s.trim())
-        .filter(Boolean);
-
-      const foW = Number(fo.getAttribute("width")) || 120;
-      const foH = Number(fo.getAttribute("height")) || 40;
-      const textEl = document.createElementNS(SVG_NS, "text");
-      textEl.setAttribute("fill", "#1c2420");
-      textEl.setAttribute("font-family", "Source Sans 3, Segoe UI, sans-serif");
-      textEl.setAttribute("font-size", "15");
-      textEl.setAttribute("text-anchor", "middle");
-      const lineH = 18;
-      const startY = foH / 2 - ((joined.length - 1) * lineH) / 2 + 5;
-      joined.forEach((line, i) => {
-        const tspan = document.createElementNS(SVG_NS, "tspan");
-        tspan.setAttribute("x", String(foW / 2));
-        tspan.setAttribute("y", String(startY + i * lineH));
-        tspan.textContent = line;
-        textEl.appendChild(tspan);
-      });
-      fo.replaceWith(textEl);
-    });
-  }
-
-  function cloneFullSvg() {
-    const clone = svg.cloneNode(true);
-    clone.querySelectorAll(".is-xref-hot, .is-xref-dim, .is-xref-pinned").forEach((el) => {
-      el.classList.remove("is-xref-hot", "is-xref-dim", "is-xref-pinned");
-    });
-    flattenForeignObjects(clone);
-    clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
-    clone.setAttribute("xmlns:xlink", "http://www.w3.org/1999/xlink");
-    clone.removeAttribute("width");
-    clone.removeAttribute("height");
-    clone.setAttribute("viewBox", `${base.x} ${base.y} ${base.w} ${base.h}`);
-    clone.setAttribute("width", String(Math.round(base.w)));
-    clone.setAttribute("height", String(Math.round(base.h)));
-    clone.style.background = "#fbfaf7";
-    const style = document.createElementNS(SVG_NS, "style");
-    style.textContent =
-      "text,tspan{font-family:'Source Sans 3',Segoe UI,sans-serif;fill:#1c2420}";
-    clone.insertBefore(style, clone.firstChild);
-    return clone;
-  }
-
-  function svgToPngBlob(clone, scale = 2) {
-    return new Promise((resolve, reject) => {
-      const xml = new XMLSerializer().serializeToString(clone);
-      const svgUrl = URL.createObjectURL(
-        new Blob([xml], { type: "image/svg+xml;charset=utf-8" })
-      );
-      const img = new Image();
-      img.onload = () => {
-        try {
-          const canvas = document.createElement("canvas");
-          canvas.width = Math.max(1, Math.ceil(base.w * scale));
-          canvas.height = Math.max(1, Math.ceil(base.h * scale));
-          const ctx = canvas.getContext("2d");
-          ctx.fillStyle = "#fbfaf7";
-          ctx.fillRect(0, 0, canvas.width, canvas.height);
-          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-          URL.revokeObjectURL(svgUrl);
-          canvas.toBlob(
-            (blob) => (blob ? resolve(blob) : reject(new Error("png empty"))),
-            "image/png"
-          );
-        } catch (err) {
-          URL.revokeObjectURL(svgUrl);
-          reject(err);
-        }
-      };
-      img.onerror = () => {
-        URL.revokeObjectURL(svgUrl);
-        reject(new Error("svg rasterize failed"));
-      };
-      img.src = svgUrl;
-    });
-  }
-
-  // Rasterize to PNG so the new tab is a real image (save / copy / pinch-zoom).
-  function refreshOpenTab() {
-    if (!openLink) return;
-    openReady = svgToPngBlob(cloneFullSvg())
-      .then((blob) => {
-        if (openUrl) URL.revokeObjectURL(openUrl);
-        openUrl = URL.createObjectURL(blob);
-        openLink.href = openUrl;
-        openLink.setAttribute("download", "arbre-du-bien-villa-caroline.png");
-        openLink.type = "image/png";
-        return openUrl;
-      })
-      .catch(() => {
-        // Last resort: flattened SVG as image (still copy/save/zoom).
-        const xml = new XMLSerializer().serializeToString(cloneFullSvg());
-        if (openUrl) URL.revokeObjectURL(openUrl);
-        openUrl = URL.createObjectURL(
-          new Blob([xml], { type: "image/svg+xml;charset=utf-8" })
-        );
-        openLink.href = openUrl;
-        openLink.setAttribute("download", "arbre-du-bien-villa-caroline.svg");
-        openLink.type = "image/svg+xml";
-        return openUrl;
-      });
-  }
-
-  if (openLink) {
-    openLink.addEventListener("click", async (e) => {
-      if (!openReady) refreshOpenTab();
-      const url = await openReady;
-      if (!url) return;
-      // Ensure we open the image blob (not a blank href race).
-      if (openLink.href !== url) openLink.href = url;
-    });
-  }
-
-  function applyView() {
-    svg.setAttribute("viewBox", `${vx} ${vy} ${vw} ${vh}`);
-  }
-
-  function fit() {
-    const sw = Math.max(120, stage.clientWidth);
-    const sh = Math.max(120, stage.clientHeight);
-    const pad = 0.04;
-    // Height-first for a wide RL graph; pan sideways for the past.
-    vh = base.h * (1 + pad * 2);
-    vw = vh * (sw / sh);
-    vx = base.x + base.w * 0.08 - vw * 0.22; // bias toward today (left)
-    vy = base.y - base.h * pad;
-    // Enforce readable node size (~64 CSS px for a ~70u label box).
-    const nodeSvgH = 70;
-    const minNodePx = 64;
-    const curPx = nodeSvgH * (sh / vh);
-    if (curPx < minNodePx) {
-      const targetVh = (nodeSvgH / minNodePx) * sh;
-      const cx = 0.28; // keep today side in view when zooming in
-      const cy = 0.5;
-      const px = vx + cx * vw;
-      const py = vy + cy * vh;
-      const k = vh / targetVh;
-      vw /= k;
-      vh = targetVh;
-      vx = px - cx * vw;
-      vy = py - cy * vh;
-    }
-    applyView();
-  }
-
-  function zoomAt(factor, cx, cy) {
-    // factor > 1 = zoom in
-    const minW = base.w * 0.12;
-    const maxW = base.w * 2.4;
-    const nextW = Math.min(maxW, Math.max(minW, vw / factor));
-    const nextH = nextW * (stage.clientHeight / Math.max(1, stage.clientWidth));
-    const px = vx + (cx / Math.max(1, stage.clientWidth)) * vw;
-    const py = vy + (cy / Math.max(1, stage.clientHeight)) * vh;
-    vx = px - (cx / Math.max(1, stage.clientWidth)) * nextW;
-    vy = py - (cy / Math.max(1, stage.clientHeight)) * nextH;
-    vw = nextW;
-    vh = nextH;
-    applyView();
-  }
-
-  fit();
-  refreshOpenTab();
-
-  stage.addEventListener(
-    "wheel",
-    (e) => {
-      e.preventDefault();
-      const r = stage.getBoundingClientRect();
-      zoomAt(e.deltaY < 0 ? 1.14 : 1 / 1.14, e.clientX - r.left, e.clientY - r.top);
-    },
-    { passive: false }
-  );
-
-  let dragging = false;
-  let moved = false;
-  let capturing = false;
-  let sx = 0;
-  let sy = 0;
-  let ovx = 0;
-  let ovy = 0;
-
-  stage.addEventListener("pointerdown", (e) => {
-    if (e.button !== 0) return;
-    if (e.target.closest(".tree-xref, .tree-btn, a")) return;
-    dragging = true;
-    moved = false;
-    capturing = false;
-    sx = e.clientX;
-    sy = e.clientY;
-    ovx = vx;
-    ovy = vy;
-  });
-
-  stage.addEventListener("pointermove", (e) => {
-    if (!dragging) return;
-    const dx = e.clientX - sx;
-    const dy = e.clientY - sy;
-    if (!moved && Math.abs(dx) + Math.abs(dy) > 5) {
-      moved = true;
-      capturing = true;
-      stage.setPointerCapture(e.pointerId);
-      stage.classList.add("is-dragging");
-      if (typeof clearXref === "function") clearXref();
-    }
-    if (!moved) return;
-    vx = ovx - dx * (vw / Math.max(1, stage.clientWidth));
-    vy = ovy - dy * (vh / Math.max(1, stage.clientHeight));
-    applyView();
-  });
-
-  function endDrag(e) {
-    if (!dragging) return;
-    dragging = false;
-    stage.classList.remove("is-dragging");
-    if (capturing) {
-      try {
-        stage.releasePointerCapture(e.pointerId);
-      } catch (_) {}
-    }
-    capturing = false;
-  }
-
-  stage.addEventListener("pointerup", endDrag);
-  stage.addEventListener("pointercancel", endDrag);
-
-  // Kill navigation only after a real pan.
-  stage.addEventListener(
-    "click",
-    (e) => {
-      if (!moved) return;
-      e.preventDefault();
-      e.stopPropagation();
-    },
-    true
-  );
-
-  viewport.querySelectorAll("[data-tree-zoom]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const act = btn.getAttribute("data-tree-zoom");
-      if (act === "reset") {
-        fit();
-        return;
-      }
-      zoomAt(act === "in" ? 1.25 : 1 / 1.25, stage.clientWidth / 2, stage.clientHeight / 2);
-    });
-  });
-
-  window.addEventListener("resize", () => {
-    fit();
-  });
-
-  /* --- Hover cross-references --- */
-  const NODE = {
-    Babin: {
-      title: "Babin Jean · 1831",
-      blurb: "Maison A 286. Racine de la villa, pas du serrurier.",
-      related: ["Rey", "Rodo", "Pouv"],
-      links: [
-        { href: "#jean-babin", label: "Fiche" },
-        { href: "histoire.html#a286", label: "Récit — A 286" },
-        { href: "parcelles.html#a286", label: "Le sol" }
-      ]
-    },
-    Rey: {
-      title: "Rey, ou Roy, née Babin",
-      blurb: "Case 298, barrée. Élisabeth Babin, aux Ormes. Rey/Roy encore incertain.",
-      related: ["Babin", "Rodo", "Gap"],
-      links: [
-        { href: "#elisabeth-babin", label: "Fiche" },
-        { href: "pieces.html#case-298", label: "Case 298" },
-        { href: "histoire.html#la-maison", label: "Récit" }
-      ]
-    },
-    Rodo: {
-      title: "Rodolphe Bachellier · 1885-86",
-      blurb: "Comptable à Paris. Fils du serrurier. Maison neuve sur A 286, pas Salis.",
-      related: ["Rey", "Gap", "Bach", "Salis"],
-      links: [
-        { href: "#rodolphe-bachellier", label: "Fiche" },
-        { href: "salis.html#reponse", label: "Pourquoi pas Salis" },
-        { href: "pieces.html#case-298", label: "Case 298" }
-      ]
-    },
-    Gap: {
-      title: "Trou 1897–1900",
-      blurb: "Entre la sortie du compte de Rodolphe et l’entrée chez Pouyaume. Acte non lu.",
-      related: ["Rodo", "Pouv"],
-      links: [
-        { href: "archives.html#ouvertures-10-decembre", label: "Ce qu’il faut ouvrir" },
-        { href: "histoire.html#la-maison", label: "Récit" }
-      ]
-    },
-    Bodin: {
-      title: "Veuve Bodin · 1831",
-      blurb: "Petite maison A 285. Ce n’est pas la villa.",
-      related: ["BodinJ", "Bach", "Babin"],
-      links: [
-        { href: "#bodin-louis-veuve", label: "Fiche" },
-        { href: "histoire.html#la-maison", label: "Récit — lot maison" },
-        { href: "parcelles.html#concordance", label: "A → AB" }
-      ]
-    },
-    BodinJ: {
-      title: "Bodin Joseph · 1838–1869",
-      blurb: "Le n° 285, la petite maison. Le 286 de 1831 est à Babin.",
-      related: ["Bodin", "Bach", "Pouv"],
-      links: [
-        { href: "#bodin-joseph", label: "Fiche" },
-        { href: "histoire.html#la-maison", label: "Récit" },
-        { href: "archives.html#matrice-2785", label: "Matrice 4 P 2785" }
-      ]
-    },
-    Bach: {
-      title: "Benjamin · case 21 / A 285",
-      blurb: "Serrurier. Petite maison à 45 F. Il ne bâtit pas la villa.",
-      related: ["BodinJ", "Pouv", "Salis"],
-      links: [
-        { href: "#bachelier-benjamin-robin", label: "Fiche" },
-        { href: "salis.html#bachelier-registres", label: "Pourquoi ≠ Salis" },
-        { href: "archives.html#bachellier-352", label: "Case 352" },
-        { href: "archives.html#pas-de-cadastre-cases", label: "Cases ≠ cadastre" }
-      ]
-    },
-    Pouv: {
-      title: "Pouyaume · case 383 · 1900–1903",
-      blurb: "Reçoit le 286 de la case 298 et le 285 de la case 21. Vend en 1903.",
-      related: ["Gap", "Rodo", "Bach", "Lag"],
-      links: [
-        { href: "#louis-pouyaume", label: "Fiche" },
-        { href: "histoire.html#la-maison", label: "Récit" },
-        { href: "salis.html#fenetre", label: "Fenêtre Salis / Pouyaume" },
-        { href: "archives.html#demande-1903", label: "Demande 4 Q 1657" }
-      ]
-    },
-    Lag: {
-      title: "Lagrange → Baillet → veuve Baillet",
-      blurb: "Chaîne parisienne du lot maison avant Schwab.",
-      related: ["Pouv", "Schwab", "Merge"],
-      links: [
-        { href: "#frederic-lagrange", label: "Lagrange" },
-        { href: "#baillet", label: "Baillet" },
-        { href: "#veuve-baillet", label: "Veuve Baillet" },
-        { href: "histoire.html#la-maison", label: "Récit" },
-        { href: "pieces.html#acte-1951", label: "Acte 1951" }
-      ]
-    },
-    Schwab: {
-      title: "Schwab · 1923 · lot maison",
-      blurb: "40 000 F aux Huault en 1924 — une des deux branches de la réunion.",
-      related: ["Lag", "Merge", "Bertin", "Huault"],
-      links: [
-        { href: "#charles-schwab", label: "Fiche" },
-        { href: "histoire.html#reunion", label: "Réunion 1924" },
-        { href: "histoire.html#la-maison", label: "Branche maison" }
-      ]
-    },
-    Blot: {
-      title: "Blot et Mauny · 1875",
-      blurb: "Origine nommée du lot surplus ; l’acte s’arrête là.",
-      related: ["Carry", "Bertin", "Merge"],
-      links: [
-        { href: "#pierre-blot", label: "Fiche Blot" },
-        { href: "#caroline-mauny", label: "Caroline Mauny" },
-        { href: "histoire.html#surplus", label: "Récit — surplus" },
-        { href: "pieces.html#acte-1951", label: "Page d’origine" }
-      ]
-    },
-    Carry: {
-      title: "Carry → Marie Rose → Naturel / Rimodeau",
-      blurb: "Transmission du surplus jusqu’à Bertin.",
-      related: ["Blot", "Bertin"],
-      links: [
-        { href: "#anne-rimodeau", label: "Veuve Carry" },
-        { href: "#marie-rose-carry", label: "Marie Rose" },
-        { href: "#emile-naturel", label: "Naturel" },
-        { href: "histoire.html#surplus", label: "Récit — surplus" }
-      ]
-    },
-    Bertin: {
-      title: "Bertin · 1922 · lot surplus",
-      blurb: "Surplus, 5 000 F. Ce n’est pas la villa : elle est le lot à 40 000 F, A 286.",
-      related: ["Carry", "Merge", "Schwab"],
-      links: [
-        { href: "#raymond-bertin", label: "Fiche" },
-        { href: "histoire.html#surplus", label: "Récit — surplus" },
-        { href: "histoire.html#reunion", label: "Réunion 1924" }
-      ]
-    },
-    Merge: {
-      title: "Réunion · 10–11 mars 1924",
-      blurb: "Huault achète les deux lots (Schwab 40 000 F + Bertin 5 000 F).",
-      related: ["Schwab", "Bertin", "Huault", "Audy"],
-      links: [
-        { href: "#paul-huault", label: "Fiche Huault" },
-        { href: "histoire.html#reunion", label: "Récit 1924" },
-        { href: "pieces.html#acte-1951", label: "Page des deux prix" },
-        { href: "histoire.html#deux-lots", label: "Les deux lots" }
-      ]
-    },
-    Huault: {
-      title: "Ruault, écrit Huault, et Verdier",
-      blurb: "Réunissent (1924), revendent (1928).",
-      related: ["Merge", "Cher", "Schwab", "Bertin"],
-      links: [
-        { href: "#paul-huault", label: "Fiche" },
-        { href: "#marie-verdier", label: "Marie Verdier" },
-        { href: "histoire.html#reunion", label: "Récit" }
-      ]
-    },
-    Cher: {
-      title: "Cherigny / Boucq · 1928",
-      blurb: "Après Huault, avant Leniaud.",
-      related: ["Huault", "Len"],
-      links: [
-        { href: "#octave-cherigny", label: "Cherigny" },
-        { href: "#dalila-boucq", label: "Boucq" },
-        { href: "histoire.html#reunion", label: "Récit" }
-      ]
-    },
-    Len: {
-      title: "Leniaud et Sarrazin · 1941",
-      blurb: "Vendent aux Audy en 1951 (acte lu).",
-      related: ["Cher", "Audy", "Aubron"],
-      links: [
-        { href: "#louis-leniaud", label: "Fiche" },
-        { href: "#jeanne-sarrazin", label: "Jeanne Sarrazin" },
-        { href: "histoire.html#audy", label: "Récit 1951" },
-        { href: "pieces.html#acte-1951", label: "Acte 1951" }
-      ]
-    },
-    Audy: {
-      title: "Armand Audy et Yvette · 1951",
-      blurb: "≈ 15 ares A 285–295. Puis greffes de jardins 1958 / 1988.",
-      related: ["Len", "Reno", "Aubron", "Garcia", "Cron", "Herit"],
-      links: [
-        { href: "#armand-audy", label: "Armand" },
-        { href: "#yvette-lepage", label: "Yvette" },
-        { href: "histoire.html#audy", label: "Récit" },
-        { href: "pieces.html#acte-1951", label: "Acte 1951" },
-        { href: "pieces.html#acte-1958", label: "Acte 1958" }
-      ]
-    },
-    Reno: {
-      title: "Rénovation cadastrale A → AB",
-      blurb: "Même sol, nouveaux numéros. AB 86 et AB 87 issus de l’ensemble Audy.",
-      related: ["Audy", "AB86", "AB87", "Scis"],
-      links: [
-        { href: "parcelles.html#concordance", label: "Concordance A → AB" },
-        { href: "parcelles.html#arbre-lots", label: "Lots → parcelles" },
-        { href: "parcelles.html#timeline", label: "Cadastres empilés" }
-      ]
-    },
-    AB86: {
-      title: "AB 86",
-      blurb: "Scindée ensuite en AB 236 et AB 237 (date ÀV).",
-      related: ["Reno", "Scis", "AB236", "AB237", "AB87"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces 2026" },
-        { href: "parcelles.html#concordance", label: "Concordance" },
-        { href: "#vente-mars-2026", label: "Vente 2026" }
-      ]
-    },
-    AB87: {
-      title: "AB 87 · 1 095 m²",
-      blurb: "Grande parcelle issue de la rénovation ; dans la vente 2026.",
-      related: ["Reno", "AB86", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "histoire.html#vente-2026", label: "Récit 2026" }
-      ]
-    },
-    Scis: {
-      title: "Scission AB 86",
-      blurb: "Fork du sol maison/locaux. Date de division encore ÀV.",
-      related: ["AB86", "AB236", "AB237", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "AB 236 / 237" },
-        { href: "parcelles.html#arbre-lots", label: "Glossaire lots" },
-        { href: "a-verifier.html", label: "À vérifier" }
-      ]
-    },
-    AB236: {
-      title: "AB 236 · 216 m²",
-      blurb: "Locaux lus en DVF [F]. Issue de AB 86.",
-      related: ["Scis", "AB237", "AB86", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB", label: "DVF AB" },
-        { href: "#vente-mars-2026", label: "Vente 2026" }
-      ]
-    },
-    AB237: {
-      title: "AB 237 · 162 m²",
-      blurb: "Corps de la villa, au n° 13. Ancien A 286, à caler sur le plan de 1831.",
-      related: ["Scis", "AB236", "AB86", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "architecture.html", label: "Architecture" },
-        { href: "#vente-mars-2026", label: "Vente 2026" }
-      ]
-    },
-    Aubron: {
-      title: "Aubron · greffe 1958",
-      blurb: "Jardin AB 73 vendu aux Audy (acte lu).",
-      related: ["Audy", "AB73", "V2026"],
-      links: [
-        { href: "#aubron", label: "Fiche" },
-        { href: "histoire.html#audy", label: "Récit" },
-        { href: "pieces.html#acte-1958", label: "Acte 1958" }
-      ]
-    },
-    AB73: {
-      title: "AB 73 · 770 m²",
-      blurb: "Jardin Aubron → Audy 1958 ; dans la vente 2026.",
-      related: ["Aubron", "V2026", "Audy"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "pieces.html#acte-1958", label: "Acte 1958" },
-        { href: "#aubron", label: "Fiche Aubron" }
-      ]
-    },
-    Garcia: {
-      title: "Garcia · greffe 1988",
-      blurb: "AB 89 + 90 vers Raymond Audy.",
-      related: ["AB8990", "Cron", "Audy", "Herit"],
-      links: [
-        { href: "#garcia", label: "Fiche" },
-        { href: "pieces.html#anf", label: "Fiches ANF" },
-        { href: "#raymond-audy", label: "Raymond Audy" }
-      ]
-    },
-    AB8990: {
-      title: "AB 89 + 90",
-      blurb: "Jardins Garcia 1988 ; dans le bouquet 2026.",
-      related: ["Garcia", "AB88", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "#garcia", label: "Fiche Garcia" }
-      ]
-    },
-    Cron: {
-      title: "Cron · greffe 1988",
-      blurb: "AB 88 ; note des servitudes.",
-      related: ["AB88", "Garcia", "Audy"],
-      links: [
-        { href: "#cron", label: "Fiche" },
-        { href: "pieces.html#note", label: "Note des servitudes" }
-      ]
-    },
-    AB88: {
-      title: "AB 88",
-      blurb: "Jardin Cron 1988 ; vente 2026.",
-      related: ["Cron", "AB8990", "V2026"],
-      links: [
-        { href: "parcelles.html#surfaces", label: "Surfaces" },
-        { href: "#cron", label: "Fiche Cron" }
-      ]
-    },
-    V2026: {
-      title: "Vente 17 mars 2026",
-      blurb: "Sept parcelles, 2 685 m². Terminus public du sol Audy.",
-      related: ["AB236", "AB237", "AB87", "AB73", "AB8990", "AB88", "Herit"],
-      links: [
-        { href: "#vente-mars-2026", label: "Note" },
-        { href: "histoire.html#vente-2026", label: "Récit" },
-        { href: "parcelles.html#surfaces", label: "Contenances" }
-      ]
-    },
-    Herit: {
-      title: "Héritiers Audy · 1996–2026",
-      blurb: "Après Raymond : trou de publicité foncière jusqu’à la vente.",
-      related: ["Audy", "V2026", "AB87"],
-      links: [
-        { href: "#fabrice-audy", label: "Fiche" },
-        { href: "#raymond-audy", label: "Raymond" },
-        { href: "histoire.html#caroline", label: "Nom Villa Caroline" },
-        { href: "pieces.html#anf", label: "Fiches ANF" }
-      ]
-    },
-    Salis: {
-      title: "Salis · Naintré — hors villa",
-      blurb: "Vigne + Tour prouvées ailleurs. Pas dans la chaîne de titre des Ormes.",
-      related: ["Bach", "Pouv"],
-      links: [
-        { href: "salis.html#ailleurs", label: "Ce que Salis possédait" },
-        { href: "salis.html#reponse", label: "Réponse courte" },
-        { href: "#rodolphe-salis", label: "Fiche Rodolphe" },
-        { href: "histoire.html#salis-en-marge", label: "En marge du récit" },
-        { href: "archives.html#liens-salis", label: "Fil hypothèques" }
-      ]
-    }
-  };
-
-  const xref = document.getElementById("arbre-xref");
-  const xrefTitle = xref.querySelector(".tree-xref-title");
-  const xrefBlurb = xref.querySelector(".tree-xref-blurb");
-  const xrefRel = xref.querySelector(".tree-xref-rel");
-  const xrefChips = xref.querySelector(".tree-xref-chips");
-  const xrefLinks = xref.querySelector(".tree-xref-links");
-  const xrefList = xref.querySelector(".tree-xref-list");
-
-  const nodeEls = [...svg.querySelectorAll("g.node")];
-  const edgeEls = [...svg.querySelectorAll("g.edgePath, g.edgePaths > g")];
-  const nodeByKey = new Map();
-
-  function keyFromNode(el) {
-    const id = el.id || "";
-    // Mermaid 11: mermaid-<ts>-flowchart-Bodin-0
-    const m = id.match(/flowchart-([A-Za-z][A-Za-z0-9]*)-(\d+)$/);
-    if (m && NODE[m[1]]) return m[1];
-    for (const c of el.classList) {
-      if (NODE[c]) return c;
-    }
-    return null;
-  }
-
-  nodeEls.forEach((el) => {
-    const key = keyFromNode(el);
-    if (!key) return;
-    nodeByKey.set(key, el);
-    el.classList.add("tree-node");
-    el.dataset.treeKey = key;
-    el.style.cursor = "pointer";
-  });
-
-  function endsFromEdge(el) {
-    const id = el.id || "";
-    // L_From_To_0  or  flowchart-L_From_To_0
-    const m = id.match(/L_(.+)_(\d+)$/);
-    if (!m) return null;
-    const body = m[1];
-    // Prefer longest known node name as "from"
-    const keys = Object.keys(NODE).sort((a, b) => b.length - a.length);
-    for (const a of keys) {
-      if (!body.startsWith(a + "_")) continue;
-      const rest = body.slice(a.length + 1);
-      if (NODE[rest]) return [a, rest];
-      for (const b of keys) {
-        if (rest === b) return [a, b];
-      }
-    }
-    return null;
-  }
-
-  const edgePairs = edgeEls.map((el) => ({ el, ends: endsFromEdge(el) }));
-
-  let hideTimer = 0;
-  let activeKey = null;
-
-  function clearXref() {
-    clearTimeout(hideTimer);
-    activeKey = null;
-    stage.classList.remove("is-xrefing");
-    nodeEls.forEach((n) => n.classList.remove("is-xref-hot", "is-xref-dim", "is-xref-pinned"));
-    edgePairs.forEach(({ el }) => el.classList.remove("is-xref-hot", "is-xref-dim"));
-    xref.classList.add("is-empty");
-    xrefTitle.textContent = "";
-    xrefBlurb.textContent = "";
-    xrefRel.hidden = true;
-    xrefLinks.hidden = true;
-    xrefChips.replaceChildren();
-    xrefList.replaceChildren();
-  }
-
-  function showXref(key) {
-    const meta = NODE[key];
-    if (!meta) return;
-    activeKey = key;
-    const hot = new Set([key, ...(meta.related || [])]);
-
-    stage.classList.add("is-xrefing");
-    nodeByKey.forEach((el, k) => {
-      el.classList.toggle("is-xref-hot", hot.has(k));
-      el.classList.toggle("is-xref-dim", !hot.has(k));
-      el.classList.remove("is-xref-pinned");
-    });
-    edgePairs.forEach(({ el, ends }) => {
-      const on = !!(
-        ends &&
-        ((hot.has(ends[0]) && hot.has(ends[1])) ||
-          ends[0] === key ||
-          ends[1] === key)
-      );
-      el.classList.toggle("is-xref-hot", on);
-      el.classList.toggle("is-xref-dim", !on);
-    });
-
-    xrefTitle.textContent = meta.title;
-    xrefBlurb.textContent = meta.blurb;
-
-    xrefChips.replaceChildren();
-    const rels = (meta.related || []).filter((k) => NODE[k]);
-    xrefRel.hidden = rels.length === 0;
-    rels.forEach((k) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "tree-xref-chip";
-      b.textContent = NODE[k].title.split("·")[0].trim();
-      b.title = NODE[k].title;
-      b.addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        showXref(k);
-      });
-      xrefChips.appendChild(b);
-    });
-
-    xrefList.replaceChildren();
-    const links = meta.links || [];
-    xrefLinks.hidden = links.length === 0;
-    links.forEach((L) => {
-      const a = document.createElement("a");
-      a.href = L.href;
-      a.textContent = L.label;
-      if (/^https?:/i.test(L.href)) {
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-      }
-      xrefList.appendChild(a);
-    });
-
-    xref.classList.remove("is-empty");
-  }
-
-  function scheduleHide() {
-    clearTimeout(hideTimer);
-    hideTimer = setTimeout(() => {
-      if (!xref.matches(":hover")) clearXref();
-    }, 280);
-  }
-
-  svg.addEventListener("pointerover", (e) => {
-    if (dragging && moved) return;
-    const node = e.target.closest?.("g.node");
-    if (!node) return;
-    const key = node.dataset.treeKey || keyFromNode(node);
-    if (!key || key === activeKey) return;
-    clearTimeout(hideTimer);
-    showXref(key);
-  });
-
-  svg.addEventListener("pointerout", (e) => {
-    const from = e.target.closest?.("g.node");
-    if (!from) return;
-    const to = e.relatedTarget?.closest?.("g.node");
-    if (to === from) return;
-    scheduleHide();
-  });
-
-  xref.addEventListener("pointerenter", () => clearTimeout(hideTimer));
-  xref.addEventListener("pointerleave", scheduleHide);
-  xref.addEventListener("pointerdown", (e) => e.stopPropagation());
-  xref.addEventListener("wheel", (e) => e.stopPropagation(), { passive: true });
-</script>
+<script src="assets/proprietaires-tree.js"></script>
 </body>
 </html>
