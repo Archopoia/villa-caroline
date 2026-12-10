@@ -102,7 +102,7 @@
     { a: "ml", b: "voltaire", kind: "art", label: "L’Amour", source: "Plafond : « Qui que tu sois, voici ton maître. Il l’est, le fut, ou le doit être. » Voltaire, Inscription pour une statue de l’Amour. [F]" },
     { a: "rodolphe", b: "mono", kind: "art", label: "Le B", source: "Monogramme carrelé de la façade : un grand B. La maison est celle des Bachellier. [F]" },
     { a: "rabelais", b: "rsalis", kind: "art", label: "Le même goût", source: "Le vieux français des devises est celui que Montmartre remet à la mode au Chat Noir, dans les années où la villa se bâtit. [S]" },
-    { a: "voltaire", b: "ormes", kind: "art", label: "Le château", source: "Voltaire a séjourné au château des Ormes, chez les d’Argenson. Le quatrain du plafond répond au pays. [S]" },
+    { a: "voltaire", b: "ormes", kind: "art", label: "Le château", source: "Fabrice Audy, office de tourisme du Grand Châtellerault, 8 septembre 2020 : clin d’œil au château des Ormes où séjourna Voltaire. Le quatrain du plafond répond au pays. [S]" },
     { a: "raymond", b: "tang", kind: "cercle", label: "Les langues orientales", source: "T’ang Haywen Archives : Raymond Audy, publiciste, l’un des amis les plus proches de T’ang. Rencontre à Paris, en 1951 ou 1952, à l’École des langues orientales. [S]" },
     { a: "tang", b: "pigeon", kind: "art", label: "Le tableau", source: "T’ang peint dans le pigeonnier une femme brune, assise à une table, un livre ouvert, des fruits et des fleurs. Le tableau orne la salle à manger plus de quarante ans. L’acte de 1951 décrit déjà le pigeonnier. [S] [F]" },
     { a: "caroline", b: "pigeon", kind: "art", label: "Son arrivée", source: "Les archives T’ang voient dans ce tableau l’arrivée de Caroline Waldé, l’actrice que Raymond épouse. [S]" },
@@ -332,7 +332,7 @@
   }
   var avail = stage.clientWidth - 2;
   if (avail > 80 && avail < W) {
-    scale = Math.max(0.62, Math.round((avail / W) * 100) / 100);
+    scale = Math.round((avail / W) * 100) / 100;
   }
   var sizer = document.createElement("div");
   sizer.className = "rel-sizer";
@@ -345,7 +345,7 @@
     btn.addEventListener("click", function () {
       var z = btn.getAttribute("data-rel-zoom");
       if (z === "in") scale = Math.min(1.8, Math.round((scale + 0.15) * 100) / 100);
-      else if (z === "out") scale = Math.max(0.55, Math.round((scale - 0.15) * 100) / 100);
+      else if (z === "out") scale = Math.max(0.32, Math.round((scale - 0.15) * 100) / 100);
       else scale = 1;
       applyScale();
     });
@@ -359,7 +359,7 @@
   });
   stage.addEventListener("keydown", function (e) {
     if (e.key === "+" || e.key === "=") { scale = Math.min(1.8, scale + 0.15); applyScale(); }
-    if (e.key === "-" || e.key === "_") { scale = Math.max(0.55, scale - 0.15); applyScale(); }
+    if (e.key === "-" || e.key === "_") { scale = Math.max(0.32, scale - 0.15); applyScale(); }
   });
 
   var params = new URLSearchParams(location.search);

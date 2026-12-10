@@ -519,9 +519,10 @@ tr:hover td { background: rgba(47,74,60,.04); }
 .tag[data-tip]::after {
   content: attr(data-tip);
   position: absolute;
-  left: 50%;
+  left: auto;
+  right: 0;
   bottom: calc(100% + .35rem);
-  transform: translateX(-50%) translateY(4px);
+  transform: translateY(4px);
   min-width: 11rem;
   max-width: 16rem;
   padding: .4rem .5rem;
@@ -539,7 +540,7 @@ tr:hover td { background: rgba(47,74,60,.04); }
 .tag[data-tip]:hover::after,
 .tag[data-tip]:focus-visible::after {
   opacity: 1;
-  transform: translateX(-50%) translateY(0);
+  transform: translateY(0);
 }
 body.is-filtering .article > *.is-proof-dim,
 body.is-filtering .toc a.is-proof-dim {

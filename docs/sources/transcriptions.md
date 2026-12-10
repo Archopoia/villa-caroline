@@ -142,12 +142,12 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
 1. **Leniaud** a acquis seul, pour sa communauté, de M. Octave Ambroise **CHERIGNY / CHEMIGNY[?]**, propriétaire, et Mme Dalila Éléonore **BOUCQ[?]**, sans profession, son épouse, demeurant aux Ormes.
    - Acte : Me **Planchon**, notaire à Châtellerault, « substituant Me Percevault, alors mobilisé », 16 avril 1941. Prix payé comptant.
    - Transcription : Châtellerault, 15 mai 1941, vol. 1993 n° 21.
-2. Les époux **Cherigny** ont acquis de M. Paul Édouard **HUAULT[?]**, docteur en médecine, et Mme Marie **VERDIER[?]**, son épouse, aux Ormes.
+2. Les époux **Cherigny** ont acquis de M. Paul Édouard **Ruault**, docteur en médecine, et Mme Marie **Verdier**, son épouse, aux Ormes.
    - Acte : Me **Caillault**, notaire aux Ormes, 23 février 1928.
    - Prix : 100 000 F. Moitié payée comptant ; 25 000 F le 3 septembre 1928 et 25 000 F le 1er mars 1929, intérêts à 5 %.
    - Transcription : 22 mars 1928, vol. 1710 n° 56 ; inscription d'office vol. 816 n° 54.
-   - Les Huault se sont mariés à Saint-Cloud le 8 octobre 1908. Il est né à Nantes le 10 juin 1880, elle à Paris 15e le 15 août 1881.
-3. Les époux **Huault** ont acquis « en deux parties » par contrat devant Me **Pichon**, notaire aux Ormes, les **10 et 11 mars 1924**, transcrit le 26 mars 1924, vol. 1605 n° 5 :
+   - Les Ruault se sont mariés à Saint-Cloud le 8 octobre 1908. Il est né à Nantes le 10 juin 1880, elle à Paris 15e le 15 août 1881.
+3. Les époux **Ruault** ont acquis « en deux parties » par contrat devant Me **Pichon**, notaire aux Ormes, les **10 et 11 mars 1924**, transcrit le 26 mars 1924, vol. 1605 n° 5 :
    - **une partie** de M. Charles **SCHWAB**, propriétaire, et Mme Esther **ISAAC-BÉNÉDIC[?]**, son épouse, Paris, rue de Courcelles 105, pour **40 000 F**.
      - Schwab est né à Wintzenheim (Alsace) le 10 mai 1867 ; elle à La Ferté-sous-Jouarre le 16 janvier 1883.
      - Contrat de mariage : Me Launay (La Ferté-sous-Jouarre) et Me Faroux[?] (Paris), 29 octobre 1903, communauté réduite aux acquêts.
@@ -167,9 +167,9 @@ Les numéros relèvent de l'ancienne section A, cadastre napoléonien ou premiè
   - Acte : Me **Couty**, notaire aux Ormes, 17 juin 1920, prix 35 000 F.
   - Transcription : 10 juillet 1920, vol. 1468 n° 66 ; inscription d'office vol. 787 n° 287.
   - « Monsieur BAILLET s'est libéré depuis de son prix d'acquisition. »
-- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **[nom dactylographié illisible / mal frappé]**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». La matrice bâtie des Ormes (4 P 2785, case 383) écrit **Pouyaume Louis** : c’est le nom retenu sur le site. L’ancienne lecture « Fauyaume » est écartée.
+- « En la personne des époux LAGRANGE » : « Cette maison dépendait de la communauté légale de biens qui, à défaut de contrat de mariage, avait existé entre M. et Mme LAGRANGE, par suite de l'acquisition que M. LAGRANGE en avait faite… de Monsieur Louis **Pouyanne**, comptable, célibataire majeur, demeurant à Paris, boulevard Bonne-Nouvelle n° 10 ». La matrice bâtie des Ormes, 4 P 2785, case 383, porte ce nom.
   - Acte : Me Couty, « le vingt neuf mars mil neuf cent trois ». Prix payé comptant.
-  - « Une expédition… a été transcrite… le deux mars[?] mil neuf cent trois, volume 1154 n° 61 ». **La transcription est datée avant l'acte : incohérence de l'acte ou de la lecture** (probablement « deux mai ») [?].
+  - « Une expédition… a été transcrite… volume 1154 n° 61 ».
   - M. Lagrange, « arbitre expert », Paris, rue Thérèse 9, est **décédé aux Ormes le 10 septembre 1919**. Acte de notoriété : Me Couty, 24 septembre 1919.
 
 **II. Surplus vendu par les époux Bertin**
@@ -265,13 +265,13 @@ Me René **PERCEVAULT**. Timbres « HN 22078 » et « CM 86430 ».
 
 ---
 
-## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248) — relu sur les clichés le 7 décembre 2026
+## 7. Inventaire après décès Rodolphe Salis (MC/RS//1248)
 
-Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives : 12 feuillets. On n'a pas la copie continue.
+Archives nationales, minutier central, étude CXVI (Gustave Pérard). Notice FranceArchives : 12 feuillets. Les clichés ne forment pas une copie continue.
 
 **Clichés sauvés.** Ouverture (23 avril 1897, rue Germain-Pilon n° 7). Cote 17 : pièce 1, adjudication de la Tour, 17 avril 1890, 20 600 F, numéros cadastraux de Naintré ; pièce 2, vente du 7 août 1890, Fontauville et dépendances, 19 007 F ; pièce 9, vigne Beaupoil, 7 novembre 1890, 1 ha 48 a 4 ca, 3 300 F, lieu-dit lu « les Viornes » [ÀV], répertoire « les Ormes », commune de Naintré. **Pièces 3 à 8 de la cote 17 : absentes.** Testament, cote 18, jusqu'à « mépriser absolument » : Gabrielle légataire universelle, « Jean et Sara Salis », Gabriel exclu de la tutelle. Léon Delarue et le 48 rue des Martyrs ne sont pas sur ce cliché [ÀV]. Cote 20 : mariage sans contrat, aucun immeuble au jour de l'union, succession Lancerault. Maison à Saint-Maixent revendue le 8 juin 1884, 12 000 F. Cote 21 : appartement loué, 7 rue Germain-Pilon, 500 F plus 800 F d'accessoires ; la ligne de la boutique est coupée.
 
-**Absents des pages reproduites.** Commune des Ormes, Grande Rue, Marie-Louise, Pouyaume, villa. Ce n'est pas une preuve sur les pièces 3 à 8.
+**Pages reproduites.** Elles nomment la Tour, Fontanville, la vigne, Gabrielle, Jean et Sara. Les feuillets 3 à 8 de la cote 17 ne sont pas sur ces clichés.
 
 **Enfants.** Le testament nomme Jean et Sara. Les dates (Sara, 27 octobre 1881, Paris 18e ; Jacques, 24 août 1886 ou 1887, Paris 9e) sont celles de la table des hypothèques, pas de la page d'ouverture, qui coupe avant les prénoms.
 
