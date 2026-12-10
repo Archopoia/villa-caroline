@@ -19,7 +19,8 @@
     { id: "territoriale", label: "69e territorial", sub: "1877 · 1878", cluster: "lieu", x: 392, y: 26, href: "#rodolphe-bachellier", blurb: "Sous-lieutenant, puis révoqué au printemps 1878 avec les officiers républicains de Châtellerault." },
     { id: "confiserie", label: "Confiserie Salis", sub: "rue du Cheval-Blanc", cluster: "lieu", x: 584, y: 26, href: "salis.html", blurb: "Louis Salis, confiseur et limonadier, tient boutique rue du Cheval-Blanc." },
     { id: "boucher", label: "Bachelier-Rouet", sub: "boucher, voisin", cluster: "lieu", x: 776, y: 26, href: "#rodolphe-bachellier", blurb: "En 1886 la boucherie Bachelier-Rouet s’installe entre la charcuterie Frappier et la confiserie Salis." },
-    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html#deux", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le lien avec la villa est celui du goût, et du pays." },
+    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html#deux", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le 7 novembre 1890 il achète la vigne des Viornes, commune de Naintré." },
+    { id: "beaupoil", label: "Fernand Beaupoil", sub: "la Tour, 1890", cluster: "lieu", x: 200, y: 104, href: "salis.html#tour-1890", blurb: "Propriétaire de la Tour de Naintré, avec Marie-Alexandrine-Laure Pingault. Le 17 avril 1890 il adjuge le château à Salis, et le 7 novembre la vigne des Viornes. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil." },
     { id: "roulleau", label: "Jules Roulleau", sub: "statuaire, 1891", cluster: "art", x: 392, y: 566, href: "salis.html#roulleau", blurb: "L’ami qui déclare la mort de Marie-Louise le 30 juillet 1891 : statuaire, chevalier, 1, rue Rennequin. Il sculpte avec Deglane." },
     { id: "deglane", label: "Henri Deglane", sub: "villa, 1890", cluster: "art", x: 584, y: 566, href: "architecture.html#deglane", blurb: "AGORHA lui donne une villa aux Ormes en 1890. Flohic donne celle-ci, en 1891, pour Rodolphe Bachellier." },
     { id: "etienne", label: "Étienne-Marcel", sub: "n° 33, en 1885", cluster: "paris", x: 8, y: 206, href: "#rodolphe-bachellier", blurb: "Le jour du mariage, Rodolphe est négociant, 33, rue Étienne-Marcel." },
@@ -43,7 +44,8 @@
     { id: "ml", label: "Marie-Louise Pouyanne", sub: "1852 · 1891", cluster: "famille", x: 584, y: 486, href: "#marie-louise-pouyanne", blurb: "Modiste de la rue de la Paix. La villa porte son prénom. Elle meurt le 29 juillet 1891, à l’achèvement." },
     { id: "louis", label: "Louis Pouyanne", sub: "le fils, 1900", cluster: "famille", x: 776, y: 486, href: "#louis-pouyanne", blurb: "Fils de Marie-Louise, né en 1876. En 1900 la villa est à lui. En 1903 il la vend à son cousin Lagrange." },
     { id: "lagrange", label: "Georges Lagrange", sub: "cousin, 1903", cluster: "famille", x: 8, y: 566, href: "#georges-lagrange", blurb: "Cousin de Marie-Louise. Il déclare sa mort, puis celle de Rodolphe, et garde la maison dans la famille de 1903 à 1919." },
-    { id: "milord", label: "Juliette Milord", sub: "épouse, 1888", cluster: "famille", x: 200, y: 566, href: "#juliette-milord", blurb: "Juliette Aline Léa Milord, mariée à Châtellerault le 9 janvier 1888. Veuve, elle vend en 1920 avec leur fille." },
+    { id: "milord", label: "Juliette Milord", sub: "épouse, 1888", cluster: "famille", x: 200, y: 566, href: "#juliette-milord", blurb: "Juliette Aline Léa Milord, née à Angles-sur-l’Anglin le 29 décembre 1864, fille de Léa Robin. Veuve, elle vend en 1920 avec leur fille." },
+    { id: "lea", label: "Léa Robin", sub: "mère de Juliette", cluster: "famille", x: 776, y: 566, href: "#juliette-milord", blurb: "Née en 1835. Mère de Juliette Milord. Le nom de Robin est celui de Pauline, mère de Rodolphe : le cousinage que les actes nomment déjà." },
     { id: "baillet", label: "Baillet", sub: "1920 · Bertin", cluster: "cercle", x: 8, y: 668, href: "#baillet", blurb: "Alphonse Georges Baillet, dit Baillet-Bertin, achète le 17 juin 1920. Il meurt à Paris le 4 décembre. Sa veuve, née Bertin, reçoit la maison." },
     { id: "schwab", label: "Schwab frères", sub: "1923, Messine", cluster: "cercle", x: 200, y: 668, href: "#schwab", blurb: "Marchands de biens. En août 1923 ils offrent « une belle villa aux Ormes, avec petit parc, près la Vienne »." },
     { id: "ruault", label: "Dr Paul-Édouard Ruault", sub: "thèse 1907", cluster: "cercle", x: 392, y: 668, href: "#paul-ruault", blurb: "Médecin, thèse de Paris en 1907. Il réunit la maison et le surplus en mars 1924, et les tient jusqu’en 1928." },
@@ -66,7 +68,7 @@
     { a: "pauline", b: "rodolphe", kind: "famille", label: "Mère et fils", source: "Rodolphe déclare la mort de Pauline Adrienne Robin, le 3 avril 1870. [F]" },
     { a: "pierre", b: "ml", kind: "famille", label: "Père et fille", source: "Acte de mariage 535, 26 septembre 1885 : fille de Pierre Pouyanne, serrurier, demeurant à Niort. [F]" },
     { a: "mainson", b: "ml", kind: "famille", label: "Mère et fille", source: "Même acte : fille de Jeanne Élisa Mainson, demeurant au Vésinet. En 1891 la mère est au 4, rue de la Paix. Acte 626. [F]" },
-    { a: "rodolphe", b: "ml", kind: "famille", label: "Mariage, 1885", source: "Paris 2e, 26 septembre 1885, dix heures, acte 535, cote V4E 5464. Sans contrat. Le consentement du père est reçu le 13 août par Me Couty, notaire aux Ormes. [F]" },
+    { a: "rodolphe", b: "ml", kind: "famille", heart: true, label: "Époux, 1885", source: "Paris 2e, 26 septembre 1885, dix heures, acte 535, cote V4E 5464. Sans contrat. Rodolphe fait bâtir la villa pour elle. La carte postale imprime « Villa Marie-Louise ». [F]" },
     { a: "ml", b: "louis", kind: "famille", label: "Mère et fils", source: "Louis Pouyanne, né le 7 octobre 1876, 16, place du Marché-Saint-Honoré, fils reconnu de Marie-Louise. Arbre Geneanet poeymarc. [S]" },
     { a: "ml", b: "lagrange", kind: "famille", label: "Cousins", source: "Acte de décès 626, 30 juillet 1891 : Georges Lagrange, trente ans, 6, cour des Miracles, « cousin de la défunte ». [F]" },
     { a: "rodolphe", b: "lagrange", kind: "famille", label: "Cousin par alliance", source: "Acte 147, 27 février 1896 : Georges Lagrange, trente-six ans, arbitre expert, 16, boulevard Saint-Denis, « cousin par alliance », déclare le décès avec Victor Guérin, chef de comptabilité. [F]" },
@@ -121,6 +123,12 @@
     { a: "roulleau", b: "deglane", kind: "art", label: "Le tandem", source: "Nolay, 1882, Carnot (IA00061365) ; Melle, 1889, Bujault (IA00076268) ; Chinon, 1893, Jeanne d’Arc (PA37000049). Statue de Roulleau, architecture de Deglane. [F]" },
     { a: "deglane", b: "rodolphe", kind: "art", label: "La villa, 1890", source: "AGORHA : « des constructions particulières dont une villa aux Ormes (Vienne) en 1890 ». Flohic, 2002 : la Villa Caroline, pour Rodolphe Bachellier. Le passage par Roulleau est l’hypothèse forte. [S] [H]" },
     { a: "deglane", b: "mono", kind: "art", label: "La façade", source: "Pierre et brique, le grand B, les vitraux. On peut se demander si Roulleau a donné un médaillon ou le monogramme. À voir sur place, et dans le dossier d’Orsay. [H]" },
+    { a: "pierre", b: "mainson", kind: "famille", label: "Époux, 1848", source: "Pierre Pouyanne, serrurier, et Jeanne Élisa Mainson, couturière, mariés à Niort le 14 novembre 1848. Parents de Marie-Louise. [S]" },
+    { a: "benjamin", b: "louis", kind: "chaine", label: "La maison du grand-père", source: "En 1900 la case 383 réunit la villa, venue de Rodolphe, et la petite maison du n° 285, venue de la case 21 de Benjamin, mort aux Ormes le 3 février 1898. [F]" },
+    { a: "ml", b: "deglane", kind: "art", label: "Pour elle, 1891", source: "Flohic, 2002 : la villa, œuvre de Deglane, devait accueillir Marie-Louise. La carte postale imprime encore « Villa Marie-Louise ». [S] [F]" },
+    { a: "rsalis", b: "beaupoil", kind: "lieu", label: "Les Viornes, 1890", source: "7 novembre 1890, minute 4 E 46/417 : Fernand Beaupoil et Marie-Alexandrine-Laure Pingault vendent à « Rodolphe Maximin Constant Salis, directeur du Chat noir » la vigne des Viornes, commune de Naintré, 3 300 F. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil. [F] [S] [H]" },
+    { a: "pauline", b: "lea", kind: "famille", label: "Les Robin", source: "Pauline Robin, mère de Rodolphe, meurt aux Ormes le 3 avril 1870. Léa Robin, née en 1835, est la mère de Juliette Milord. Le cousin que les actes nomment déjà a ce nom. [F] [S] [H]" },
+    { a: "lea", b: "milord", kind: "famille", label: "Mère et fille", source: "Juliette Aline Léa Milord, née le 29 décembre 1864 à Angles-sur-l’Anglin, fille d’Alexandre Milord et de Léa Robin. Geneanet, thauront. [S]" },
   ];
 
   var byId = {};
@@ -167,17 +175,36 @@
     pairSlot[key] = e.slot + 1;
   });
 
-  function curve(a, b, slot) {
-    var A = center(byId[a]);
-    var B = center(byId[b]);
+  function port(n, toward) {
+    var c = center(n);
+    var dx = toward.x - c.x;
+    var dy = toward.y - c.y;
+    if (!dx && !dy) return c;
+    var sx = dx === 0 ? Infinity : (NW / 2) / Math.abs(dx);
+    var sy = dy === 0 ? Infinity : (NH / 2) / Math.abs(dy);
+    var s = Math.min(sx, sy);
+    return { x: c.x + dx * s, y: c.y + dy * s };
+  }
+
+  function curve(a, b, slot, heart) {
+    var ca = center(byId[a]);
+    var cb = center(byId[b]);
+    var A = port(byId[a], cb);
+    var B = port(byId[b], ca);
     var mx = (A.x + B.x) / 2;
     var my = (A.y + B.y) / 2;
     var dx = B.x - A.x;
     var dy = B.y - A.y;
     var len = Math.hypot(dx, dy) || 1;
     var sign = slot % 2 === 0 ? 1 : -1;
-    var bow = (Math.min(36, len * 0.07) + (slot ? 22 : 0)) * sign;
-    return "M " + A.x + " " + A.y + " Q " + (mx - (dy / len) * bow) + " " + (my + (dx / len) * bow) + " " + B.x + " " + B.y;
+    var bow = heart ? -34 : (Math.min(32, len * 0.12) + (slot ? 18 : 0)) * sign;
+    var qx = mx - (dy / len) * bow;
+    var qy = my + (dx / len) * bow;
+    return {
+      d: "M " + A.x + " " + A.y + " Q " + qx + " " + qy + " " + B.x + " " + B.y,
+      lx: (byId[a].x + NW / 2 + byId[b].x + NW / 2) / 2,
+      ly: Math.min(byId[a].y, byId[b].y) - 6,
+    };
   }
 
   NODES.forEach(function (n) {
@@ -206,19 +233,30 @@
   });
 
   EDGES.forEach(function (e, i) {
-    var d = curve(e.a, e.b, e.slot || 0);
+    var geo = curve(e.a, e.b, e.slot || 0, !!e.heart);
     var hit = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    hit.setAttribute("d", d);
+    hit.setAttribute("d", geo.d);
     hit.setAttribute("class", "rel-edge-hit");
     hit.dataset.i = String(i);
     var vis = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    vis.setAttribute("d", d);
-    vis.setAttribute("class", "rel-edge k-" + e.kind);
+    vis.setAttribute("d", geo.d);
+    vis.setAttribute("class", "rel-edge k-" + e.kind + (e.heart ? " is-heart" : ""));
     var titleEl = document.createElementNS("http://www.w3.org/2000/svg", "title");
     titleEl.textContent = e.label + ". " + e.source;
     vis.appendChild(titleEl);
     svg.appendChild(vis);
     svg.appendChild(hit);
+    if (e.heart) {
+      var label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      label.setAttribute("class", "rel-edge-label");
+      label.setAttribute("x", String(geo.lx));
+      label.setAttribute("y", String(geo.ly));
+      label.setAttribute("text-anchor", "middle");
+      label.textContent = "Époux, 1885 · Villa Marie-Louise";
+      svg.appendChild(label);
+      e.labelEl = label;
+      svg.appendChild(vis);
+    }
     e.vis = vis;
     e.hit = hit;
     hit.addEventListener("click", function (ev) {
@@ -265,8 +303,10 @@
     EDGES.forEach(function (e, i) {
       var touch = current && (e.a === current || e.b === current) && allowed(e.kind);
       var inFilter = !filter || e.kind === filter;
+      var dim = filter ? !inFilter && !touch : (!!current && !touch);
       e.vis.classList.toggle("is-hot", !!touch || (currentEdge === i));
-      e.vis.classList.toggle("is-dim", filter ? !inFilter && !touch : (!!current && !touch));
+      e.vis.classList.toggle("is-dim", dim);
+      if (e.labelEl) e.labelEl.classList.toggle("is-dim", dim);
     });
   }
 

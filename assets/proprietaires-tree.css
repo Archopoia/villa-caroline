@@ -232,6 +232,18 @@
 .rel-edge.k-art { stroke: #6b3a5d; }
 .rel-edge.k-chaine { stroke: #2f4a3c; }
 .rel-edge.k-cercle { stroke: #8a3b2a; }
+.rel-edge.is-heart {
+  stroke: #8a3b2a;
+  stroke-width: 4.5;
+  opacity: 1;
+}
+.rel-edge.is-heart.is-dim { opacity: .2; stroke-width: 4.5; }
+.rel-edge-label {
+  font: 700 12.5px "Source Sans 3", sans-serif;
+  fill: #8a3b2a;
+  pointer-events: none;
+}
+.rel-edge-label.is-dim { opacity: .15; }
 
 .rel-band {
   position: absolute;
