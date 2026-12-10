@@ -1,0 +1,119 @@
+/* Les pièces — styles propres à la page */
+.vc-verse {
+  margin: 1.15rem 0 1.35rem;
+  padding: 1.05rem 1.25rem .95rem;
+  background: #f7f3ea;
+  border-left: 4px solid var(--accent);
+  font-size: 1.32rem;
+  line-height: 1.42;
+  font-style: italic;
+}
+.vc-verse p { margin: 0; }
+.vc-verse cite {
+  display: block;
+  margin-top: .55rem;
+  font-style: normal;
+  font-size: .9rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  color: var(--muted);
+}
+.vc-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .85rem;
+  margin: .4rem 0 1rem;
+}
+.vc-pair figure.preuve { margin: 0; }
+.vc-devises {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+  margin: 1rem 0 1.2rem;
+}
+.vc-devise {
+  background: #1c2830;
+  color: #f4f2ee;
+  padding: .95rem 1.05rem 1rem;
+}
+.vc-devise strong {
+  display: block;
+  font-size: 1.12rem;
+  letter-spacing: .03em;
+  font-weight: 600;
+}
+.vc-devise span {
+  display: block;
+  margin-top: .4rem;
+  font-size: .95rem;
+  line-height: 1.45;
+  color: #e4ebe6;
+  font-style: italic;
+}
+.vc-rooms {
+  display: grid;
+  grid-template-columns: minmax(12rem, 17rem) 1fr;
+  gap: 1rem;
+  margin: 1.1rem 0 1.5rem;
+  align-items: start;
+}
+.vc-rooms-nav {
+  display: flex;
+  flex-direction: column;
+  gap: .28rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.vc-rooms-nav [role="tablist"] {
+  display: flex;
+  flex-direction: column;
+  gap: .28rem;
+}
+.vc-floor {
+  margin: .65rem 0 .1rem;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.vc-rooms-nav button {
+  text-align: left;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: .42rem .65rem;
+  font: inherit;
+  font-size: .92rem;
+  cursor: pointer;
+}
+.vc-rooms-nav button[aria-selected="true"] {
+  background: var(--accent);
+  color: #f4f2ee;
+  border-color: var(--accent);
+}
+.vc-rooms-nav button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+.vc-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .95rem 1.05rem .35rem;
+  min-height: 8rem;
+}
+.vc-panel h3 { margin-top: 0; }
+.en-marge {
+  margin: 2.2rem 0 1rem;
+  padding: .95rem 1.15rem .35rem;
+  background: var(--panel);
+  border: 1px dashed var(--line);
+}
+.en-marge h2 { font-size: 1.2rem; }
+@media (max-width: 760px) {
+  .vc-pair, .vc-devises, .vc-rooms { grid-template-columns: 1fr; }
+  .vc-rooms-nav,
+  .vc-rooms-nav [role="tablist"] { flex-direction: row; flex-wrap: wrap; }
+  .vc-floor { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vc-rooms-nav button { transition: none; }
+}

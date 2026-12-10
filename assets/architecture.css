@@ -1,0 +1,71 @@
+/* Architecture — styles propres à la page */
+.vc-graph {
+  margin: 1.15rem 0 1.45rem;
+  padding: .95rem 1rem .4rem;
+  background: #f7f3ea;
+  border: 1px solid var(--line);
+}
+.vc-graph-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.vc-graph-people button {
+  background: var(--panel);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: .4rem .7rem;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vc-graph-people button[aria-selected="true"] {
+  background: var(--accent);
+  color: #f4f2ee;
+}
+.vc-graph-people button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+.vc-graph-panel { margin-top: .85rem; }
+.vc-graph-panel h3 { margin: 0 0 .35rem; font-size: 1.15rem; }
+.en-marge {
+  margin: 2.2rem 0 1rem;
+  padding: .95rem 1.15rem .35rem;
+  background: var(--panel);
+  border: 1px dashed var(--line);
+}
+.en-marge h2 { font-size: 1.2rem; }
+.vc-mat {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr));
+  gap: .65rem;
+  margin: 1rem 0 1.3rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.vc-mat div {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .7rem .8rem .75rem;
+}
+.vc-mat strong {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.vc-mat span {
+  display: block;
+  margin-top: .25rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.02rem;
+  color: var(--ink);
+  line-height: 1.4;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vc-graph-people button { transition: none; }
+}
