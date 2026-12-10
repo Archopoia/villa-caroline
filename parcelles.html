@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Villa Caroline — les parcelles</title>
-<meta name="description" content="La Villa Caroline est sur AB 237, ancienne parcelle A 286. A 285 est la petite maison du serrurier. De 1831 à la vente de 2026.">
+<title>Villa Caroline — la parcelle</title>
+<meta name="description" content="La Villa Caroline est la maison du n° A 286, devenue AB 237 : construction nouvelle de Rodolphe Bachellier, 375 F, une porte cochère et vingt ouvertures, vendue en 2026 avec ses jardins.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/parcelles.css">
 </head>
 <body>
 <header class="site-nav" role="navigation" aria-label="Sections du site">
@@ -36,144 +36,103 @@
   <main class="article" id="contenu">
     <header class="page-head">
       <p class="kicker">Le sol</p>
-      <h1>Les parcelles</h1>
-      <p class="lede">La maison que l’on voit est au 13, sur AB&nbsp;237. Au cadastre de 1831, ce n’est pas le n°&nbsp;A&nbsp;285, la petite maison du serrurier. C’est le n°&nbsp;A&nbsp;286, la maison de Jean Babin, puis celle que Rodolphe Bachellier fait reconstruire. Cette page dit comment on passe de l’un à l’autre, et ce qui reste à caler sur le plan.</p>
+      <h1>La parcelle</h1>
+      <p class="lede">La villa tient sur un seul numéro ancien. En 1831 c’est le n°&nbsp;A&nbsp;286, la maison de Jean Babin. Aujourd’hui c’est AB&nbsp;237, le corps du 13, rue Pierre-d’Argenson. Rodolphe Bachellier la fait reconstruire pour Marie-Louise Pouyanne. Le fisc, en 1895, la voit neuve&nbsp;: 375&nbsp;francs, une porte cochère, vingt ouvertures.</p>
     </header>
 
-    <h2 id="arbre-lots">Comment les lots deviennent les parcelles</h2>
-    <p>L’arbre qui relie <strong>propriétaires + lots + cases + scissions + ajouts de jardins</strong> est sur <a href="proprietaires.html#arbre">Propriétaires — arbre intégré</a>. Ici, seulement le glossaire des étiquettes de sol.</p>
-    <table>
-      <thead><tr><th>On lit</th><th>C’est</th><th>Ce n’est pas</th></tr></thead>
-      <tbody>
-        <tr><td><strong>lot « maison » / « surplus »</strong></td><td>deux biens vendus séparément jusqu’à la réunion de 1924, au nom de Ruault, écrit Huault</td><td>déjà les sept AB de 2026</td></tr>
-        <tr><td><strong>A 286</strong></td><td>la maison Babin, puis la villa (375&nbsp;F, porte cochère)</td><td>la petite maison du serrurier</td></tr>
-        <tr><td><strong>A 285</strong></td><td>maison Bodin, puis Bachelier, 45&nbsp;F</td><td>la villa</td></tr>
-        <tr><td><strong>case 298</strong></td><td>compte d’origine : Rey née Babin, puis Rodolphe</td><td>une destination, ni une parcelle</td></tr>
-        <tr><td><strong>case 21 / 383</strong></td><td>21 = le serrurier ; 383 = Pouyaume, qui reçoit les deux</td><td>un polygone au plan</td></tr>
-        <tr><td><strong>AB 237</strong></td><td>le corps de la villa, au n°&nbsp;13</td><td>le n°&nbsp;15 (AB&nbsp;143)</td></tr>
-        <tr><td><strong>AB 236</strong></td><td>annexes ; le fisc y attache les locaux de l’ancienne AB&nbsp;86</td><td>le seul bâtiment</td></tr>
-        <tr><td><strong>AB 87, 88, 89, 90, 73</strong></td><td>jardins (87 dès Armand ; 73 en 1958 ; 88–90 en 1988)</td><td>vigne / Tour Salis à Naintré</td></tr>
-      </tbody>
-    </table>
-    <p class="chain-note">Voir aussi <a href="proprietaires.html#arbre">l’arbre intégré</a> et <a href="archives.html#pas-de-cadastre-cases">cases ≠ parcelles</a>.</p>
-
-    <h2 id="ou">Où est la maison</h2>
-    <p>La vente du 17 mars 2026 porte sept parcelles, pour 345&nbsp;000&nbsp;euros : AB&nbsp;73, 87, 88, 89, 90, 236 et 237. L’acquéreur n’y est pas nommé. <span class="tag tag-f">[F]</span> <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">Demandes de valeurs foncières</a>. La commune rattache le <strong>13, rue Pierre-d’Argenson</strong> à ces sept parcelles. Le <strong>15</strong> est la seule parcelle AB&nbsp;143. <span class="tag tag-f">[F]</span> <a href="https://plateforme.adresse.data.gouv.fr/lookup/86183_0090_00013">Base adresse nationale</a>.</p>
-    <p>Le bâti d’environ 160&nbsp;mètres carrés couvre AB&nbsp;237, 162&nbsp;mètres carrés au plan, entre AB&nbsp;143 et AB&nbsp;87. Le portail et le cèdre sont dans AB&nbsp;87. Les annexes sont sur AB&nbsp;236. Les demandes de valeurs foncières attachent pourtant les locaux — 182&nbsp;mètres carrés en six pièces, 28&nbsp;mètres carrés, une dépendance — à AB&nbsp;236, et laissent AB&nbsp;237 comme un sol sans local. Cet attachement suit l’invariant fiscal de l’ancienne AB&nbsp;86, coupée en 236 et 237. Il ne contredit pas la position de la villa sur 237. <span class="tag tag-f">[F]</span> pour l’adresse, le bâti et la vente ; <span class="tag tag-s">[S]</span> pour l’invariant. Le plan : <a href="https://cadastre.data.gouv.fr/map?style=ortho&amp;parcelleId=86183000AB0237">cadastre, AB 237</a>.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/plan_ortho.png"><img src="docs/sources/extraits/2026-12-10/plan_ortho.png" alt="Orthophoto : villa sur AB 237, cèdre sur AB 87, n° 15 sur AB 143"></a>
-      <figcaption>Orthophoto IGN et cadastre Etalab, 10 décembre 2026. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-    <p>AB&nbsp;236 et AB&nbsp;237 ensemble font l’ancienne AB&nbsp;86. 216 et 162&nbsp;mètres carrés, cela fait 378. Avec AB&nbsp;87, 1&nbsp;095&nbsp;mètres carrés, on est près des «&nbsp;environ quinze ares&nbsp;» de 1951. La concordance tient par la surface et par la fiche, pas par une table de rénovation lue. <span class="tag tag-s">[S]</span> Le mur mitoyen 237/143 reste à confirmer par un géomètre. <span class="tag tag-av">[ÀV]</span></p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/anf-2025_p2_acquisition-1988-cron-AB88.png"><img src="docs/sources/extraits/anf-2025_p2_acquisition-1988-cron-AB88.png" alt="Fiche, acquisition de AB 88 en 1988"></a>
-      <figcaption>AB 88 entre le 25 août 1988, vendue par les consorts Cron, 8 000 francs. La fiche nomme la parcelle. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-
-    <h2 id="a286">A&nbsp;286, la villa ; A&nbsp;285, la maison du serrurier</h2>
-    <p>En 1831, l’état de sections donne le n°&nbsp;<strong>286</strong> à Jean Babin : une maison, sept ouvertures. Le n°&nbsp;<strong>285</strong> est la maison et cour de la veuve de Louis Bodin, puis, à la matrice bâtie, celle de Benjamin Bachelier, case 21, 45&nbsp;francs, une à trois ouvertures. <span class="tag tag-f">[F]</span> En 1900, la case 383 de Pouyaume reçoit les deux, et elles ne se confondent pas. Du serrurier (case 21) vient le 285 à 45&nbsp;francs. De la case 298 — Rey née Babin, puis Rodolphe Bachelier — viennent un petit bâtiment du 285 à 60&nbsp;francs, plus tard «&nbsp;Démolie&nbsp;», et la maison du 286 : <strong>375&nbsp;francs, une porte cochère, vingt ouvertures</strong>. <span class="tag tag-f">[F]</span> C’est cette dernière que l’on identifie à la villa. <span class="tag tag-s">[S]</span> La case 298 est le compte d’où les lignes sont tirées, pas celui où elles aboutissent. L’ancienne lecture de ce site, qui en faisait une destination, est retirée.</p>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/etat-sections-1831_A284-290.png"><img src="docs/sources/extraits/2026-12-10/etat-sections-1831_A284-290.png" alt="1831 : A 285 Bodin, A 286 Babin"></a>
-      <figcaption>4&nbsp;P&nbsp;2781, vue&nbsp;12. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">La vue</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/case21_lines.png"><img src="docs/sources/extraits/2026-12-10/case21_lines.png" alt="Case 21 : A 285 seulement, 45 francs, porté à 383 en 1900"></a>
-      <figcaption>Case 21. Benjamin. A&nbsp;285, 45&nbsp;F, pas de 286. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta568019368cf53dfd/daogrp/0/26">Vue 26</a>.</figcaption>
-    </figure>
-    <figure class="preuve">
-      <a href="docs/sources/extraits/2026-12-10/case383_lignes-1-3.png"><img src="docs/sources/extraits/2026-12-10/case383_lignes-1-3.png" alt="Case 383 : trois lignes, 45, 60 et 375 francs"></a>
-      <figcaption>Case 383, trois lignes. 45 + 60 + 375 = 480. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta568019368cf53dfd/daogrp/0/118">Vue 118</a>.</figcaption>
-    </figure>
-    <p>Poser le polygone de 1831 sur AB&nbsp;237 demande le plan napoléonien, feuille unique de la section A, ou le plan «&nbsp;mis à jour pour 1958&nbsp;» des Archives d’Argenson, cote C&nbsp;55-1. Ni l’un ni l’autre n’est ouvert. <span class="tag tag-av">[ÀV]</span> L’emprise actuelle, environ 160&nbsp;mètres carrés, dépasse les 90&nbsp;centiares de «&nbsp;sol de maison&nbsp;» que l’état de 1831 donne au 286. Une partie a donc été prise sur le sol voisin. <span class="tag tag-s">[S]</span> <span class="tag tag-h">[H]</span></p>
-
-    <h2 id="concordance">De la section A de 1831 à la section AB</h2>
-    <p>En 1951, le notaire désigne « section A, n°s 285, 286, 287, 288, 290, 291, 292 et 295 », environ quinze ares. Les n° 289, 293 et 294 manquent. Le tableau de 1831 leur donne pourtant une ligne : le trou est dans l’acte, pas dans le cadastre. Sur cet ensemble, quatre maisons de 1831 ont été réunies : 285, 286, 291 et 292. <span class="tag tag-f">[F]</span> pour la liste de l’acte et pour l’état de sections ; <span class="tag tag-s">[S]</span> pour la réunion. <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">4 P 2781, vue 12</a>. Les numéros absents sont peut-être des parcelles de voisins restées hors de la vente. <span class="tag tag-h">[H]</span></p>
-    <p>Le plan qui porte ces numéros est la feuille unique de la section A, dressée en 1831 et mise à jour pour 1958, cote C 55-1 des Archives d’Argenson, à la bibliothèque universitaire de Poitiers. <span class="tag tag-f">[F]</span> <a href="https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/05/InventaireAA2026_v5.pdf">Inventaire, p. 342-343</a>. Il n’a pas été ouvert. <span class="tag tag-av">[ÀV]</span> En attendant, les fonds IGN du même endroit sont empilés plus bas, <a href="#timeline">Cadastres empilés</a>.</p>
-    <p>Entre l’acte de 1951, qui dit « section A », et l’acte du 13 décembre 1958, qui dit « section AB, n° 73 », le cadastre a été rénové. La date exacte est dans le procès-verbal de rénovation. <span class="tag tag-av">[ÀV]</span> La maison, elle, est déjà nommée : c’est le 286, construction nouvelle imposée en 1895 sur le compte de Rodolphe, entrée chez Pouyaume en 1900. <span class="tag tag-f">[F]</span> pour les lignes ; <span class="tag tag-h">[H]</span> pour la démolition de 1891. Le 285 du serrurier voyage avec, comme petite maison voisine. Pourquoi une case n’est pas une parcelle : <a href="archives.html#pas-de-cadastre-cases">Archives</a>.</p>
-    <p>Le cadastre montre des <strong>parcelles</strong> (A&nbsp;285, AB&nbsp;237). Il ne montre jamais les <strong>cases</strong> des hypothèques ni celles de la matrice : ce sont des numéros de compte dans des registres, pas des polygones. <span class="tag tag-f">[F]</span> <a href="archives.html#pas-de-cadastre-cases">Cases ≠ parcelles</a>.</p>    <figure class="preuve">
-      <a href="docs/sources/extraits/1951-vente-leniaud-audy_p2_cadastre-section-A-confronts.png"><img src="docs/sources/extraits/1951-vente-leniaud-audy_p2_cadastre-section-A-confronts.png" alt="Numéros de la section A dans l’acte de 1951"></a>
-      <figcaption>Les huit numéros de 1951, et les confronts : au nord la grande rue, au midi la ruelle et Doury. <span class="tag tag-f">[F]</span></figcaption>
-    </figure>
-
-    <h2 id="timeline">Cadastres empilés, même cadre</h2>
-    <p>Les sept parcelles d’aujourd’hui — AB&nbsp;73, 87, 88, 89, 90, 236 et 237 — sont redessinées sur chaque fond, toujours au même centre. La largeur du cadre s’adapte à la résolution native de chaque couche IGN (sinon l’état-major et le SCAN&nbsp;50, limités au zoom&nbsp;15, devenaient illisibles). Contours actuels en surimpression légère. Chaque vignette a son lien vers la couche IGN correspondante sur Cartes.gouv (ou le cadastre). <span class="tag tag-f">[F]</span></p>
-    <p>Le plan napoléonien de 1831 (section&nbsp;A, feuille unique, cote C&nbsp;55-1 aux Archives d’Argenson) n’est pas en ligne, ni géoréférencé. On le remplace ici par ce qui l’encadre dans le temps : l’état-major, le SCAN&nbsp;50 de 1950, puis les orthophotos et les parcellaires numériques. <span class="tag tag-f">[F]</span> pour l’existence du plan et l’absence en ligne, <span class="tag tag-av">[ÀV]</span> tant qu’il n’est pas ouvert.</p>
-
-    <div class="cadastre-stack" id="cadastre-stack" aria-label="Empilement des fonds cadastraux et cartographiques">
-      <div class="cadastre-rail" role="tablist" aria-label="Époques">
-        <!-- filled by script -->
-      </div>
-      <div class="cadastre-frames">
-        <!-- filled by script -->
-      </div>
+    <div class="fact-grid">
+      <div class="fact"><b>1831</b><span>Jean Babin, maison, sept ouvertures</span></div>
+      <div class="fact"><b>1885-1886</b><span>Rodolphe Bachellier, case 298</span></div>
+      <div class="fact"><b>1895</b><span>Construction nouvelle, 375&nbsp;F</span></div>
+      <div class="fact"><b>Aujourd’hui</b><span>AB&nbsp;237, 162&nbsp;m², au n°&nbsp;13</span></div>
     </div>
 
-    <div class="cadastre-live">
-      <div class="cadastre-live-toolbar">
-        <label>Fond
-          <select id="cadastre-layer-a"></select>
-        </label>
-        <label>Comparer
-          <select id="cadastre-layer-b"></select>
-        </label>
-        <label class="cadastre-opacity">Opacité B
-          <input id="cadastre-opacity" type="range" min="0" max="100" value="0">
-        </label>
-      </div>
-      <div id="cadastre-map" class="cadastre-map" role="region" aria-label="Carte interactive centrée sur les parcelles"></div>
-      <p class="cadastre-legend"><span class="swatch ab237"></span>AB 237 <span class="swatch ab236"></span>AB 236 <span class="swatch ab87"></span>AB 87 <span class="swatch ab88"></span>88–90 <span class="swatch ab73"></span>AB 73</p>
-      <p class="muted-note">Sources tuiles : IGN / Géoplateforme (<code>data.geopf.fr</code>). Contours : API Carto cadastre, IDU <code>86183000AB…</code>. <span class="tag tag-f">[F]</span></p>
-    </div>
+    <h2 id="a286">A&nbsp;286, la maison de la famille</h2>
+    <p>L’état de sections de 1831 donne le n°&nbsp;<strong>286</strong> à Jean Babin, aux Ormes&nbsp;: une maison, revenu 15&nbsp;francs, sept ouvertures, et le jardin du 287 à côté. <span class="tag tag-f">[F]</span> La maison reste dans la famille Babin. Anne-Élisabeth Babin, sa fille, née aux Ormes le 24&nbsp;mai 1816, épouse Charles-Adolphe Roy le 14&nbsp;août 1837. La case 298 de la matrice bâtie s’ouvre à son nom, «&nbsp;femme née Babin Élisabeth&nbsp;». <span class="tag tag-s">[S]</span> pour l’état civil, <span class="tag tag-f">[F]</span> pour la case.</p>
+    <figure class="preuve">
+      <a href="images/parcelles/1831-etat-sections.jpg"><img src="images/parcelles/1831-etat-sections.jpg" alt="État de sections de 1831 : A 286, Babin Jean, maison, sept ouvertures"></a>
+      <figcaption>Jean Babin, n°&nbsp;286, maison. AD86, 4&nbsp;P&nbsp;2781, vue&nbsp;12. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vtaefbc0f6c9c5e40fe/daogrp/0/12">La vue</a>.</figcaption>
+    </figure>
+    <p>En 1885-1886, l’année où il épouse Marie-Louise Pouyanne, Rodolphe Bachellier, négociant à Paris, fils du serrurier des Ormes, prend le compte. <span class="tag tag-f">[F]</span> L’ancienne maison sort vers 1891. En 1895 le fisc inscrit une <strong>construction nouvelle</strong> sur le même numéro&nbsp;: maison, 375&nbsp;francs sur un compte de 480, portée à la case 383, <strong>une porte cochère et vingt ouvertures</strong>. Les lettres «&nbsp;C.N.&nbsp;» sont sur la page. <span class="tag tag-f">[F]</span> C’est la villa, élevée pour Marie-Louise. Elle meurt le 29&nbsp;juillet 1891, au 4, rue de la Paix, l’année même que la notice de 2002 donne à la maison. Le vieux nom, Villa Marie-Louise, est le sien. <span class="tag tag-s">[S]</span></p>
+    <figure class="preuve">
+      <a href="images/parcelles/case-298-lignes.jpg"><img src="images/parcelles/case-298-lignes.jpg" alt="Case 298 : maison A 286, 375 francs, construction nouvelle, portée à la case 383 en 1895"></a>
+      <figcaption>Case 298. A&nbsp;286, Les Ormes, maison, 375&nbsp;francs, «&nbsp;C.N.&nbsp;», case 383, 1895. AD86, 4&nbsp;P&nbsp;2785, vue&nbsp;96. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta568019368cf53dfd/daogrp/0/96">La vue</a>.</figcaption>
+    </figure>
+    <p>En 1900 les lignes entrent dans la case 383, au nom de Louis Pouyanne, le fils de Marie-Louise, boulevard Saint-Denis à Paris. L’arithmétique tient&nbsp;: 45 + 60 + 375 = 480. La grande ligne, 375&nbsp;francs, une porte, vingt ouvertures, est reportée en marge et maintenue. Seul le petit bâtiment à 60&nbsp;francs, venu du même compte, porte plus tard la mention «&nbsp;Démolie&nbsp;». <span class="tag tag-f">[F]</span> Le 29&nbsp;mars 1903, Louis Pouyanne vend à Frédéric Georges Lagrange, cousin de Rodolphe, neveu de Benjamin, liquidateur au même boulevard. La maison reste dans la famille. La matrice note le passage «&nbsp;1904 p.&nbsp;1905&nbsp;». <span class="tag tag-f">[F]</span> pour les lignes et pour la vente citée en 1951&nbsp;; <span class="tag tag-s">[S]</span> pour le cousinage, lu sur l’acte de décès de Benjamin, que Lagrange déclare le 3&nbsp;février 1898.</p>
+    <figure class="preuve">
+      <a href="images/parcelles/case-383-lignes.jpg"><img src="images/parcelles/case-383-lignes.jpg" alt="Case 383 : trois lignes, dont A 286 à 375 francs, une porte cochère et vingt ouvertures"></a>
+      <figcaption>Case 383, trois lignes. Le n°&nbsp;286 reste à 375&nbsp;francs, une porte cochère, vingt ouvertures. 4&nbsp;P&nbsp;2785, vue&nbsp;118. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta568019368cf53dfd/daogrp/0/118">La vue</a>.</figcaption>
+    </figure>
 
-    <h2 id="surfaces">Les sept parcelles de la vente de 2026</h2>
-    <p>Les contenances ci-dessous sont celles publiées par les demandes de valeurs foncières pour la mutation du 17 mars 2026. Leur somme est 2 685 m². Le bloc d’un seul tenant, sans le jardin détaché AB 73, fait 1 915 m². <span class="tag tag-f">[F]</span> pour chaque contenance, <span class="tag tag-s">[S]</span> pour l’addition.</p>
+    <h2 id="chaine">Du numéro ancien aux sept parcelles</h2>
+    <p>La chaîne du fonds, ensuite, est celle des <a href="proprietaires.html">propriétaires</a>&nbsp;: Baillet en 1920, Charles Schwab en 1923, le docteur Paul-Édouard Ruault en 1924, Octave Cherigny en 1928, Louis Leniaud en 1941, les Audy du 29&nbsp;juillet 1951 au 17&nbsp;mars 2026. Ruault réunit au lot de la maison le fonds voisin, celui qui venait de Pierre Blot en 1875. <span class="tag tag-f">[F]</span></p>
+    <p>Le 29&nbsp;juillet 1951, devant Me&nbsp;Percevault, Louis Leniaud vend à Armand Audy une propriété «&nbsp;Grande Rue&nbsp;», section&nbsp;A, n°&nbsp;285, 286, 287, 288, 290, 291, 292 et 295, environ quinze ares. La maison est sur cave&nbsp;: vestibule, salon, salle à manger, cuisine, chambres, et le grand jardin. <span class="tag tag-f">[F]</span> <a href="docs/sources/1951-07-29_Vente_LENIAUD_a_AUDY.pdf">L’acte</a>. Entre cet acte, qui dit «&nbsp;section&nbsp;A&nbsp;», et celui du 13&nbsp;décembre 1958, qui dit «&nbsp;section&nbsp;AB, n°&nbsp;73&nbsp;», le cadastre est rénové. <span class="tag tag-s">[S]</span> La fiche d’Armand, en 1959, nomme déjà <strong>AB&nbsp;86</strong> et <strong>AB&nbsp;87</strong>. Ensemble, elles font l’«&nbsp;environ quinze ares&nbsp;» de 1951. AB&nbsp;86 est ensuite partagée en <strong>AB&nbsp;236</strong> et <strong>AB&nbsp;237</strong>. <span class="tag tag-f">[F]</span> pour les numéros de la fiche&nbsp;; <span class="tag tag-s">[S]</span> pour la filiation 86 → 236 + 237, que la surface confirme&nbsp;: 216 + 162 = 378&nbsp;m².</p>
+    <p>Le plan napoléonien qui poserait le trait de 1831 sur le trait d’aujourd’hui est la feuille unique de la section&nbsp;A, dressée en 1831 et mise à jour pour 1958, cote <strong>C&nbsp;55-1</strong> des Archives d’Argenson, à la bibliothèque universitaire de Poitiers. <span class="tag tag-f">[F]</span> <a href="https://bu.univ-poitiers.fr/wp-content/uploads/sites/135/2020/05/InventaireAA2026_v5.pdf">Inventaire, p.&nbsp;342-343</a>. Le corps actuel, environ 160&nbsp;m², dépasse les 90&nbsp;centiares de sol de maison que l’état de 1831 donne au 286&nbsp;: la villa a pris un peu du sol voisin. <span class="tag tag-s">[S]</span></p>
+
+    <h2 id="ab237">AB&nbsp;237, le corps de la villa</h2>
+    <p>La commune rattache le <strong>13, rue Pierre-d’Argenson</strong> aux sept parcelles vendues ensemble le 17&nbsp;mars 2026. <span class="tag tag-f">[F]</span> <a href="https://plateforme.adresse.data.gouv.fr/lookup/86183_0090_00013">Base adresse nationale</a>. Le bâtiment d’environ 160&nbsp;m² couvre <strong>AB&nbsp;237</strong>, 162&nbsp;m² au plan, en front de rue. Le portail et le cèdre sont dans <strong>AB&nbsp;87</strong>. Les annexes sont sur <strong>AB&nbsp;236</strong>. <span class="tag tag-f">[F]</span> Les demandes de valeurs foncières attachent les locaux — 182&nbsp;m² en six pièces, 28&nbsp;m², une dépendance — à AB&nbsp;236, et laissent AB&nbsp;237 comme un sol. Cet attachement suit l’invariant fiscal de l’ancienne AB&nbsp;86. La maison que l’on voit est sur 237. <span class="tag tag-s">[S]</span></p>
+    <figure class="preuve">
+      <a href="images/parcelles/plan-ortho.jpg"><img src="images/parcelles/plan-ortho.jpg" alt="Orthophoto : la villa en front de rue sur AB 237, le cèdre dans le jardin"></a>
+      <figcaption>Orthophoto IGN et cadastre. Le corps de rue est AB&nbsp;237. <span class="tag tag-f">[F]</span> <a href="https://cadastre.data.gouv.fr/map?style=ortho&amp;parcelleId=86183000AB0237">Le plan, AB&nbsp;237</a>.</figcaption>
+    </figure>
+    <figure class="plot" aria-label="Schéma : la villa entre le n° 15 et le jardin du portail">
+      <div class="plot-street">Rue Pierre-d’Argenson</div>
+      <div class="plot-row">
+        <div class="plot-cell mute"><strong>AB&nbsp;143</strong><span>le n°&nbsp;15, voisin</span></div>
+        <div class="plot-cell home"><strong>AB&nbsp;237</strong><span>la villa, n°&nbsp;13</span></div>
+        <div class="plot-cell garden"><strong>AB&nbsp;87</strong><span>portail et cèdre</span></div>
+      </div>
+      <p class="plot-note">AB&nbsp;236 porte les annexes. Les jardins 88, 89 et 90 prolongent le fonds. AB&nbsp;73, le jardin des Chennevières, est détaché plus au sud.</p>
+    </figure>
+
+    <h2 id="sept">Les sept parcelles de 2026</h2>
+    <p>Le 17&nbsp;mars 2026, les sept parcelles partent ensemble pour <strong>345&nbsp;000&nbsp;euros</strong>. L’acquéreur n’est pas nommé. Leur contenance publiée somme à <strong>2&nbsp;685&nbsp;m²</strong>. Le bloc d’un seul tenant, sans le jardin détaché, fait 1&nbsp;915&nbsp;m². <span class="tag tag-f">[F]</span> <a href="https://app.dvf.etalab.gouv.fr/api/mutations3/86183/000AB">Demandes de valeurs foncières, section&nbsp;AB</a>.</p>
+    <div class="table-wrap">
     <table>
-      <thead><tr><th>Parcelle</th><th>Contenance</th><th>Ce qu’on en sait</th></tr></thead>
+      <thead><tr><th>Parcelle</th><th>Contenance</th><th>Dans la maison</th></tr></thead>
       <tbody>
-        <tr><td>AB 236</td><td>216 m²</td><td>Les demandes de valeurs foncières y attachent la maison de 182 m², la maison de 28 m² et la dépendance. Ancienne part d’AB 86. <span class="tag tag-f">[F]</span></td></tr>
-        <tr><td>AB 237</td><td>162 m²</td><td>Le corps de la villa, au n°&nbsp;13. Le fisc la publie comme un sol nu, parce que les locaux sont restés sur l’invariant d’AB&nbsp;86, devenu 236. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span></td></tr>
-        <tr><td>AB 87</td><td>1 095 m²</td><td>Le grand jardin, déjà dans la fiche d’Armand en 1959, avec AB 86. <span class="tag tag-f">[F]</span></td></tr>
-        <tr><td>AB 88</td><td>230 m²</td><td>Acheté aux Cron le 25 août 1988. Environ entièrement en espace jardiné protégé. <span class="tag tag-f">[F]</span></td></tr>
-        <tr><td>AB 89</td><td>106 m²</td><td>Acheté aux Garcia le 16 juin 1988, avec AB 90. <span class="tag tag-f">[F]</span></td></tr>
-        <tr><td>AB 90</td><td>106 m²</td><td>Même vente. <span class="tag tag-f">[F]</span></td></tr>
-        <tr><td>AB 73</td><td>770 m²</td><td>Le jardin des Chennevières, « sept ares soixante dix centiares » dans l’acte du 13 décembre 1958. Détaché, plus au sud. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;237</td><td>162&nbsp;m²</td><td>Le corps de la villa, au n°&nbsp;13. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;236</td><td>216&nbsp;m²</td><td>Annexes. Le fisc y laisse les locaux de l’ancienne AB&nbsp;86. <span class="tag tag-f">[F]</span> <span class="tag tag-s">[S]</span></td></tr>
+        <tr><td>AB&nbsp;87</td><td>1&nbsp;095&nbsp;m²</td><td>Le grand jardin, le portail, le cèdre. Déjà dans la fiche d’Armand, avec AB&nbsp;86. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;88</td><td>230&nbsp;m²</td><td>Jardin acheté aux consorts Cron le 25&nbsp;août 1988, 8&nbsp;000&nbsp;francs. Eux-mêmes le tenaient de Gouron depuis 1939. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;89</td><td>106&nbsp;m²</td><td>Acheté aux consorts Garcia le 16&nbsp;juin 1988, avec AB&nbsp;90, 20&nbsp;000&nbsp;francs. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;90</td><td>106&nbsp;m²</td><td>Même vente. <span class="tag tag-f">[F]</span></td></tr>
+        <tr><td>AB&nbsp;73</td><td>770&nbsp;m²</td><td>Le jardin des Chennevières, «&nbsp;sept ares soixante-dix centiares&nbsp;», vendu le 13&nbsp;décembre 1958 par les héritières Aubron à Armand Audy, 100&nbsp;000&nbsp;francs. Détaché, plus au sud. <span class="tag tag-f">[F]</span></td></tr>
       </tbody>
     </table>
+    </div>
+    <p>En 1951 la maison confronte au nord «&nbsp;la grande rue&nbsp;», au midi «&nbsp;la ruelle et Doury&nbsp;», au levant Ras et Aubron, au couchant Rocher, Doury et Cron. Trois puits sont communs, avec Rocher, avec Mme&nbsp;Aubron, avec Ras. Le mur du côté d’Aubron est mitoyen. <span class="tag tag-f">[F]</span> Les Audy achètent ensuite le jardin de ceux qui partageaient un puits, les Aubron, puis celui des Cron. Le fonds s’arrondit par les voisins immédiats. La grande rue du cadastre est la rue Pierre-d’Argenson&nbsp;; la ruelle mène aux Chennevières, où se trouve AB&nbsp;73. <span class="tag tag-s">[S]</span> Ce que ces jardins permettent, et ce qu’ils protègent, est dans <a href="urbanisme.html">Urbanisme</a>.</p>
 
-    <h2 id="voisins">Les voisins, les puits, la rue</h2>
-    <p>En 1951, la maison confronte au nord « la grande rue », au midi « la ruelle et Doury », au levant Ras et Aubron, au couchant Rocher, Doury et Cron. Trois puits sont communs : un avec Rocher, un avec Mme Aubron, un avec Ras. Le mur du côté d’Aubron est mitoyen. <span class="tag tag-f">[F]</span> Le plan d’aujourd’hui s’accorde avec ces confronts : une façade sur la rue, des jardins en profondeur vers la ruelle des Chennevières, où se trouve AB 73. Identifier « la grande rue » avec la rue Pierre-d’Argenson est cette lecture du plan, pas une phrase qui emploierait les deux noms. <span class="tag tag-s">[S]</span></p>
-    <p>Les Audy ont ensuite acheté le jardin de ceux qui partageaient un puits, les Aubron, puis celui des Cron. C’est un arrondissement par les voisins immédiats, pas un hasard de parcelles. <span class="tag tag-s">[S]</span> Rocher, Ras, Doury, Pineteau et Couet sont nommés sans qu’une vente à la famille soit connue. Ils sont à chercher dans les matrices. <span class="tag tag-av">[ÀV]</span></p>
-    <p>Ce que ces jardins changent pour un projet — lesquels sont protégés, lesquels peuvent recevoir une construction — est dans <a href="urbanisme.html">Urbanisme</a>, ouvert par cette histoire.</p>
+    <section class="en-marge" id="en-marge">
+      <h2>En marge</h2>
+      <p><strong>A&nbsp;285</strong>, tout contre, est une autre maison. En 1831 elle appartient à la veuve de Louis Bodin. À la matrice bâtie elle est celle d’Alexandre-Benjamin Bachellier, le serrurier, case&nbsp;21&nbsp;: 45&nbsp;francs, une à trois ouvertures, portée à la case 383 en 1900. Aucun n°&nbsp;286 n’est à son compte. <span class="tag tag-f">[F]</span> <a href="https://archives-deux-sevres-vienne.fr/ark:/28387/vta568019368cf53dfd/daogrp/0/26">Vue&nbsp;26</a>.</p>
+      <p><strong>AB&nbsp;143</strong>, 366&nbsp;m², est le n°&nbsp;15&nbsp;: la maison blanche à volets rouges, avec sa piscine, d’un autre propriétaire. Elle touche AB&nbsp;237. Elle n’est dans aucun acte de la chaîne, ni dans la vente de 2026. <span class="tag tag-f">[F]</span></p>
+      <p>Le 17&nbsp;février 1905, <em>L’Écho de Châtellerault</em> annonce une autre «&nbsp;belle villa située aux Ormes&nbsp;», salon, salle à manger, quatre pièces à l’étage, jardin anglais, adjudication le 26&nbsp;février chez Me&nbsp;Couty, à s’adresser à M.&nbsp;Juillard, professeur retraité. <span class="tag tag-f">[F]</span> <a href="https://gallica.bnf.fr/ark:/12148/bd6t51480261q">L’Écho</a>. À cette date la villa du 286 est à Lagrange, qui la tient depuis 1903 et meurt aux Ormes le 10&nbsp;septembre 1919. Les Ormes ont donc deux villas au début du siècle. La nôtre est celle du 13. <span class="tag tag-s">[S]</span></p>
+    </section>
   </main>
   <aside class="explore" aria-label="Sommaire">
     <nav class="toc" aria-label="Sommaire">
       <details class="toc-box">
         <summary>Sommaire</summary>
         <div class="toc-links">
-          <a href="#arbre-lots">Arbre lots / cases / numéros</a>
-          <a href="#ou">Où est la maison</a>
-          <a href="#a286">A 286 et A 285</a>
-          <a href="#concordance">De 1831 à aujourd'hui</a>
-          <a href="#timeline">Cadastres empilés</a>
-          <a href="#surfaces">Les sept parcelles</a>
-          <a href="#voisins">Les voisins et les puits</a>
-          <a class="toc-child" href="histoire.html#deux-lots">Les deux lots</a>
-          <a class="toc-child" href="proprietaires.html#arbre">Arbre des mains</a>
-          <a class="toc-child" href="histoire.html#la-maison">Le trou d’avant 1903</a>
-          <a class="toc-child" href="urbanisme.html">Ce que le plan protège</a>
-          <a class="toc-child" href="pieces.html#anf">Les fiches</a>
+          <a href="#a286">A 286, la maison</a>
+          <a href="#chaine">Sept parcelles</a>
+          <a href="#ab237">AB 237</a>
+          <a href="#sept">La vente de 2026</a>
+          <a href="#en-marge">En marge</a>
+          <a class="toc-child" href="proprietaires.html">Les propriétaires</a>
+          <a class="toc-child" href="urbanisme.html">L’urbanisme</a>
+          <a class="toc-child" href="archives.html#matrice">Les matrices</a>
         </div>
       </details>
     </nav>
   </aside>
 </div>
 <footer class="site-foot">
-  <p>Réécrit le 10 décembre 2026. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
+  <p>La parcelle de la villa. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire ou lecture qui tient · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> pièce encore fermée. Le registre des sources est dans <a href="archives.html">Archives</a>.</p>
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="assets/site.js"></script>
-<script src="assets/cadastre-timeline.js"></script>
 </body>
 </html>

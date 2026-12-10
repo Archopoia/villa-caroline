@@ -1,0 +1,52 @@
+/* Parcelles — schéma du fonds et notes de marge */
+.plot {
+  margin: 1.2rem 0 1.4rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.plot-street {
+  background: #e4ddd0;
+  color: var(--muted);
+  text-align: center;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .72rem;
+  font-weight: 700;
+  padding: .45rem .6rem;
+}
+.plot-row {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1.35fr;
+  gap: .35rem;
+  margin-top: .35rem;
+}
+.plot-cell {
+  min-height: 5.2rem;
+  padding: .7rem .75rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  line-height: 1.25;
+}
+.plot-cell strong { display: block; font-size: .95rem; }
+.plot-cell span { display: block; margin-top: .25rem; color: var(--muted); font-size: .82rem; }
+.plot-cell.home {
+  background: #e7efe8;
+  border-color: #2f4a3c;
+}
+.plot-cell.garden { background: #f3f6ef; }
+.plot-cell.mute { background: #f6f4f0; color: var(--muted); }
+.plot-note {
+  margin: .55rem 0 0;
+  font-size: .88rem;
+  color: var(--muted);
+}
+.en-marge {
+  margin: 2rem 0 1rem;
+  padding: .2rem 0 .2rem 1rem;
+  border-left: 3px solid #c4b49a;
+}
+.en-marge h2 { font-size: 1.25rem; }
+.en-marge p { font-size: .98rem; }
+
+@media (max-width: 640px) {
+  .plot-row { grid-template-columns: 1fr; }
+}

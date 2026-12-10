@@ -1,0 +1,25 @@
+.en-marge {
+  margin: 2rem 0 1rem;
+  padding: .2rem 0 .2rem 1rem;
+  border-left: 3px solid #c4b49a;
+}
+.en-marge h2 { font-size: 1.25rem; }
+.en-marge p { font-size: .98rem; }
+.risk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: .7rem;
+  margin: 1rem 0 1.3rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.risk-grid article {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .8rem .9rem .7rem;
+}
+.risk-grid h3 {
+  margin: 0 0 .35rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: .95rem;
+}
+.risk-grid p { margin: 0 0 .45rem; font-size: .92rem; }

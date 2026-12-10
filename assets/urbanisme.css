@@ -1,0 +1,33 @@
+.en-marge {
+  margin: 2rem 0 1rem;
+  padding: .2rem 0 .2rem 1rem;
+  border-left: 3px solid #c4b49a;
+}
+.en-marge h2 { font-size: 1.25rem; }
+.en-marge p { font-size: .98rem; }
+.rule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: .7rem;
+  margin: 1rem 0 1.3rem;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.rule-grid div {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .75rem .85rem;
+}
+.rule-grid b {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.rule-grid span {
+  display: block;
+  margin-top: .25rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  color: var(--ink);
+}

@@ -1,0 +1,37 @@
+.en-marge {
+  margin: 2rem 0 1rem;
+  padding: .2rem 0 .2rem 1rem;
+  border-left: 3px solid #c4b49a;
+}
+.en-marge h2 { font-size: 1.25rem; }
+.en-marge p { font-size: .98rem; }
+.steps {
+  list-style: none;
+  margin: 1rem 0 1.3rem;
+  padding: 0;
+  counter-reset: step;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.steps li {
+  counter-increment: step;
+  position: relative;
+  margin: 0 0 .55rem;
+  padding: .55rem .7rem .55rem 2.6rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: .65rem;
+  top: .55rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 700;
+  line-height: 1.4rem;
+  text-align: center;
+}

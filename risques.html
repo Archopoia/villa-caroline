@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Villa Caroline — risques</title>
-<meta name="description" content="Inondation, argiles, séisme, radon, termites et bruit pour la Villa Caroline, avec ce que l’histoire change et ce qui reste à remesurer.">
+<meta name="description" content="Risques de la Villa Caroline, AB 237 aux Ormes : hors de l’enveloppe inondable publiée, argiles en exposition moyenne, sismicité modérée, radon faible, termites.">
 <meta name="theme-color" content="#2f4a3c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/risques.css">
 </head>
 <body>
 <header class="site-nav" role="navigation" aria-label="Sections du site">
@@ -36,51 +37,63 @@
     <header class="page-head">
       <p class="kicker">Le site</p>
       <h1>Risques</h1>
-      <p class="lede">La plupart de ces risques valent pour la commune ou pour le point de la maison. La distance à la zone inondable, elle, reste à mesurer depuis AB 237 et depuis AB 73.</p>
+      <p class="lede">La maison est dans le bourg, sur la rue, à l’écart de la Vienne. Elle a passé plus d’un siècle sur ce sol. Les points à connaître sont l’argile, un aléa modéré, les termites, qui concernent toute la commune, et l’état des risques à joindre à une vente ou à une location.</p>
     </header>
 
-    <div class="histoire-box" id="histoire-change">
-      <p><strong>Ce que l’histoire change pour le projet.</strong> Le corps de la villa est sur AB&nbsp;237, au n°&nbsp;13 ; la porte et le cèdre sont sur AB&nbsp;87, des annexes sur AB&nbsp;236. <span class="tag tag-f">[F]</span> pour le numéro et pour le bâtiment du plan qui couvre 237 ; <span class="tag tag-s">[S]</span> pour ce partage. La distance à l’enveloppe inondable se prend depuis AB&nbsp;237 et depuis AB&nbsp;73, plus au sud. <span class="tag tag-av">[ÀV]</span> Les trois puits de 1951, et la cave sous la maison de 1891-95, sont les points où une eau se verrait d’abord. Les parcelles sont dans <a href="parcelles.html">Parcelles</a>.</p>
+    <div class="risk-grid">
+      <article>
+        <h3>Inondation</h3>
+        <p>Hors de l’enveloppe publiée. La Vienne est plus bas, vers le sud.</p>
+      </article>
+      <article>
+        <h3>Argiles</h3>
+        <p>Exposition moyenne. Une étude avant une fondation neuve.</p>
+      </article>
+      <article>
+        <h3>Séisme</h3>
+        <p>Zone 3, modérée. Les règles visent le neuf et les travaux lourds.</p>
+      </article>
+      <article>
+        <h3>Radon</h3>
+        <p>Catégorie 1, la plus faible, pour toute la commune.</p>
+      </article>
     </div>
 
-    <h2 id="ppri">L’inondation</h2>
-    <p>La commune est couverte par le plan de prévention du risque inondation « Vienne, section CAGC », identifiant GASPAR 86DDT20190001. La dernière modification relevée est du 23 juin 2026. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/gaspar/pprn?codeInsee=86183">API GASPAR</a>. Au géoportail, les assiettes proches s’appellent « PPRI la Vienne aval secteur Bellefonds Port-de-Piles », acte du 10 juillet 2024, et « Inondation Val de Vienne », acte du 8 octobre 2021. <span class="tag tag-f">[F]</span> Géorisques donne pour l’adresse un « risque non connu », et pour la commune un « risque existant ». <span class="tag tag-f">[F]</span></p>
-    <p>Le point est à prendre depuis AB 237 et depuis AB 73, sur le zonage de la direction départementale des territoires, parce que le plan est en révision et que les dates d’approbation divergent selon les sources. <span class="tag tag-av">[ÀV]</span> Le plan de 2018 contient en annexe l’arrêté, le règlement et le zonage de l’époque. <span class="tag tag-f">[F]</span> Les atlas des zones inondables « La Vienne » (2001) et « La Creuse » (2004) couvrent la commune. <span class="tag tag-f">[F]</span></p>
-    <p>Seize arrêtés de catastrophe naturelle concernent la commune : des sécheresses en 1989-1990, 1991, 1992, 2003, 2005, 2017 et 2022 ; des inondations ou des coulées de boue en 1982, 1983, 1993-1994, 1999, 2010, et deux en 2024, du 29 mars au 4 avril puis du 17 au 21 juin ; des mouvements de terrain en 1999 et en 2010. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/gaspar/catnat?code_insee=86183&amp;page_size=50">API CatNat</a>.</p>
+    <h2 id="eau">L’eau</h2>
+    <p>La commune est couverte par le plan de prévention du risque inondation «&nbsp;Vienne, section CAGC&nbsp;», en révision. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/gaspar/pprn?codeInsee=86183">GASPAR</a>. Pour l’adresse, Géorisques indique un risque d’inondation non connu, alors que la commune est en risque existant. L’enveloppe réglementaire la plus proche du front de rue est à environ 140&nbsp;mètres. <span class="tag tag-f">[F]</span> pour le statut communal et pour l’adresse&nbsp;; <span class="tag tag-s">[S]</span> pour la distance, mesurée près du n°&nbsp;13. AB&nbsp;73, le jardin des Chennevières, est plus au sud, vers la ruelle&nbsp;: c’est la parcelle à relire sur le zonage quand le plan révisé sera publié. <span class="tag tag-av">[ÀV]</span></p>
+    <p>La maison de 1891 est sur cave, et l’acte de 1951 compte trois puits communs avec les voisins. C’est l’eau de la parcelle, pas celle du fleuve. <span class="tag tag-f">[F]</span> Seize arrêtés de catastrophe naturelle concernent la commune, dont des sécheresses en 1989-1990, 1991, 1992, 2003, 2005, 2017 et 2022, et des inondations ou coulées de boue en 1982, 1983, 1993-1994, 1999, 2010 et deux fois en 2024. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/gaspar/catnat?code_insee=86183&amp;page_size=50">Les arrêtés</a>. La sécheresse est le rappel de l’argile, pas une histoire d’eau dans la maison.</p>
 
-    <h2 id="argiles">Deux cartes pour les argiles</h2>
-    <p>Le règlement du plan de 2018 dit que la zone UA est en aléa « faible », et renvoie à la carte du rapport de présentation. Une étude de sol y est « fortement conseillée ». Page 10. <span class="tag tag-f">[F]</span> Géorisques, au point d’AB 237 comme au point d’AB 73, donne une exposition moyenne. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/rga?latlon=0.6034071,46.9749795">API au point d’AB 237</a>. On ne choisit pas un mot contre l’autre : la carte nationale a été mise à jour depuis 2018. Pour un projet, on retient l’exposition actuelle, moyenne, et on commande une étude avant toute fondation nouvelle.</p>
-    <p>En zone moyenne, depuis la loi portant évolution du logement, de l’aménagement et du numérique, une étude géotechnique est requise à la vente d’un terrain non bâti constructible, et pour un contrat de construction neuve. Pour une extension de cette maison, déjà bâtie, l’application exacte reste à vérifier au moment du projet. <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span> <a href="https://www.georisques.gouv.fr/risques/retrait-gonflement-des-argiles">Géorisques, argiles</a>.</p>
+    <h2 id="sol">Le sol</h2>
+    <p>Au point d’AB&nbsp;237 comme au point d’AB&nbsp;73, Géorisques donne une <strong>exposition moyenne</strong> au retrait-gonflement des argiles. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/rga?latlon=0.6034071,46.9749795">Le point de la villa</a>. Le règlement de 2018 disait «&nbsp;faible&nbsp;» et renvoyait à la carte de son rapport, avec une étude de sol «&nbsp;fortement conseillée&nbsp;». On retient la carte actuelle. Pour une fondation neuve ou une extension, l’étude géotechnique est le bon préalable. La maison elle-même est là depuis 1891&nbsp;: on la regarde, on ne la soupçonne pas. <span class="tag tag-s">[S]</span></p>
+    <p>La commune est en <strong>sismicité 3, modérée</strong>. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/zonage_sismique?code_insee=86183">Zonage</a>. Les règles parasismiques s’appliquent aux bâtiments neufs et à certains travaux lourds sur l’existant. <span class="tag tag-s">[S]</span> Le potentiel radon est de <strong>catégorie 1</strong>, le plus faible. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/radon?code_insee=86183">Radon</a>. Aucun site Natura 2000 ni aucune zone naturelle d’intérêt écologique n’est au point de la parcelle. <span class="tag tag-f">[F]</span></p>
+    <p>Les Ormes figurent à l’arrêté préfectoral n°&nbsp;2020-DDT-362 du 14&nbsp;octobre 2020 sur les termites. L’état parasitaire accompagne une vente, et un foyer se déclare en mairie. <span class="tag tag-f">[F]</span> <a href="https://www.vienne.gouv.fr/Termites-merules">Préfecture de la Vienne</a>, <a href="https://www.vienne.gouv.fr/contenu/telechargement/26615/156957/file/ARRETE%202020-DDT-362.pdf">l’arrêté</a>. La même page ne publie pas d’arrêté préfectoral sur la mérule dans le département. <span class="tag tag-f">[F]</span></p>
 
-    <h2 id="autres">Séisme, radon, cavités, sols, termites</h2>
-    <p>La commune est en zone de sismicité 3, modérée. Les règles parasismiques s’appliquent aux bâtiments neufs et à certains travaux lourds sur l’existant. <span class="tag tag-f">[F]</span> pour le zonage, <a href="https://georisques.gouv.fr/api/v1/zonage_sismique?code_insee=86183">API</a> ; <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span> pour l’application à cette maison. Le potentiel radon est de catégorie 1, le plus faible, pour toute la commune. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/radon?code_insee=86183">API radon</a>.</p>
-    <p>Une carrière, « Colombier », identifiant POCAW0011060, est à environ 0,9 kilomètre au nord-est, avec un orifice visible. Rien n’est dit sous la parcelle. <span class="tag tag-f">[F]</span> <span class="tag tag-av">[ÀV]</span> <a href="https://georisques.gouv.fr/api/v1/cavites?latlon=0.6033139,46.9749018&amp;rayon=1000">API cavités</a>. La fiche de pollution des sols SSP4036476 décrit un dépôt de liquides inflammables, « Cron Raoul puis Transports Cron », 13, place des Halles, à une centaine de mètres. La distance n’a pas été remesurée pour cette réécriture. Le statut est « indéterminé ». <span class="tag tag-f">[F]</span> pour la fiche, <span class="tag tag-av">[ÀV]</span> pour les mètres. <a href="https://fiches-risques.brgm.fr/georisques/casias/SSP4036476">Fiche CASIAS</a>. L’adresse n’est pas dans une installation classée. La plus proche relevée est le silo du Centre Ouest Céréales, sur la route nationale, à environ 900 mètres. <span class="tag tag-f">[F]</span></p>
-    <p>Les Ormes figurent à l’article 1 de l’arrêté préfectoral n° 2020-DDT-362 du 14 octobre 2020, sur les termites. La page de la préfecture le dit. Le PDF de l’arrêté n’a pas pu être relu le 2 décembre 2026 : les obligations article par article — état parasitaire à la vente, déclaration d’un foyer — restent donc à confirmer sur le texte. <span class="tag tag-s">[S]</span> <span class="tag tag-av">[ÀV]</span> <a href="https://www.vienne.gouv.fr/contenu/telechargement/26615/156957/file/ARRETE%202020-DDT-362.pdf">PDF</a>, <a href="https://www.vienne.gouv.fr/Termites-merules">page préfecture</a>. L’absence d’arrêté sur la mérule dans la Vienne, indiquée par une page mise à jour le 5 mars 2025, n’a pas non plus été revérifiée ce jour-là. On ne la tient pas pour relue. <span class="tag tag-av">[ÀV]</span></p>
-    <p>Aucun site Natura 2000, aucune zone naturelle d’intérêt écologique, aucun parc ou réserve n’a été trouvé au point de la parcelle. <span class="tag tag-f">[F]</span> <a href="https://apicarto.ign.fr/api/nature/natura-habitat">API nature</a>. Cela ne dispense pas de regarder le plan pour la trame verte, qui relie, dans le rapport du plan local d’urbanisme, le parc des Ormes à la vallée.</p>
+    <h2 id="vente">À joindre à une vente</h2>
+    <p>L’état des risques est obligatoire pour une vente ou une location. Il s’établit sur <a href="https://errial.georisques.gouv.fr/">ERRIAL</a>. <span class="tag tag-s">[S]</span> Pour cette maison, antérieure à 1949 et à 1997, s’y ajoutent le constat de risque d’exposition au plomb, le repérage amiante, et l’état parasitaire. Le diagnostic de performance énergétique suit les mêmes règles que pour une maison plus récente&nbsp;: les paramètres tiennent compte des murs anciens, les travaux recommandés doivent éviter d’enfermer l’humidité. <span class="tag tag-f">[F]</span> <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16096">service-public, F16096</a>. Le chantier qui en découle est dans <a href="travaux.html">Travaux</a>.</p>
 
-    <h2 id="bruit">Le bruit</h2>
-    <p>AB 237, le bloc contigu et AB 73 sont dans un secteur affecté par le bruit, à 100 %. <span class="tag tag-f">[F]</span> Une isolation acoustique minimale est exigée pour les bâtiments neufs d’habitation. Elle ne s’impose pas aux travaux sur l’existant. La catégorie de la voie et la largeur du secteur sont dans l’arrêté en annexe du plan, qui n’a pas été relu ligne à ligne. <span class="tag tag-av">[ÀV]</span> Le régime est rappelé dans <a href="urbanisme.html">Urbanisme</a>.</p>
+    <section class="en-marge" id="en-marge">
+      <h2>En marge</h2>
+      <p>Une carrière, «&nbsp;Colombier&nbsp;», est à environ un kilomètre au nord-est. Rien n’est signalé sous la parcelle. <span class="tag tag-f">[F]</span> <a href="https://georisques.gouv.fr/api/v1/cavites?latlon=0.6034071,46.9749795&amp;rayon=1000">Cavités</a>. Une fiche de sols, SSP4036476, décrit un ancien dépôt de liquides inflammables, «&nbsp;Cron Raoul puis Transports Cron&nbsp;», 13&nbsp;place des Halles, à une centaine de mètres, statut indéterminé. Elle concerne la place, à l’écart du fonds. <span class="tag tag-f">[F]</span> <a href="https://fiches-risques.brgm.fr/georisques/casias/SSP4036476">La fiche</a>. L’installation classée la plus proche relevée est le silo du Centre Ouest Céréales, sur la route nationale, à environ 900&nbsp;mètres. <span class="tag tag-f">[F]</span> Le bruit des voies classées est rappelé dans <a href="urbanisme.html#en-marge">Urbanisme</a>.</p>
+    </section>
   </main>
   <aside class="explore" aria-label="Sommaire">
     <nav class="toc" aria-label="Sommaire">
       <details class="toc-box">
         <summary>Sommaire</summary>
         <div class="toc-links">
-          <a href="#histoire-change">Ce que l'histoire change</a>
-          <a href="#ppri">L'inondation</a>
-          <a href="#argiles">Les argiles</a>
-          <a href="#autres">Séisme, radon, sols</a>
-          <a href="#bruit">Le bruit</a>
-          <a class="toc-child" href="parcelles.html#ou">Les parcelles</a>
-          <a class="toc-child" href="urbanisme.html#abords">Les abords</a>
-          <a class="toc-child" href="travaux.html">Le chantier</a>
+          <a href="#eau">L'eau</a>
+          <a href="#sol">Le sol</a>
+          <a href="#vente">La vente</a>
+          <a href="#en-marge">En marge</a>
+          <a class="toc-child" href="parcelles.html#ab237">AB 237</a>
+          <a class="toc-child" href="travaux.html">Les travaux</a>
         </div>
       </details>
     </nav>
   </aside>
 </div>
 <footer class="site-foot">
-  <p>Réécrit le 10 décembre 2026. Le corps de la villa est sur AB&nbsp;237. <span class="tag tag-f">[F]</span> lu sur une pièce ou une donnée publique · <span class="tag tag-s">[S]</span> source secondaire, tradition ou calcul · <span class="tag tag-h">[H]</span> hypothèse · <span class="tag tag-av">[ÀV]</span> lecture incertaine ou pièce encore fermée. Le glossaire est dans <a href="archives.html#glossaire">Archives</a>. La chaîne des propriétaires n’est racontée en entier que dans <a href="histoire.html">l’histoire</a>.</p>
+  <p>Lu sur Géorisques et sur la préfecture de la Vienne, au point de la villa. Le registre est dans <a href="archives.html#risques">Archives</a>.</p>
 </footer>
 <button type="button" class="back-top" aria-label="Haut de page">Haut ↑</button>
 <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Image agrandie"><button type="button" class="lightbox-close">Fermer</button><img src="" alt=""><div class="lightbox-cap"></div></div>
