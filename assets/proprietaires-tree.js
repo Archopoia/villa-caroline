@@ -19,7 +19,9 @@
     { id: "territoriale", label: "69e territorial", sub: "1877 · 1878", cluster: "lieu", x: 392, y: 26, href: "#rodolphe-bachellier", blurb: "Sous-lieutenant, puis révoqué au printemps 1878 avec les officiers républicains de Châtellerault." },
     { id: "confiserie", label: "Confiserie Salis", sub: "rue du Cheval-Blanc", cluster: "lieu", x: 584, y: 26, href: "salis.html", blurb: "Louis Salis, confiseur et limonadier, tient boutique rue du Cheval-Blanc." },
     { id: "boucher", label: "Bachelier-Rouet", sub: "boucher, voisin", cluster: "lieu", x: 776, y: 26, href: "#rodolphe-bachellier", blurb: "En 1886 la boucherie Bachelier-Rouet s’installe entre la charcuterie Frappier et la confiserie Salis." },
-    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le lien avec la villa est celui du goût, et du pays." },
+    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html#deux", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le lien avec la villa est celui du goût, et du pays." },
+    { id: "roulleau", label: "Jules Roulleau", sub: "statuaire, 1891", cluster: "art", x: 392, y: 566, href: "salis.html#roulleau", blurb: "L’ami qui déclare la mort de Marie-Louise le 30 juillet 1891 : statuaire, chevalier, 1, rue Rennequin. Il sculpte avec Deglane." },
+    { id: "deglane", label: "Henri Deglane", sub: "villa, 1890", cluster: "art", x: 584, y: 566, href: "architecture.html#deglane", blurb: "AGORHA lui donne une villa aux Ormes en 1890. Flohic donne celle-ci, en 1891, pour Rodolphe Bachellier." },
     { id: "etienne", label: "Étienne-Marcel", sub: "n° 33, en 1885", cluster: "paris", x: 8, y: 206, href: "#rodolphe-bachellier", blurb: "Le jour du mariage, Rodolphe est négociant, 33, rue Étienne-Marcel." },
     { id: "qsept", label: "Quatre-Septembre", sub: "n° 17, en 1885", cluster: "paris", x: 200, y: 206, href: "#marie-louise-pouyanne", blurb: "Marie-Louise est négociante, 17, rue du Quatre-Septembre, quand elle épouse Rodolphe." },
     { id: "paix", label: "Rue de la Paix", sub: "n° 4, les modes", cluster: "paris", x: 392, y: 206, href: "#marie-louise-pouyanne", blurb: "« Pouyanne (Mme), modes », au n° 4, à deux portes de Worth. Elle y meurt. Il y meurt cinq ans plus tard." },
@@ -113,6 +115,12 @@
     { a: "leniaud", b: "jm", kind: "cercle", label: "Trois générations", source: "Louis est le père de Jacques Louis Leniaud, médecin de la marine (1925-2013), et le grand-père de Jean-Michel Leniaud, directeur de l’École des chartes (2011-2016). [S]" },
     { a: "audy", b: "raymond", kind: "cercle", label: "Parents et fils", source: "Armand Audy, né à Puyguilhem le 5 août 1901, et Yvette Hélène Janny Lepage, née à Blois le 23 août 1907, mariés à Malakoff le 7 juin 1930. Raymond est leur fils. [F]" },
     { a: "tang", b: "caroline", kind: "cercle", label: "Jusqu’en 1991", source: "Philippe Koutouzis nomme « Raymond, Caroline, Janine Waldé (la sœur de Caroline) et Fabrice Audy ». La famille le soigne jusqu’au 9 septembre 1991. [S]" },
+    { a: "ml", b: "roulleau", kind: "art", label: "L’ami, 1891", source: "Acte 626, 30 juillet 1891 : Jules Roulleau, 35 ans, statuaire, chevalier de la Légion d’honneur, 1, rue Rennequin, ami, déclare la mort de Marie-Louise avec Georges Lagrange. [F]" },
+    { a: "rodolphe", b: "roulleau", kind: "art", label: "Le couple", source: "Le même acte dit Marie-Louise mariée à Rodolphe Bachellier, négociant, 44 ans. L’ami du couple est le sculpteur. [F]" },
+    { a: "lagrange", b: "roulleau", kind: "art", label: "Les deux déclarants", source: "Lagrange, cousin de la défunte, et Roulleau, ami, signent ensemble l’acte 626. [F]" },
+    { a: "roulleau", b: "deglane", kind: "art", label: "Le tandem", source: "Nolay, 1882, Carnot (IA00061365) ; Melle, 1889, Bujault (IA00076268) ; Chinon, 1893, Jeanne d’Arc (PA37000049). Statue de Roulleau, architecture de Deglane. [F]" },
+    { a: "deglane", b: "rodolphe", kind: "art", label: "La villa, 1890", source: "AGORHA : « des constructions particulières dont une villa aux Ormes (Vienne) en 1890 ». Flohic, 2002 : la Villa Caroline, pour Rodolphe Bachellier. Le passage par Roulleau est l’hypothèse forte. [S] [H]" },
+    { a: "deglane", b: "mono", kind: "art", label: "La façade", source: "Pierre et brique, le grand B, les vitraux. On peut se demander si Roulleau a donné un médaillon ou le monogramme. À voir sur place, et dans le dossier d’Orsay. [H]" },
   ];
 
   var byId = {};
