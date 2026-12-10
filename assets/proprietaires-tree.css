@@ -199,15 +199,15 @@
 .rel-sizer { position: relative; overflow: hidden; }
 .rel-zoom {
   position: relative;
-  width: 980px;
-  height: 920px;
+  width: 1160px;
+  height: 1080px;
   transform-origin: 0 0;
 }
 .rel-svg {
   position: absolute;
   inset: 0;
-  width: 980px;
-  height: 920px;
+  width: 1160px;
+  height: 1080px;
   overflow: visible;
 }
 .rel-edge {

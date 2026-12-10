@@ -2,8 +2,8 @@
 (function () {
   var NW = 172;
   var NH = 62;
-  var W = 980;
-  var H = 920;
+  var W = 1160;
+  var H = 1080;
 
   var CLUSTER = {
     famille: "La famille",
@@ -42,7 +42,7 @@
     { id: "pauline", label: "Pauline Robin", sub: "morte en 1870", cluster: "famille", x: 200, y: 486, href: "#rodolphe-bachellier", blurb: "Pauline Adrienne Robin, épouse du serrurier. Rodolphe déclare sa mort le 3 avril 1870." },
     { id: "rodolphe", label: "Rodolphe Bachellier", sub: "1847 · 1896", cluster: "famille", x: 392, y: 486, href: "#rodolphe-bachellier", blurb: "Le fils du serrurier. Il achète le n° A 286 en 1885 et le bâtit pour Marie-Louise." },
     { id: "ml", label: "Marie-Louise Pouyanne", sub: "1852 · 1891", cluster: "famille", x: 584, y: 486, href: "#marie-louise-pouyanne", blurb: "Modiste de la rue de la Paix. La villa porte son prénom. Elle meurt le 29 juillet 1891, à l’achèvement." },
-    { id: "louis", label: "Louis Pouyanne", sub: "le fils, 1900", cluster: "famille", x: 776, y: 486, href: "#louis-pouyanne", blurb: "Fils de Marie-Louise, né en 1876. En 1900 la villa est à lui. En 1903 il la vend à son cousin Lagrange." },
+    { id: "louis", label: "Louis Pouyanne", sub: "le fils, 1900", cluster: "famille", x: 776, y: 486, href: "#louis-pouyanne", blurb: "Né le 7 octobre 1876, père non dénommé. Aucun père ne le reconnaît. En 1900 la villa et la maison de Benjamin sont à lui." },
     { id: "lagrange", label: "Georges Lagrange", sub: "cousin, 1903", cluster: "famille", x: 8, y: 566, href: "#georges-lagrange", blurb: "Cousin de Marie-Louise. Il déclare sa mort, puis celle de Rodolphe, et garde la maison dans la famille de 1903 à 1919." },
     { id: "milord", label: "Juliette Milord", sub: "épouse, 1888", cluster: "famille", x: 200, y: 566, href: "#juliette-milord", blurb: "Juliette Aline Léa Milord, née à Angles-sur-l’Anglin le 29 décembre 1864, fille de Léa Robin. Veuve, elle vend en 1920 avec leur fille." },
     { id: "lea", label: "Léa Robin", sub: "mère de Juliette", cluster: "famille", x: 776, y: 566, href: "#juliette-milord", blurb: "Née en 1835. Mère de Juliette Milord. Le nom de Robin est celui de Pauline, mère de Rodolphe : le cousinage que les actes nomment déjà." },
@@ -58,6 +58,21 @@
     { id: "tang", label: "T’ang Haywen", sub: "1927 · 1991", cluster: "cercle", x: 776, y: 748, href: "#raymond-audy", blurb: "Peintre. L’ami le plus proche de Raymond. La famille Audy-Waldé le soigne jusqu’à sa mort, le 9 septembre 1991." },
     { id: "fabrice", label: "Fabrice Audy", sub: "le nom, 2020", cluster: "cercle", x: 8, y: 828, href: "#fabrice-audy", blurb: "Il raconte en 2020 une maison dans la famille depuis soixante-dix ans, baptisée pour sa mère, et qui s’appelait Villa Marie-Louise." },
     { id: "vente", label: "Vente de 2026", sub: "17 mars · 345 000 €", cluster: "cercle", x: 200, y: 828, href: "#vente-2026", blurb: "Sept parcelles, 345 000 €. La maison quitte les Audy. L’acquéreur n’est pas nommé au fichier public." },
+    { id: "cuverville", label: "Louise A. Cuverville", sub: "épouse, 1903", cluster: "famille", x: 968, y: 486, href: "#louis-pouyanne", blurb: "Louise Alice Cuverville. Louis l’épouse à Vincennes le 1er mai 1903. La mention est en marge de l’acte 1364." },
+    { id: "eet", label: "École, Équité", sub: "Travailleurs, 1887", cluster: "paris", x: 392, y: 104, href: "salis.html#loges", blurb: "Le Tout-Paris maçonnique, 1896 : Salis, limonadier, 12, rue de Laval. École, Équité, Travailleurs. (Pl. 1887.)" },
+    { id: "union", label: "Union et Persévérance", sub: "B. H. 1891", cluster: "paris", x: 584, y: 104, href: "salis.html#loges", blurb: "Gabriel Salis, cabaretier, 28, avenue Trudaine. (B. H. 1891.) Henri Salis, même adresse. (B. H. 1892.)" },
+    { id: "disciples", label: "Disciples du Progrès", sub: "Pl. 1887", cluster: "paris", x: 776, y: 104, href: "salis.html#loges", blurb: "Roulleau (Jules-Pierre), sculpteur, 1, rue Rennequin. Disciples du Progrès. (Pl. 1887.)" },
+    { id: "avenir", label: "L’Avenir", sub: "loge, Châtellerault", cluster: "lieu", x: 968, y: 26, href: "salis.html#loges", blurb: "La loge du Grand Orient à Châtellerault. Les listes lues n’y nomment pas Bachellier." },
+    { id: "gsalis", label: "Gabriel Salis", sub: "l’Âne Rouge", cluster: "lieu", x: 968, y: 104, href: "salis.html#secrets", blurb: "Frère de Rodolphe, cabaretier, 28, avenue Trudaine. En mai 1896 il parle de douloureux secrets de famille." },
+    { id: "hsalis", label: "Henri Salis", sub: "28, av. Trudaine", cluster: "lieu", x: 968, y: 206, href: "salis.html#loges", blurb: "Cabaretier, 28, avenue Trudaine, la même adresse que Gabriel. Union et Persévérance. (B. H. 1892.)" },
+    { id: "sacres", label: "Sacrés-Cœurs", sub: "prix, 1893", cluster: "lieu", x: 8, y: 908, href: "salis.html#sacres", blurb: "Maison des Sacrés-Cœurs, à Châtellerault. Le palmarès de 1892-1893 met les noms du cercle sur la même ligne." },
+    { id: "sara", label: "Sara Salis", sub: "27 octobre 1881", cluster: "famille", x: 200, y: 908, href: "salis.html#lhomme", blurb: "Née à Paris le 27 octobre 1881, un mois après le mariage de Rodolphe Salis et de Gabrielle Thiennet." },
+    { id: "anneb", label: "Anne Beaupoil", sub: "prix, 1893", cluster: "lieu", x: 392, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Beaupoil est le nom des vendeurs de la Tour de Naintré." },
+    { id: "cecile", label: "Cécile Renaud", sub: "prix, 1893", cluster: "lieu", x: 584, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Le capitaine Renaud, beau-frère, conduit le deuil en 1897." },
+    { id: "andreeb", label: "Andrée Bachelier", sub: "prix, 1893", cluster: "lieu", x: 776, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Les bouchers Bachelier-Rouet touchent la confiserie Salis." },
+    { id: "mrobin", label: "Marguerite Robin", sub: "prix, 1893", cluster: "famille", x: 968, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Robin est le nom de la mère de Rodolphe Bachellier." },
+    { id: "jduvau", label: "Juliette Duvau", sub: "prix, 1893", cluster: "lieu", x: 8, y: 988, href: "salis.html#sacres", blurb: "Primée en 1893. Duvau est la famille du maire de Châtellerault." },
+    { id: "page", label: "Camille Pagé", sub: "maire de Naintré", cluster: "lieu", x: 200, y: 988, href: "salis.html#page", blurb: "Maire de Naintré de 1889 à 1917. Le 29 mai 1910, à Châtellerault, il parle de Salis et du Chat noir." },
   ];
 
   var EDGES = [
@@ -69,7 +84,7 @@
     { a: "pierre", b: "ml", kind: "famille", label: "Père et fille", source: "Acte de mariage 535, 26 septembre 1885 : fille de Pierre Pouyanne, serrurier, demeurant à Niort. [F]" },
     { a: "mainson", b: "ml", kind: "famille", label: "Mère et fille", source: "Même acte : fille de Jeanne Élisa Mainson, demeurant au Vésinet. En 1891 la mère est au 4, rue de la Paix. Acte 626. [F]" },
     { a: "rodolphe", b: "ml", kind: "famille", heart: true, label: "Époux, 1885", source: "Paris 2e, 26 septembre 1885, dix heures, acte 535, cote V4E 5464. Sans contrat. Rodolphe fait bâtir la villa pour elle. La carte postale imprime « Villa Marie-Louise ». [F]" },
-    { a: "ml", b: "louis", kind: "famille", label: "Mère et fils", source: "Louis Pouyanne, né le 7 octobre 1876, 16, place du Marché-Saint-Honoré, fils reconnu de Marie-Louise. Arbre Geneanet poeymarc. [S]" },
+    { a: "ml", b: "louis", kind: "famille", label: "Mère et fils", source: "Acte 1364, Paris 1er, V4E 2531, image 20. Né le 7 octobre 1876, 16, place du Marché-Saint-Honoré, père non dénommé. Marie-Louise le reconnaît le 24 mars 1877, à la mairie du 11e. Aucune reconnaissance paternelle, aucune légitimation. [F]" },
     { a: "ml", b: "lagrange", kind: "famille", label: "Cousins", source: "Acte de décès 626, 30 juillet 1891 : Georges Lagrange, trente ans, 6, cour des Miracles, « cousin de la défunte ». [F]" },
     { a: "rodolphe", b: "lagrange", kind: "famille", label: "Cousin par alliance", source: "Acte 147, 27 février 1896 : Georges Lagrange, trente-six ans, arbitre expert, 16, boulevard Saint-Denis, « cousin par alliance », déclare le décès avec Victor Guérin, chef de comptabilité. [F]" },
     { a: "benjamin", b: "lagrange", kind: "famille", label: "Oncle et neveu", source: "Alexandre-Benjamin meurt aux Ormes le 3 février 1898. Georges Lagrange, son neveu, arbitre expert, déclare le décès. [F]" },
@@ -129,6 +144,26 @@
     { a: "rsalis", b: "beaupoil", kind: "lieu", label: "Les Viornes, 1890", source: "7 novembre 1890, minute 4 E 46/417 : Fernand Beaupoil et Marie-Alexandrine-Laure Pingault vendent à « Rodolphe Maximin Constant Salis, directeur du Chat noir » la vigne des Viornes, commune de Naintré, 3 300 F. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil. [F] [S] [H]" },
     { a: "pauline", b: "lea", kind: "famille", label: "Les Robin", source: "Pauline Robin, mère de Rodolphe, meurt aux Ormes le 3 avril 1870. Léa Robin, née en 1835, est la mère de Juliette Milord. Le cousin que les actes nomment déjà a ce nom. [F] [S] [H]" },
     { a: "lea", b: "milord", kind: "famille", label: "Mère et fille", source: "Juliette Aline Léa Milord, née le 29 décembre 1864 à Angles-sur-l’Anglin, fille d’Alexandre Milord et de Léa Robin. Geneanet, thauront. [S]" },
+    { a: "louis", b: "cuverville", kind: "famille", label: "Époux, 1903", source: "Marge de l’acte 1364 : mariage à Vincennes le 1er mai 1903 avec Louise Alice Cuverville. [F]" },
+    { a: "rsalis", b: "eet", kind: "paris", label: "Pl. 1887", source: "Le Tout-Paris maçonnique, 25 mars 1896, f. 265 : « SALIS (Rodolphe), limonadier, 12, rue de Laval. École, Équité, Travailleurs. (Pl. 1887.) » Gallica bpt6k1528107n. [F]" },
+    { a: "gsalis", b: "union", kind: "paris", label: "B. H. 1891", source: "Même page : « SALIS jeune (Gabriel), cabaretier, 28, avenue Trudaine. Union et Persévérance. (B. H. 1891.) » [F]" },
+    { a: "hsalis", b: "union", kind: "paris", label: "B. H. 1892", source: "Même page : « SALIS (Henri), cabaretier, 28, avenue Trudaine. Union et Persévérance. (B. H. 1892.) » [F]" },
+    { a: "roulleau", b: "disciples", kind: "paris", label: "Pl. 1887", source: "Le Tout-Paris maçonnique, f. 260 : « ROULLEAU (Jules-Pierre), sculpteur, 1, rue Rennequin. Disciples du Progrès. (Pl. 1887.) » [F]" },
+    { a: "rsalis", b: "gsalis", kind: "famille", label: "Les frères", source: "Testament du 17 juillet 1895 : « Gabriel Salis mon frère cafetier à l’Âne rouge ». Le Temps, 23 mai 1896 : des « douloureux secrets » de famille. [F]" },
+    { a: "gsalis", b: "hsalis", kind: "lieu", label: "Même adresse", source: "Les deux lignes du Tout-Paris maçonnique donnent 28, avenue Trudaine, l’Âne Rouge. [F]" },
+    { a: "avenir", b: "mineur", kind: "lieu", label: "La loge", source: "La loge du Grand Orient à Châtellerault s’appelle L’Avenir. Taxil, La France maçonnique, 1888. Bachellier n’est pas dans les listes lues. [S] [F]" },
+    { a: "sacres", b: "sara", kind: "lieu", label: "Prix, 1893", source: "Écho de Châtellerault, 5 août 1893, p. 2 : palmarès des Sacrés-Cœurs. Sara Salis est sur la ligne. [F]" },
+    { a: "sacres", b: "anneb", kind: "lieu", label: "Même ligne", source: "Même palmarès : Anne Beaupoil. [F]" },
+    { a: "sacres", b: "cecile", kind: "lieu", label: "Même ligne", source: "Même palmarès : Cécile Renaud. [F]" },
+    { a: "sacres", b: "andreeb", kind: "lieu", label: "Même ligne", source: "Même palmarès : Andrée Bachelier. [F]" },
+    { a: "sacres", b: "mrobin", kind: "lieu", label: "Même ligne", source: "Même palmarès : Marguerite Robin. [F]" },
+    { a: "sacres", b: "jduvau", kind: "lieu", label: "Même ligne", source: "Même palmarès : Juliette Duvau. [F]" },
+    { a: "rsalis", b: "sara", kind: "famille", label: "Père et fille", source: "Sara naît à Paris le 27 octobre 1881. Le mariage Salis–Thiennet est du 27 septembre 1881. Table des hypothèques de Châtellerault, et l’inventaire de 1897. [F]" },
+    { a: "beaupoil", b: "anneb", kind: "lieu", label: "Le nom", source: "Anne Beaupoil est primée avec Sara. Les Beaupoil vendent la Tour en 1890. La filiation de la fillette reste à établir. [H]" },
+    { a: "boucher", b: "andreeb", kind: "lieu", label: "Le nom", source: "Andrée Bachelier est primée avec Sara. Les bouchers Bachelier-Rouet sont les voisins de la confiserie. La filiation reste à établir. [H]" },
+    { a: "pauline", b: "mrobin", kind: "famille", label: "Le nom Robin", source: "Marguerite Robin est primée avec Sara. Pauline Robin est la mère de Rodolphe Bachellier. La filiation reste à établir. [H]" },
+    { a: "rsalis", b: "cecile", kind: "lieu", label: "Le nom Renaud", source: "Cécile Renaud est primée avec Sara. Le capitaine Renaud, beau-frère de Salis, conduit le deuil en 1897. La filiation reste à établir. [H]" },
+    { a: "rsalis", b: "page", kind: "lieu", label: "Le maire, 1910", source: "Camille Pagé, maire de Naintré de 1889 à 1917, donne le 29 mai 1910 une conférence, Salis et le Chat noir, imprimée chez Rivière en 1912. Le texte n’est pas lu. [S] [ÀV]" },
   ];
 
   var byId = {};
