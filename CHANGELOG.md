@@ -49,7 +49,7 @@ Notice Flohic lue le 4 décembre 2026 : *Le patrimoine des communes de la Vienne
 
 L’acte de 1951 (`1951-07-29_Vente_LENIAUD_a_AUDY.pdf`) est une expédition notariale du dossier de titres, numérisée le 13 octobre 2025 (Aspose), avec l’acte Aubron scanné le même jour (RICOH) et la note de servitudes d’Antoine Riche du 15 octobre 2025. Provenance : `pieces.html#provenance`. Méthodes, lettres types et tableau des volumes : `archives.html#methodes`. La minute Percevault de 1951 est communicable depuis le 29 juillet 2026.
 
-Mode d’emploi pour ouvrir les transcriptions 895/44, 903/49, 1055/15, 1154/61 et les matrices A 287–295 : `archives.html#ouvrir`. Cases (hypothèques ou matrice) ≠ parcelles cadastrales : `archives.html#pas-de-cadastre-cases`. Carte humanisée des liens (ventes, cases, parcelles, propriétaires — prouvé / ouvert / non lié) : `archives.html#liens`.
+Mode d’emploi pour ouvrir les transcriptions 895/44, 903/49, 1055/15, 1153/61 et les matrices A 287–295 : `archives.html#ouvrir`. Cases (hypothèques ou matrice) ≠ parcelles cadastrales : `archives.html#pas-de-cadastre-cases`. Carte humanisée des liens (ventes, cases, parcelles, propriétaires — prouvé / ouvert / non lié) : `archives.html#liens`.
 
 Le glossaire unique est `archives.html#glossaire`. Un nom de personne mène à sa fiche dans `proprietaires.html`. La fiche mène au passage du récit et à la pièce.
 
@@ -57,4 +57,4 @@ Le glossaire unique est `archives.html#glossaire`. Un nom de personne mène à s
 
 Français, en phrases et en paragraphes. On dit pourquoi le fait compte et à quoi il se rattache. Les sigles sont expliqués à la première occurrence et dans le glossaire. Les styles communs sont dans `assets/site.css`. Le script commun est `assets/site.js`.
 
-Le trou d’avant 1903 reste ouvert tant que la transcription 1154 n° 61 et les deux acquisitions muettes de 1890 (895 n° 44, 903 n° 49) n’ont pas été lues. On n’invente pas un maillon. On ne ferme pas non plus ce qui n’est pas lu.
+Le trou d’avant 1903 reste ouvert tant que la transcription 1153 n° 61 et les deux acquisitions muettes de 1890 (895 n° 44, 903 n° 49) n’ont pas été lues. On n’invente pas un maillon. On ne ferme pas non plus ce qui n’est pas lu.
