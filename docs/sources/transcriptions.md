@@ -98,7 +98,7 @@ Service de la publicité foncière, commune des Ormes (86).
 
 ## 5. Vente LENIAUD → AUDY, 29 juillet 1951 (15 p.)
 
-**Provenance du PDF.** Expédition notariale (pas une vue 4 Q). Métadonnées du fichier : CreationDate `2025-10-13T18:14:23+02:00`, Creator/Producer Aspose.PDF for .NET 23.6.0. Même journée que le scan RICOH de `Vente_CTS_AUBRON_a_AUDY.pdf` (`2025-10-13T18:20:46+02:00`). La note des servitudes jointe (`Note_servitudes_titres_anterieurs.pdf`) est un Word d’Antoine Riche du `2025-10-15T10:21:49+02:00`. Ensemble = dossier de titres numérisé en octobre 2025, avant la vente DVF du 17 mars 2026. Voir `pieces.html#provenance` et `archives.html#methodes`.
+**Provenance du PDF.** Expédition notariale (pas une vue 4 Q). Métadonnées du fichier : CreationDate `2025-10-13T18:14:23+02:00`, Creator/Producer Aspose.PDF for .NET 23.6.0. Même journée que le scan RICOH de `Vente_CTS_AUBRON_a_AUDY.pdf` (`2025-10-13T18:20:46+02:00`). La note des servitudes jointe (`Note_servitudes_titres_anterieurs.pdf`) est un Word d’Antoine Riche du `2025-10-15T10:21:49+02:00`. Ensemble = dossier de titres numérisé en octobre 2025, avant la vente DVF du 17 mars 2026. Voir `pieces.html#provenance` et `archives.html#ouvert`.
 
 Me René **PERCEVAULT**, notaire aux Ormes (Vienne). Timbre « CF 05002 ». Mention marginale : « copie pour transcrire sur 4 rôles ½, grosse sur 8 rôles, expédition sur 8 rôles ».
 
