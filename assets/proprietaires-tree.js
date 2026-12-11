@@ -3,7 +3,7 @@
   var NW = 172;
   var NH = 62;
   var W = 1160;
-  var H = 1080;
+  var H = 1180;
 
   var CLUSTER = {
     famille: "La famille",
@@ -17,10 +17,10 @@
     { id: "ormes", label: "Les Ormes", sub: "14 mars 1847", cluster: "lieu", x: 8, y: 26, href: "#rodolphe-bachellier", blurb: "Rodolphe naît ici, dans la maison de son père. La villa s’élèvera sur le n° A 286, le bien des Babin." },
     { id: "mineur", label: "Châtellerault", sub: "mineur en 1861", cluster: "lieu", x: 200, y: 26, href: "#rodolphe-bachellier", blurb: "À quatorze ans, Rodolphe est mineur à Châtellerault. C’est la ville de Salis, et celle où Lagrange épousera Juliette Milord." },
     { id: "territoriale", label: "69e territorial", sub: "1877 · 1878", cluster: "lieu", x: 392, y: 26, href: "#rodolphe-bachellier", blurb: "Sous-lieutenant, puis révoqué au printemps 1878 avec les officiers républicains de Châtellerault." },
-    { id: "confiserie", label: "Confiserie Salis", sub: "rue du Cheval-Blanc", cluster: "lieu", x: 584, y: 26, href: "salis.html", blurb: "Louis Salis, confiseur et limonadier, tient boutique rue du Cheval-Blanc." },
+    { id: "confiserie", label: "Confiserie Salis", sub: "rue du Cheval-Blanc", cluster: "lieu", x: 584, y: 26, href: "salis.html", blurb: "Louis Salis-Caussin, confiseur et limonadier, tient boutique au 14, rue du Cheval-Blanc." },
     { id: "boucher", label: "Bachelier-Rouet", sub: "boucher, voisin", cluster: "lieu", x: 776, y: 26, href: "#rodolphe-bachellier", blurb: "En 1886 la boucherie Bachelier-Rouet s’installe entre la charcuterie Frappier et la confiserie Salis." },
-    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html#deux", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le 7 novembre 1890 il achète la vigne des Viornes, commune de Naintré." },
-    { id: "beaupoil", label: "Fernand Beaupoil", sub: "la Tour, 1890", cluster: "lieu", x: 200, y: 104, href: "salis.html#tour-1890", blurb: "Propriétaire de la Tour de Naintré, avec Marie-Alexandrine-Laure Pingault. Le 17 avril 1890 il adjuge le château à Salis, et le 7 novembre la vigne des Viornes. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil." },
+    { id: "rsalis", label: "Rodolphe Salis", sub: "Chat Noir, 1851", cluster: "lieu", x: 8, y: 104, href: "salis.html#deux", blurb: "Né à Châtellerault le 29 mai 1851, fondateur du Chat Noir. Le 18 avril 1890 la Tour lui est déclarée. Le 7 novembre il paie comptant la vigne des Viornes, et il signe." },
+    { id: "beaupoil", label: "Fernand Beaupoil", sub: "la Tour, 1890", cluster: "lieu", x: 200, y: 104, href: "salis.html#tour-1890", blurb: "Propriétaire de la Tour de Naintré, avec Marie-Alexandrine-Laure Pingault. Le 17 avril 1890 le château est adjugé, le command du lendemain est pour Salis, et le 7 novembre ils vendent la vigne des Viornes. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil." },
     { id: "roulleau", label: "Jules Roulleau", sub: "statuaire, 1891", cluster: "art", x: 392, y: 566, href: "salis.html#roulleau", blurb: "L’ami qui déclare la mort de Marie-Louise le 30 juillet 1891 : statuaire, chevalier, 1, rue Rennequin. Il sculpte avec Deglane." },
     { id: "deglane", label: "Henri Deglane", sub: "villa, 1890", cluster: "art", x: 584, y: 566, href: "architecture.html#deglane", blurb: "AGORHA lui donne une villa aux Ormes en 1890. Flohic donne celle-ci, en 1891, pour Rodolphe Bachellier." },
     { id: "etienne", label: "Étienne-Marcel", sub: "n° 33, en 1885", cluster: "paris", x: 8, y: 206, href: "#rodolphe-bachellier", blurb: "Le jour du mariage, Rodolphe est négociant, 33, rue Étienne-Marcel." },
@@ -68,11 +68,16 @@
     { id: "sacres", label: "Sacrés-Cœurs", sub: "prix, 1893", cluster: "lieu", x: 8, y: 908, href: "salis.html#sacres", blurb: "Maison des Sacrés-Cœurs, à Châtellerault. Le palmarès de 1892-1893 met les noms du cercle sur la même ligne." },
     { id: "sara", label: "Sara Salis", sub: "27 octobre 1881", cluster: "famille", x: 200, y: 908, href: "salis.html#lhomme", blurb: "Née à Paris le 27 octobre 1881, un mois après le mariage de Rodolphe Salis et de Gabrielle Thiennet." },
     { id: "anneb", label: "Anne Beaupoil", sub: "prix, 1893", cluster: "lieu", x: 392, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Beaupoil est le nom des vendeurs de la Tour de Naintré." },
-    { id: "cecile", label: "Cécile Renaud", sub: "prix, 1893", cluster: "lieu", x: 584, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Le capitaine Renaud, beau-frère, conduit le deuil en 1897." },
+    { id: "cecile", label: "Cécile Renaud", sub: "prix, 1893", cluster: "lieu", x: 584, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Julia Salis, sœur de Rodolphe, est l’épouse du capitaine Adolphe Renaud. Le prénom porte ce nom." },
     { id: "andreeb", label: "Andrée Bachelier", sub: "prix, 1893", cluster: "lieu", x: 776, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Les bouchers Bachelier-Rouet touchent la confiserie Salis." },
     { id: "mrobin", label: "Marguerite Robin", sub: "prix, 1893", cluster: "famille", x: 968, y: 908, href: "salis.html#sacres", blurb: "Primée en 1893 avec Sara Salis. Robin est le nom de la mère de Rodolphe Bachellier." },
     { id: "jduvau", label: "Juliette Duvau", sub: "prix, 1893", cluster: "lieu", x: 8, y: 988, href: "salis.html#sacres", blurb: "Primée en 1893. Duvau est la famille du maire de Châtellerault." },
     { id: "page", label: "Camille Pagé", sub: "maire de Naintré", cluster: "lieu", x: 200, y: 988, href: "salis.html#page", blurb: "Maire de Naintré de 1889 à 1917. Le 29 mai 1910, à Châtellerault, il parle de Salis et du Chat noir." },
+    { id: "lscaussin", label: "Louis Salis-Caussin", sub: "père, n° 14", cluster: "lieu", x: 8, y: 1088, href: "salis.html#tour-1890", blurb: "Négociant, rue du Cheval-Blanc. Le 17 avril 1890 il porte la dernière enchère de la Tour, 20 600 F, et le lendemain il la déclare pour son fils. Il meurt au n° 14 le 4 novembre 1897." },
+    { id: "jacques", label: "Jacques Salis", sub: "le fils", cluster: "famille", x: 200, y: 1088, href: "salis.html#lhomme", blurb: "Jacques Louis Jean Rodolphe. Le testament de 1895 l’appelle Jean. En 1898 il est mineur, avec Sara, dans la succession de leur grand-père." },
+    { id: "julia", label: "Julia Salis", sub: "sœur de Rodolphe", cluster: "famille", x: 392, y: 1088, href: "salis.html#vente-1898", blurb: "Julia Irène Salis, sœur de Rodolphe. En 1898 elle est héritière de leur père, épouse du capitaine Adolphe Renaud." },
+    { id: "renaud", label: "Adolphe Renaud", sub: "capitaine", cluster: "famille", x: 584, y: 1088, href: "salis.html#sacres", blurb: "Capitaine en retraite, chevalier de la Légion d’honneur, époux de Julia Salis. En 1897 il conduit le deuil de Rodolphe." },
+    { id: "theophile", label: "Théophile Bachellier", sub: "boucher, 1862", cluster: "lieu", x: 776, y: 1088, href: "salis.html#vente-1898", blurb: "Théophile Alphonse Bachellier, boucher à Châtellerault. Le 18 janvier 1862, Me Chasteau lui délègue 3 000 F sur le prix des maisons Salis." },
   ];
 
   var EDGES = [
@@ -91,7 +96,7 @@
     { a: "lagrange", b: "milord", kind: "famille", label: "Époux, 1888", source: "Mariage à Châtellerault, le 9 janvier 1888. Juliette Aline Léa Milord. Arbres Geneanet thauront et famillesdupoitou. [S]" },
     { a: "elisabeth", b: "rodolphe", kind: "chaine", label: "La maison, 1885-86", source: "Case 298 de la matrice 4 P 2785 : Anne-Élisabeth, puis Rodolphe Bachellier, 1885-86, sur le n° A 286. [F]" },
     { a: "rodolphe", b: "louis", kind: "chaine", label: "La villa, 1900", source: "En 1900 la case 383 reçoit le n° A 286, tiré de la case 298 : maison neuve, porte cochère, vingt ouvertures, 375 F. Louis Pouyanne en est le titulaire. [F]" },
-    { a: "louis", b: "lagrange", kind: "chaine", label: "Vente, 1903", source: "29 mars 1903, Me Couty, prix payé comptant. Transcription, volume 1154, n° 61. Acte de vente de 1951. [F]" },
+    { a: "louis", b: "lagrange", kind: "chaine", label: "Vente, 1903", source: "29 mars 1903, Me Couty, prix payé comptant. Acte de vente de 1951. La minute et la transcription se cherchent encore. [F] [ÀV]" },
     { a: "lagrange", b: "baillet", kind: "chaine", label: "Vente, 1920", source: "17 juin 1920, 35 000 F, Me Couty. Juliette Milord, veuve, et leur fille Eugénie Yvonne vendent à Baillet. Volume 1468, n° 66. [F]" },
     { a: "baillet", b: "schwab", kind: "chaine", label: "Vente, 1923", source: "17 avril 1923. La veuve Baillet, née Bertin, vend à Charles Schwab « avec d’autres immeubles ». Me Chillocq, Parthenay. Volume 1574, n° 16. [F]" },
     { a: "schwab", b: "ruault", kind: "chaine", label: "Mars 1924", source: "10 et 11 mars 1924, Me Pichon. La maison, 40 000 F, et le surplus, 5 000 F. Transcription volume 1605, n° 5. [F]" },
@@ -105,7 +110,7 @@
     { a: "rodolphe", b: "mineur", kind: "lieu", label: "Mineur à 14 ans", source: "Écho de Châtellerault, 24 juin 1893 : « Bachellier Rodolphe, du 10 mars 1861, âgé à cette époque de 14 ans, né aux Ormes, le 14 mars 1847, mineur à Châtellerault. » [F]" },
     { a: "rodolphe", b: "territoriale", kind: "lieu", label: "L’officier", source: "Annuaire de l’Armée française, 1882 : sous-lieutenant au 69e régiment territorial depuis le 21 août 1877. Le XIXe siècle, 23 avril 1878 : révoqué parmi les officiers républicains de Châtellerault. [F]" },
     { a: "boucher", b: "confiserie", kind: "lieu", label: "Boutiques voisines", source: "Écho de Châtellerault, 23 octobre 1886 : M. Bachelier-Rouet transfère sa boucherie rue du Cheval-Blanc, entre la charcuterie de M. Frappier et la confiserie de M. Salis. [F]" },
-    { a: "rsalis", b: "confiserie", kind: "lieu", label: "La maison du père", source: "Louis Salis, confiseur et limonadier, rue du Cheval-Blanc. L’Écho du 13 novembre 1897 annonce sa mort, à soixante-dix-neuf ans. [F]" },
+    { a: "rsalis", b: "confiserie", kind: "lieu", label: "La maison du père", source: "Louis Salis-Caussin, confiseur et limonadier, rue du Cheval-Blanc, n° 14. Il y meurt le 4 novembre 1897. Transcription du 29 juin 1898, vol. 1055 n° 15. L’Écho du 13 novembre 1897 annonce sa mort. [F]" },
     { a: "rodolphe", b: "rsalis", kind: "lieu", label: "Le lien que tout suggère", source: "Deux Rodolphe, nés à quatre ans d’écart, grandis à Châtellerault, puis à Paris dans les années 1880. Les devises de la villa parlent la langue du Chat Noir. [S]" },
     { a: "milord", b: "mineur", kind: "lieu", label: "Mariés là", source: "Georges Lagrange épouse Juliette Aline Léa Milord à Châtellerault, le 9 janvier 1888. [S]" },
     { a: "lagrange", b: "ormes", kind: "lieu", label: "Mort aux Ormes", source: "Frédéric Georges Lagrange meurt aux Ormes le 10 septembre 1919. Acte de notoriété, Me Couty, le 24 septembre. [F]" },
@@ -141,7 +146,7 @@
     { a: "pierre", b: "mainson", kind: "famille", label: "Époux, 1848", source: "Pierre Pouyanne, serrurier, et Jeanne Élisa Mainson, couturière, mariés à Niort le 14 novembre 1848. Parents de Marie-Louise. [S]" },
     { a: "benjamin", b: "louis", kind: "chaine", label: "La maison du grand-père", source: "En 1900 la case 383 réunit la villa, venue de Rodolphe, et la petite maison du n° 285, venue de la case 21 de Benjamin, mort aux Ormes le 3 février 1898. [F]" },
     { a: "ml", b: "deglane", kind: "art", label: "Pour elle, 1891", source: "Flohic, 2002 : la villa, œuvre de Deglane, devait accueillir Marie-Louise. La carte postale imprime encore « Villa Marie-Louise ». [S] [F]" },
-    { a: "rsalis", b: "beaupoil", kind: "lieu", label: "Les Viornes, 1890", source: "7 novembre 1890, minute 4 E 46/417 : Fernand Beaupoil et Marie-Alexandrine-Laure Pingault vendent à « Rodolphe Maximin Constant Salis, directeur du Chat noir » la vigne des Viornes, commune de Naintré, 3 300 F. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil. [F] [S] [H]" },
+    { a: "rsalis", b: "beaupoil", kind: "lieu", label: "Les Viornes, 1890", source: "7 novembre 1890, minute 4 E 46/417 : Fernand Beaupoil et Marie-Alexandrine-Laure Pingault vendent à « Rodolphe Maximin Constant Salis, directeur du Chat noir » la vigne des Viornes, commune de Naintré, 3 300 F payés comptant. Salis signe. Julie Contreau, grand-mère de Salis, est fille de Marie Louise Beaupoil. [F] [S] [H]" },
     { a: "pauline", b: "lea", kind: "famille", label: "Les Robin", source: "Pauline Robin, mère de Rodolphe, meurt aux Ormes le 3 avril 1870. Léa Robin, née en 1835, est la mère de Juliette Milord. Le cousin que les actes nomment déjà a ce nom. [F] [S] [H]" },
     { a: "lea", b: "milord", kind: "famille", label: "Mère et fille", source: "Juliette Aline Léa Milord, née le 29 décembre 1864 à Angles-sur-l’Anglin, fille d’Alexandre Milord et de Léa Robin. Geneanet, thauront. [S]" },
     { a: "louis", b: "cuverville", kind: "famille", label: "Époux, 1903", source: "Marge de l’acte 1364 : mariage à Vincennes le 1er mai 1903 avec Louise Alice Cuverville. [F]" },
@@ -162,8 +167,16 @@
     { a: "beaupoil", b: "anneb", kind: "lieu", label: "Le nom", source: "Anne Beaupoil est primée avec Sara. Les Beaupoil vendent la Tour en 1890. Le prénom porte ce nom. [H]" },
     { a: "boucher", b: "andreeb", kind: "lieu", label: "Le nom", source: "Andrée Bachelier est primée avec Sara. Les bouchers Bachelier-Rouet sont les voisins de la confiserie. Le prénom porte ce nom. [H]" },
     { a: "pauline", b: "mrobin", kind: "famille", label: "Le nom Robin", source: "Marguerite Robin est primée avec Sara. Pauline Robin est la mère de Rodolphe Bachellier. Le prénom porte ce nom. [H]" },
-    { a: "rsalis", b: "cecile", kind: "lieu", label: "Le nom Renaud", source: "Cécile Renaud est primée avec Sara. Le capitaine Renaud, beau-frère de Salis, conduit le deuil en 1897. Le prénom porte ce nom. [H]" },
+    { a: "rsalis", b: "cecile", kind: "lieu", label: "Le nom Renaud", source: "Cécile Renaud est primée avec Sara. Julia Salis, sœur de Rodolphe, est l’épouse du capitaine Adolphe Renaud, qui conduit le deuil en 1897. Le prénom porte ce nom. [H]" },
     { a: "rsalis", b: "page", kind: "lieu", label: "Le maire, 1910", source: "Camille Pagé, maire de Naintré de 1889 à 1917, donne le 29 mai 1910 une conférence, Salis et le Chat noir, imprimée chez Rivière en 1912. Le texte n’est pas lu. [S] [ÀV]" },
+    { a: "lscaussin", b: "rsalis", kind: "famille", label: "Le command, 1890", source: "17 avril 1890, dernière enchère de Louis Salis-Caussin, négociant, rue du Cheval-Blanc, 20 600 F, mise à prix 15 000 F. Le 18 avril, à dix heures, il déclare avoir acquis pour Rodolphe Maximin Constant Salis, directeur du Chat noir, 12, rue Victor-Massé. Transcription n° 44, 25 avril, volume 895. [F]" },
+    { a: "lscaussin", b: "jacques", kind: "famille", label: "L’aïeul", source: "Transcription du 29 juin 1898, vol. 1055 n° 15 : Jacques Louis Jean Rodolphe Salis, mineur, pour le tiers de son père Rodolphe, dans la succession de Louis Salis-Caussin. Le testament de 1895 l’appelle Jean. [F]" },
+    { a: "rsalis", b: "jacques", kind: "famille", label: "Père et fils", source: "Le testament du 17 juillet 1895 nomme « mes deux enfants Jean et Sara Salis ». L’acte de 1898 le nomme Jacques Louis Jean Rodolphe. [F]" },
+    { a: "lscaussin", b: "julia", kind: "famille", label: "Père et fille", source: "Transcription du 29 juin 1898 : Julia Irène Salis, fille de Louis Salis-Caussin, héritière pour un tiers avec Gabriel. [F]" },
+    { a: "julia", b: "renaud", kind: "famille", label: "Époux, 1880", source: "Mariage à Châtellerault le 19 juillet 1880. En 1898 l’acte la dit épouse du capitaine Adolphe Renaud, chevalier de la Légion d’honneur. [S] [F]" },
+    { a: "renaud", b: "cecile", kind: "lieu", label: "Le nom Renaud", source: "Le palmarès des Sacrés-Cœurs, 5 août 1893, nomme Cécile Renaud à côté de Sara Salis. Le capitaine Adolphe Renaud est l’époux de Julia, sœur de Rodolphe. [H]" },
+    { a: "lscaussin", b: "gsalis", kind: "famille", label: "Père et fils", source: "Gabriel, cabaretier, est héritier de Louis Salis-Caussin dans la licitation du 29 juin 1898, vol. 1055 n° 15. [F]" },
+    { a: "theophile", b: "confiserie", kind: "lieu", label: "3 000 F, 1862", dash: true, source: "Acte de Me Paul Émile Chasteau, 18 janvier 1862, rappelé dans la transcription du 29 juin 1898 : délégation de 3 000 F sur le prix des maisons Salis, au profit de Théophile Alphonse Bachellier, boucher à Châtellerault. [F] Le chemin jusqu’à Benjamin reste à lire. [ÀV]" },
   ];
 
   var byId = {};
@@ -275,7 +288,7 @@
     hit.dataset.i = String(i);
     var vis = document.createElementNS("http://www.w3.org/2000/svg", "path");
     vis.setAttribute("d", geo.d);
-    vis.setAttribute("class", "rel-edge k-" + e.kind + (e.heart ? " is-heart" : ""));
+    vis.setAttribute("class", "rel-edge k-" + e.kind + (e.heart ? " is-heart" : "") + (e.dash ? " is-dashed" : ""));
     var titleEl = document.createElementNS("http://www.w3.org/2000/svg", "title");
     titleEl.textContent = e.label + ". " + e.source;
     vis.appendChild(titleEl);

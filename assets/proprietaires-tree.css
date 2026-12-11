@@ -200,14 +200,14 @@
 .rel-zoom {
   position: relative;
   width: 1160px;
-  height: 1080px;
+  height: 1180px;
   transform-origin: 0 0;
 }
 .rel-svg {
   position: absolute;
   inset: 0;
   width: 1160px;
-  height: 1080px;
+  height: 1180px;
   overflow: visible;
 }
 .rel-edge {
@@ -237,6 +237,7 @@
   stroke-width: 4.5;
   opacity: 1;
 }
+.rel-edge.is-dashed { stroke-dasharray: 5 4; }
 .rel-edge.is-heart.is-dim { opacity: .2; stroke-width: 4.5; }
 .rel-edge-label {
   font: 700 12.5px "Source Sans 3", sans-serif;
